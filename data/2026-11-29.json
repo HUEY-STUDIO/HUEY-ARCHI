@@ -1,0 +1,499 @@
+{
+  "vol": "VOL.01  NO.104",
+  "editor": "HUEY",
+  "outlets": [
+    "Dezeen",
+    "ArchDaily",
+    "designboom",
+    "Bustler",
+    "ENR",
+    "건축사신문",
+    "건축사뉴스",
+    "대한건설협회"
+  ],
+  "teasers": [
+    {
+      "title": "런던 뮤지엄, 스미스필드 마켓에 개관",
+      "desc": "스탠튼 윌리엄스·아시프 칸, 10년 프로젝트",
+      "label": "OPENING"
+    },
+    {
+      "title": "LH 건설형 공공주택 5년 170조 발주",
+      "desc": "연평균 36조원, 과거의 6배 규모",
+      "label": "POLICY"
+    },
+    {
+      "title": "RIAS 두란상, 에든버러 퓨처스 인스티튜트",
+      "desc": "빅토리아 병원을 개조한 스코틀랜드 최고 건축",
+      "label": "AWARDS"
+    },
+    {
+      "title": "버너 '올리브 파빌리온' 공모",
+      "desc": "투스카나 올리브 제분소, 7/5 제출",
+      "label": "COMPETITION"
+    }
+  ],
+  "top": {
+    "kicker": "TOP STORY · 문화시설",
+    "lede": "퐁피두의 '거대한 솔 르윗' — 파리 근교 마시, 9m 격자의 수장·전시 시설",
+    "lede_em": "9m 격자의 수장·전시 시설",
+    "image": "https://static-2026.dezeen.com/uploads/2026/11/centre-pompidou-francilien-pca-stream-architecture-storage-exhibitions-france-cultural-infrastructure_dezeen_2364_hero.jpg",
+    "image_label": "DEZEEN",
+    "caption": "센터 퐁피두 일드프랑스 '팩토리 드 라르' ⓒ Jean-Philippe Mesguen",
+    "body": [
+      "프랑스 건축사무소 **PCA-Stream**(필리프 키암베타)이 파리 근교 마시에 **센터 퐁피두 프랑실리앵 팩토리 드 라르**를 완성했다. 일드프랑스 지역 최초의 퐁피두 분관이며 **2027년 봄** 일반에 문을 연다.",
+      "연면적은 **3만㎡**. 사무소가 '거대한 솔 르윗'이라 부르는 **9m 정육면체 격자**가 건물 전체를 조직한다. 목조 격자 골조와 데크, 외부 목재 계단이 중심 구성이고 파사드에는 곡면 금속 루버, 프리캐스트 콘크리트 패널을 썼다.",
+      "내부는 퐁피두 수장고의 작품 **15만 점 이상**을 보관·전시하는 '열린 수장고' 개념이다. 전시 천장에는 검은 강재 리깅을 노출해 설비와 조명을 유연하게 바꿀 수 있게 했다.",
+      "파리의 퐁피두센터가 **5년간** 대수선으로 문을 닫는 사이, 이 분관이 소장품 공개와 보존·연구의 거점 역할을 맡게 된다."
+    ],
+    "source": {
+      "outlet": "Dezeen",
+      "links": [
+        {
+          "text": "기사",
+          "url": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/"
+        }
+      ]
+    },
+    "src_date": "2026-11-28",
+    "topic": "프로젝트"
+  },
+  "side": {
+    "label": "실무 직결 · 제도/규제",
+    "image": "",
+    "image_label": "건축사신문",
+    "title": "건축사법 개정안 — 사무소 개설신고 전 협회 가입 의무화 추진",
+    "body": [
+      "정동만 의원이 대표발의한 **「건축사법」 개정안**이 11월 18일 국회 국토교통위원회에서 다뤄졌다. 2022년 8월 부활한 협회 의무가입 제도의 실효성을 높이려는 취지다."
+    ],
+    "facts": [
+      "핵심: 사무소 **개설신고 전** 협회 가입",
+      "병행: 사무소 개설·운영 **실태조사 근거** 확대",
+      "현행: 정관상 개설신고 후 **15일 이내** 입회",
+      "목적: 자격대여·무자격자 사무소 운영 차단"
+    ],
+    "body_after": [
+      "이경구 건축사(대한건축사협회 이사)는 특별칼럼에서 가입 의무를 지키는 건축사와 그렇지 않은 건축사 간 불공정 경쟁을 없애려면 협회 정관 제8조도 법 개정에 맞춰 정비해야 한다고 주장했다."
+    ],
+    "source": {
+      "outlet": "건축사신문",
+      "links": [
+        {
+          "text": "특별칼럼",
+          "url": "http://www.ancnews.kr/news/articleView.html?idxno=21480"
+        }
+      ]
+    },
+    "src_date": "2026-11-27",
+    "topic": "제도규제"
+  },
+  "intl_feature": [
+    {
+      "kicker": "CULTURE · LONDON",
+      "title": "스미스필드 마켓의 새 런던 뮤지엄 — 10년 만의 개관",
+      "image": "https://static-2026.dezeen.com/uploads/2026/11/london-museum-stanton-williams-asif-khan-julian-harrap-architects-hero_dezeen_2364_col_0.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "스탠튼 윌리엄스, 아시프 칸, 줄리언 해럽 아키텍츠가 **1880년대** 빅토리아풍 **스미스필드 종합시장**을 개조한 **런던 뮤지엄**이 이번 주 문을 열었다. 프로젝트에는 **10년**이 걸렸다.",
+        "두 개의 주 전시관 중 하나는 탁 트인 대공간이고, 다른 하나는 로마 시대 지표면 높이의 지하 전시장이다. 런던의 역사 유물을 전시한다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week/"
+          }
+        ]
+      },
+      "src_date": "2026-11-28",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "HOUSING · LONDON",
+      "title": "노숙 가정을 위한 영국 첫 임시거주 전용 단지 — 호크스브라운, 해럴드 힐",
+      "image": "https://static-2026.dezeen.com/uploads/2026/11/harold-hill-family-welcome-centre-hawkins-brown-hero_dezeen_2364_col_0.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "호크스브라운이 런던 해버링구 해럴드 힐에 **74세대** 규모의 **패밀리 웰컴 센터**를 완공했다. 노숙 가정의 임시 거주를 위해 지어진 영국 최초의 목적 건축물이다.",
+        "중정을 둘러싼 U자형 2개 층 구성이고, 1층에 접수·실내 놀이공간·공용 세탁실을 두었다. 주황 벽돌과 연녹색 금속판 띠로 주변 건물과 맞췄고, 치매 친화 원칙(색상 구획·랜드마크·고대비 그래픽)을 적용했다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/11/27/harold-hill-family-welcome-centre-hawkins-brown-temporary-homeless-housing/"
+          }
+        ]
+      },
+      "src_date": "2026-11-27",
+      "topic": "프로젝트"
+    }
+  ],
+  "intl_grid": [
+    {
+      "kicker": "AWARDS · SCOTLAND",
+      "title": "스코틀랜드 올해의 건물 — 에든버러 퓨처스 인스티튜트",
+      "image": "https://static-2026.dezeen.com/uploads/2026/11/bennetts-associates-edinburgh-futures-institute-rias-doolan-award_dezeen_2364_col_1-3.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "베넷 어소시에이츠가 2003년 비워진 빅토리아 병원(데이비드 브라이스 설계, A등급 지정건물)을 개조·증축한 **에든버러 퓨처스 인스티튜트**가 **2026 RIAS 앤드루 두란상**을 받았다. 지하 **450석** 행사장과 5개 층 유연 교육공간을 더했다. 심사위원단은 '현대적이고 환대하며 영리하다'고 평했다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/11/27/rias-doolan-award-edinburgh-futures/"
+          }
+        ]
+      },
+      "src_date": "2026-11-27",
+      "topic": "수상"
+    },
+    {
+      "kicker": "INFRASTRUCTURE · GREENLAND",
+      "title": "북극 기후에 응답하는 목조 공항 — ZESO, 누크 공항",
+      "image": "https://images.adsttc.com/media/images/6ae3/2e44/3271/8400/01d0/fba0/newsletter/AD_Nuuk_1.jpg?1793273441",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "그린란드 수도 누크의 새 공항은 **ZESO Architects**(콤 모건)가 설계했다. 연면적 **10,500㎡**, 2024년 준공. 건축가들은 '아름답지만 혹독한 북극 기후에 대한 응답'이라 설명한다. 주 재료는 목재이며 시공은 MT 회에고르 인터내셔널이 맡았다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1187745/nuuk-airport-zeso-architects"
+          }
+        ]
+      },
+      "src_date": "2026-11-28",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "COMPETITION · ITALY",
+      "title": "올리브 제분소 겸 리트릿 파빌리온 — 버너 '이탈리아 올리브 파빌리온'",
+      "image": "https://archinect.gumlet.io/uploads/q6/q65xpwm2g5veljal.jpg",
+      "image_label": "BUSTLER",
+      "body": [
+        "버너(Buildner)와 카사 마렘마가 투스카나 수베레토 위 올리브 농장에 **작은 올리브유 제분소와 리트릿 파빌리온**을 구하는 공모를 연다. 시음·워크숍 공간과 제분 과정 관람 동선이 요구된다. 수상자는 **5만 유로** 상금의 버너 메달 2027 후보가 되며 **2027년 7월 5일** 제출 마감이다."
+      ],
+      "source": {
+        "outlet": "Bustler",
+        "links": [
+          {
+            "text": "공모",
+            "url": "https://bustler.net/competitions/10750/italy-olive-pavilion"
+          }
+        ]
+      },
+      "src_date": "2026-11-16",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "COMPETITION · MICROHOME",
+      "title": "25㎡ 2인 자급형 모듈 주택 — 버너 'MICROHOME 2027'",
+      "image": "https://archinect.gumlet.io/uploads/3l/3lc59v86nn3cwafg.jpg",
+      "image_label": "BUSTLER",
+      "body": [
+        "12회째를 맞은 **MICROHOME**은 최대 **25㎡**, 2인용 오프그리드 모듈 주택을 구하는 국제 공모다. 개인 또는 최대 4인 팀(학제 간 팀 포함)이 참가할 수 있다. 제출 마감 **2027년 7월 21일**, 발표 9월 28일. 수상자는 **5만 유로** 상금의 버너 메달 2027 후보가 된다."
+      ],
+      "source": {
+        "outlet": "Bustler",
+        "links": [
+          {
+            "text": "공모",
+            "url": "https://bustler.net/competitions/10709/microhome-2027"
+          }
+        ]
+      },
+      "src_date": "2026-10-22",
+      "topic": "설계공모"
+    }
+  ],
+  "korea": [
+    {
+      "kicker": "정책 · 건설경기",
+      "title": "LH, 건설형 공공주택 5년 170조원 발주 — 대한건설협회 '적극 환영'",
+      "body": [
+        "LH가 11월 25일 발표한 「건설형 공공주택 발주계획」은 향후 5년간 **170조원**, 연평균 **36조원** 규모로 과거 5년 연평균(6조원)의 **6배**다. 연도별로 2026년 **17조원**, 2027년 **25조원**이 책정됐다.",
+        "대한건설협회는 장기 침체된 건설경기를 살릴 '마중물'이라며 환영했고, 원·하도급 상생으로 효과가 현장 근로자까지 닿도록 노력하겠다고 밝혔다."
+      ],
+      "source": {
+        "outlet": "대한건설협회",
+        "links": [
+          {
+            "text": "보도자료",
+            "url": "https://www.cak.or.kr/lay1/bbs/S1T9C12/A/2/view.do?article_seq=163127"
+          }
+        ]
+      },
+      "src_date": "2026-11-27",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "시론 · 설계의도 구현",
+      "title": "'설계의도 구현'은 최초 계획의 고집이 아니라 가치를 지키는 일",
+      "body": [
+        "문재형 건축사(투비랩스)는 시론에서 설계의도 구현이 현장이 바뀌어도 계획이 지향한 가치를 지키는 일이며, 공사감리와는 대체·중복 관계가 아닌 **상호보완** 관계라고 짚었다.",
+        "법적 근거는 마련됐지만 업무 범위·책임·대가기준이 불명확해 현장 참여로 이어지지 못한다며, 현장 참여 횟수·설계변경 책임·추가 업무 범위를 사업 초기 예산과 계약에 반영하자고 제안했다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "시론",
+            "url": "http://www.ancnews.kr/news/articleView.html?idxno=21470"
+          }
+        ]
+      },
+      "src_date": "2026-11-27",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "도시 · 영국",
+      "title": "탈산업·테러 이후 도시를 다시 짠 영국 — 맨체스터·레딩·브릭스턴",
+      "body": [
+        "[영국 건축 산책]은 맨체스터가 인구 **30%** 이상 유출과 **1996년** IRA 트럭 폭탄을 도시 구조 재편의 계기로 삼았다고 소개한다. 캐슬필드는 영국 최초 도시유산공원, 솔포드 부두는 '미디어시티UK'가 됐다.",
+        "브릭스턴은 공실률 절반 이상이던 1930년대 실내시장을 젊은 셰프·상인에게 임대해 되살렸고, 영국은 대형 개발 때 **Section 106 협약**으로 교통·학교·주거 부담을 민간이 해결하게 한다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "기사",
+            "url": "http://www.ancnews.kr/news/articleView.html?idxno=21486"
+          }
+        ]
+      },
+      "src_date": "2026-11-27",
+      "topic": "도시재생"
+    },
+    {
+      "kicker": "행사 · 충남",
+      "title": "'충남, 건축의 가치와 미래를 말하다' — 제19회 충남건축문화제 천안서 개최",
+      "body": [
+        "충청남도건축사회가 **10월 29~31일** 천안시청 일원에서 **2026 제19회 충남건축문화제**를 열었다. 충청남도가 주최하고 천안시·충청남도건축사회·충남공공디자인협회·충남개발공사가 공동 주관했다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "기사",
+            "url": "http://www.ancnews.kr/news/articleView.html?idxno=21484"
+          }
+        ]
+      },
+      "src_date": "2026-11-27",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "수상 · 학생",
+      "title": "한국건축설계학회 제5회 졸업설계대회 — 협회장상 경희대·고려대·숭실대",
+      "body": [
+        "한국건축설계학회가 **11월 27일** 건축사회관에서 **제5회 졸업설계대회**를 열었다. 우수작품상 중 대한건축사협회장상은 경희대 김부건, 한국건축가협회장상은 고려대 정문경, 대한건축학회장상은 숭실대 김동희 학생이 받았다. 개별 발표와 스탠딩 크리틱으로 선정했다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "기사",
+            "url": "http://www.ancnews.kr/news/articleView.html?idxno=21487"
+          }
+        ]
+      },
+      "src_date": "2026-11-27",
+      "topic": "수상"
+    },
+    {
+      "kicker": "준공 · 용인",
+      "title": "용인 동천도서관, 경기도건축문화상 사용승인부문 수상",
+      "body": [
+        "상수도 배수지 부지에 지은 **동천도서관**(지하 2층·지상 2층, RC조)은 대지 **3,968.80㎡**, 연면적 **3,780.19㎡**. 김윤수·황선우·김원방 건축사가 설계했으며 **제30회 경기도건축문화상** 사용승인부문 대한건설협회 경기도회 회장상을 받았다."
+      ],
+      "source": {
+        "outlet": "건축사뉴스",
+        "links": [
+          {
+            "text": "기사",
+            "url": "http://www.a-news.kr/news/articleView.html?idxno=14052"
+          }
+        ]
+      },
+      "src_date": "2026-11-27",
+      "topic": "수상"
+    }
+  ],
+  "briefs": [
+    {
+      "title": "CEBRA, 말링 증기제분소 터에 52세대 — 5,600㎡",
+      "body": "덴마크 말링의 옛 증기제분소 부지에 지역 유산을 존중하며 52가구를 앉힌 주거단지(2023 준공).",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1014541/malling-dampmolle-housing-complex-cebra"
+          }
+        ]
+      },
+      "src_date": "2026-11-28",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "르코르뷔지에 마지막 건물, 해체해 옮길 수 있나",
+      "body": "취리히 파빌리온 관장은 '그대로 풀어 다른 곳에 재조립하는 것은 불가능'하다고 밝혔다. 콘크리트 램프·계단이 부지에 고정돼 있다.",
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.designboom.com/architecture/can-le-corbusier-last-building-disassembled-shipped/"
+          }
+        ]
+      },
+      "topic": "재난유산"
+    },
+    {
+      "title": "OSHA, 교량 시공사에 159만 달러 과태료 제안",
+      "body": "사우스다코타 그랑가드 건설에 18건 중대·8건 고의 위반군. 크레인이 34.5kV 전선에 닿아 작업자 1명이 입원했다.",
+      "source": {
+        "outlet": "ENR",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.enr.com/articles/64388-osha-proposes-159m-fine-against-bridge-contractor-after-power-line-accident"
+          }
+        ]
+      },
+      "src_date": "2026-11-23",
+      "topic": "제도규제"
+    },
+    {
+      "title": "트럼프 행정명령, 연방 계약자에 의회 요구 즉시 통보 의무",
+      "body": "11월 20일 행정명령. 하도급자까지 적용되고 위반 시 계약 해지·입찰 제한을 검토한다. OMB 지침 시한은 없다.",
+      "source": {
+        "outlet": "ENR",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.enr.com/articles/64387-trump-order-puts-federal-contractors-at-risk-over-congressional-inquiries"
+          }
+        ]
+      },
+      "src_date": "2026-11-23",
+      "topic": "제도규제"
+    }
+  ],
+  "counts": {
+    "total": 18,
+    "intl": 12,
+    "kr": 6
+  },
+  "cardnews": [
+    {
+      "slug": "pompidou-francilien-massy",
+      "tag": "PROJECT",
+      "title": "퐁피두의 '거대한 솔 르윗' — 마시 팩토리 드 라르",
+      "ref": {
+        "section": "top"
+      },
+      "bg": 0,
+      "photo_query": "centre pompidou paris",
+      "slides": [
+        {
+          "heading": "퐁피두의\n새 수장고",
+          "body": "파리 근교 마시, 9m 격자의 거대한 열린 창고"
+        },
+        {
+          "heading": "WHO",
+          "body": "PCA-Stream(필리프 키암베타) 설계. 일드프랑스 첫 퐁피두 분관이다."
+        },
+        {
+          "heading": "SCALE",
+          "body": "연면적 3만㎡에 퐁피두 소장품 15만 점 이상을 보관·전시한다."
+        },
+        {
+          "heading": "GRID",
+          "body": "사무소가 '거대한 솔 르윗'이라 부르는 9m 정육면체 격자가 건물을 조직한다."
+        },
+        {
+          "heading": "MATERIAL",
+          "body": "목조 격자 골조·외부 계단, 곡면 금속 루버, 프리캐스트 콘크리트 패널."
+        },
+        {
+          "heading": "NEXT",
+          "body": "파리 퐁피두센터는 5년간 대수선에 들어가고, 분관은 2027년 봄 문을 연다."
+        }
+      ]
+    },
+    {
+      "slug": "london-museum-smithfield",
+      "tag": "OPENING",
+      "title": "스미스필드 마켓에 문 연 런던 뮤지엄",
+      "ref": {
+        "section": "intl_feature",
+        "index": 0
+      },
+      "bg": 1,
+      "photo_query": "london victorian market",
+      "slides": [
+        {
+          "heading": "빅토리아 시장이\n박물관으로",
+          "body": "10년 만에 개관한 새 런던 뮤지엄"
+        },
+        {
+          "heading": "BUILDING",
+          "body": "1880년대 지어진 빅토리아풍 스미스필드 종합시장을 개조했다."
+        },
+        {
+          "heading": "TEAM",
+          "body": "스탠튼 윌리엄스, 아시프 칸, 줄리언 해럽 아키텍츠가 함께 맡았다."
+        },
+        {
+          "heading": "GALLERIES",
+          "body": "탁 트인 대공간과 로마 시대 지표면 높이의 지하 전시장, 두 개의 주 전시관이다."
+        },
+        {
+          "heading": "TIME",
+          "body": "기획부터 개관까지 10년이 걸린 프로젝트다."
+        }
+      ]
+    },
+    {
+      "slug": "rias-doolan-edinburgh-futures",
+      "tag": "AWARDS",
+      "title": "스코틀랜드 최고의 건물 — 에든버러 퓨처스 인스티튜트",
+      "ref": {
+        "section": "intl_grid",
+        "index": 0
+      },
+      "bg": 2,
+      "photo_query": "edinburgh old town",
+      "slides": [
+        {
+          "heading": "스코틀랜드\n올해의 건물",
+          "body": "빅토리아 병원이 대학 캠퍼스로 다시 태어났다"
+        },
+        {
+          "heading": "AWARD",
+          "body": "2026 RIAS 앤드루 두란상 최우수 건물로 선정됐다."
+        },
+        {
+          "heading": "HISTORY",
+          "body": "데이비드 브라이스가 설계한 A등급 지정건물로 2003년 비워진 뒤 방치 위기였다."
+        },
+        {
+          "heading": "NEW",
+          "body": "원래 병동과 150m 복도를 복원하고 5개 층 교육공간과 지하 450석 행사장을 더했다."
+        },
+        {
+          "heading": "JURY",
+          "body": "심사위원단은 '현대적이고 환대하며 영리하고 자극적'이라고 평했다."
+        }
+      ]
+    }
+  ]
+}
