@@ -1,0 +1,549 @@
+{
+  "vol": "VOL.01  NO.106",
+  "editor": "HUEY",
+  "counts": {
+    "total": 21,
+    "intl": 14,
+    "kr": 7
+  },
+  "outlets": [
+    "Dezeen",
+    "ArchDaily",
+    "designboom",
+    "Construction Dive",
+    "건축사신문",
+    "jootek"
+  ],
+  "teasers": [
+    {
+      "title": "브뤼셀 시트로엥 차고, 문화공간 '칸알'로",
+      "desc": "Atelier Kanal, 4만㎡ 퐁피두 분관",
+      "label": "PROJECT"
+    },
+    {
+      "title": "서울건축사회, 표준계약서·표준견적서 전국 공유",
+      "desc": "6개 시·도 협약, 강원·인천 예정",
+      "label": "POLICY"
+    },
+    {
+      "title": "연풍면 도시재생 플랫폼 설계공모 — 12/7 마감",
+      "desc": "연면적 3,360㎡, 공사비 134억",
+      "label": "COMPETITION"
+    },
+    {
+      "title": "라고스·알렉산드리아, UN 예측보다 빨리 가라앉는다",
+      "desc": "아프리카 해안 20개 도시 위성 분석",
+      "label": "RESEARCH"
+    }
+  ],
+  "top": {
+    "kicker": "TOP STORY · 문화시설",
+    "lede": "1930년대 시트로엥 차고가 문화 공공공간으로 — 브뤼셀 '칸알-퐁피두센터' 개관",
+    "lede_em": "1930년대 시트로엥 차고",
+    "image": "https://images.adsttc.com/media/images/6b0c/ddaf/098c/a801/8ad3/45e7/medium_jpg/kanal-atelier-kanal_7.jpg?1796005350",
+    "image_label": "ARCHDAILY",
+    "caption": "칸알-퐁피두센터 ⓒ Koen Van Damme 외",
+    "body": [
+      "벨기에 브뤼셀의 옛 **시트로엥 차고**가 문화시설 **'칸알-퐁피두센터(Kanal-Centre Pompidou)'**로 문을 열었다. 설계는 EM2N, noAarchitecten, 서종베이츠 아키텍츠(Sergison Bates architects)가 꾸린 **아틀리에 칸알(Atelier Kanal)**이 맡았고, 발주는 칸알 재단이다. 연면적은 약 **4만㎡**다.",
+      "건물은 **1933~34년** 지어진 자동차 차고로, 전면의 쇼룸과 그 뒤의 넓은 공장 공간으로 이뤄져 있다. 설계진은 이 구조를 살려 시각예술·건축·무용·연극·영화·음악을 아우르는 복합 문화시설로 바꿨다. 유리·철·콘크리트가 주된 재료다.",
+      "설계진이 내세운 개념은 집과 직장 사이의 **'제3의 장소'**다. 시민과 단체, 집단이 건물의 큰 부분을 제작·공연·행사·비공식 모임에 쓸 수 있도록 열어둔 것이 특징이다.",
+      "음향(Kahle Acoustics), 파사드(Gavelinzicht), 방화(Jensen Hughes) 엔지니어링과 사이니지(Cartlidge Levene), 정원(Jan Minne·Sander Rutgers) 등 전문가가 참여했다. 산업 유산 재생이 미술관 분관과 시민 공간을 동시에 겨냥한 사례다."
+    ],
+    "source": [
+      {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189390/kanal-centre-pompidou-atelier-kanal"
+          }
+        ]
+      },
+      {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.designboom.com/architecture/kanal-centre-pompidou-brussels-restored-1930s-citroen-garage-em2n-noaarchitecten-sergison-bates/"
+          }
+        ]
+      }
+    ],
+    "src_date": "2026-11-30",
+    "topic": "도시재생"
+  },
+  "side": {
+    "label": "실무 직결 · 제도/규제",
+    "image": "",
+    "image_label": "건축사회",
+    "title": "서울건축사회, 표준계약서·표준견적서 등 연구 성과를 전국 시·도 건축사회와 공유",
+    "body": [
+      "서울특별시건축사회가 전국 시·도 건축사회와 업무협약을 맺고 산하 **서울건축산업연구원**의 연구 성과를 공유·활용하는 협력 체계를 만들고 있다. 지난 9월부터 **울산·전북·제주·대구·대전·광주** 6곳과 협약했고, 강원·인천이 협약을 앞두고 있다."
+    ],
+    "facts": [
+      "공유 연구 ①: 「설계의도 구현 민간분야 적용기준 정립」",
+      "공유 연구 ②: 「건축물의 설계 표준계약서 개선안 및 해설서」",
+      "공유 연구 ③: 「건축사 설계업무 표준견적서 개발」",
+      "협약 현황: **6개** 시·도 체결, **2개** 예정"
+    ],
+    "body_after": [
+      "민간 설계대가 기준이 2027년 3월 적용을 앞둔 만큼, 계약서·견적서 표준안은 실무에서 곧 참고할 자료가 된다."
+    ],
+    "source": {
+      "outlet": "건축사신문",
+      "links": [
+        {
+          "text": "기사",
+          "url": "https://www.ancnews.kr/news/articleView.html?idxno=21509"
+        }
+      ]
+    },
+    "src_date": "2026-11-30",
+    "topic": "제도규제"
+  },
+  "intl_feature": [
+    {
+      "kicker": "HOUSE · AUSTRALIA",
+      "title": "도시의 '헛간' — 푸만 아키텍츠, 멜버른 이스트브런즈윅 주택",
+      "image": "https://static-2026.dezeen.com/uploads/2026/11/taranaki-fooman-architecture-residential-australia-melbourne-timber_dezeen_2364_hero.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "푸만 아키텍츠(Foomann Architects)가 멜버른 이스트브런즈윅의 길고 좁은 대지에 지은 2층·침실 3개 주택 **'타라나키 애비뉴'**다. 보수가 불가능했던 기존 건물을 허물고 **'어반 반(urban barn)'**을 닮은 집을 세웠다.",
+        "외벽은 은빛 **스프루스 판재**, 북향 유리면에는 가느다란 **스포티드검 기둥**을 세웠다. 아트 스튜디오는 골함석으로 마감했고, 2층 창에는 타공 메시와 전동 블라인드를 달았다. 북쪽은 층고 높이의 미닫이 유리문과 정원 테라스로 열리며, 2층 돌출부가 그늘을 만든다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "MUSIC CENTRE · FINLAND",
+      "title": "투르쿠 음악센터 '푸가' 개관 — PES-아키텍츠, 1,342석 콘서트홀",
+      "image": "https://images.adsttc.com/media/images/6b0c/677a/98bf/8f01/883a/2102/medium_jpg/pes-architects-recently-opened-finnish-music-centre-fuuga-photographed-by-marc-goodwin_1.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "핀란드 투르쿠의 **음악센터 푸가(Fuuga)**가 **11월 18일** 시민에게 문을 열었다. 설계는 PES-아키텍츠가 하르텔라, WSP 핀란드와 협력해 맡았고 발주는 투르쿠시다. 연면적은 **1만 5,300㎡**.",
+        "**1,342석** 콘서트홀과 **321석** 다목적홀을 갖춘 투르쿠 필하모닉의 새 집이다. 1층 레스토랑, 옥상 레스토랑과 와인바, 공공 테라스와 옥상 정원이 들어갔고, 옥상 태양광 패널 **260장**이 연간 에너지의 약 **3분의 1**을 댄다. 사진은 마크 굿윈(Archmospheres)이 찍었다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189385/pes-architects-recently-opened-music-centre-fuuga-in-turku-photographed-by-marc-goodwin"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "프로젝트"
+    }
+  ],
+  "intl_grid": [
+    {
+      "kicker": "RESEARCH · AFRICA",
+      "title": "라고스·알렉산드리아, UN 예측보다 빨리 가라앉는다",
+      "image": "https://static-2026.dezeen.com/uploads/2026/11/africa-cities-sinking-research_dezeen_2364_col_1.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "《사이언스 어드밴시스》에 실린 연구가 ESA 센티넬-1 위성 레이더로 아프리카 해안 **20개 도시**를 분석했다. 알렉산드리아가 연 약 **6mm**, 라고스가 약 **5mm**, 루안다가 약 **3.8mm** 가라앉는 것으로 나타나 2021년 IPCC 추정보다 빠르다.",
+        "주요 의심 원인은 지하수 채취다. 해수면 상승 최악 시나리오(98백분위)에서는 **700만 명 이상**, 건물 **100만 동 이상**, 자산 약 **1,800억 달러**가 영향을 받는다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/11/30/lagos-alexandria-africa-cities-sinking-research/"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "도시재생"
+    },
+    {
+      "kicker": "INSTALLATION · CANADA",
+      "title": "'미친 캔틸레버' — 토론토대 앞 석재 구조물 '더 롱 리치'",
+      "image": "https://static-2026.dezeen.com/uploads/2026/11/hero-the-long-reach-webb-yates-groupwork_dezeen_2364_col_0.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "그룹워크와 웹 예이츠가 토론토대 건축·조경·디자인대학 앞에 세운 높이 **9m**의 설치작이다. 프리캐스트 석재 기둥과 보를 **포스트텐션**으로 엮은 3다리 프레임이 **6.5m** 돌출한다.",
+        "마찰 접합부는 웹 예이츠가 이번 작업을 위해 개발했다. 끝에는 약 **3톤**의 거친 돌을 균형추로 달았고, 목재 통나무 3개가 가새 역할을 한다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates/"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "HOUSING · UN-HABITAT",
+      "title": "UN-해비타트, 글로벌 '주거 지식 플랫폼' 공개",
+      "image": "https://images.adsttc.com/media/images/6b0d/5107/98bf/8f01/883a/229a/newsletter/un-habitat-launches-housing-knowledge-platform-to-address-the-global-housing-crisis_1.jpg?1796034833",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "UN-해비타트가 **11월 27일** 나이로비 '모두를 위한 적정 주거' 전문가 실무그룹 3차 회의에서 온라인 **주거 지식 플랫폼**을 공개했다. 흩어진 주택 데이터·국가 정책·연구·교육자료·해법 사례를 한곳에 모았다.",
+        "'세계도시보고서 2026'은 최대 **34억 명**이 적정 주거를 누리지 못하고, **10억 명 이상**이 비공식 정주지에 산다고 본다. 실무그룹의 권고안은 2029년 유엔해비타트총회에 올라갈 예정이다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189402/un-habitat-launches-housing-knowledge-platform-to-address-the-global-housing-crisis"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "REFURBISHMENT · SEOUL",
+      "title": "해방촌 붉은 골목의 근린상가 — 텍소드 아키텍츠 리모델링",
+      "image": "https://images.adsttc.com/media/images/6b09/9566/3a16/4b00/0109/3141/medium_jpg/1_main_image.jpg?1795790201",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "텍소드 아키텍츠(이예슬·백남혁)가 **1980년대 말** 붉은 벽돌 다세대주택을 근린상가로 바꿨다. 부채꼴 경사지 대지에서 반지하와 지상 2개 층을 수평·수직으로 확장하고 **3층**을 더했다.",
+        "연면적 **154㎡**, 2026년 준공. 시공은 CNA건설, 구조는 한구조엔지니어링이 맡았다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189340/haebangchons-red-alleys-neighborhood-commercial-building-texod-architects"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "도시재생"
+    }
+  ],
+  "korea": [
+    {
+      "kicker": "공모 · 도시재생",
+      "title": "연풍면 도시재생뉴딜 플랫폼·라운지 건립 설계공모 — 연면적 3,360㎡, 공사비 134억",
+      "body": [
+        "충북 괴산군 연풍면 삼풍리 일원의 **플랫폼 및 라운지 건립** 기본·실시설계 일반설계공모가 11월 30일 공고됐다. 연면적 **3,360㎡**, 예정 설계비 **6.2억원**, 공사비 **134억원**이며 용도는 제1·2종 근린생활시설이다.",
+        "참가등록 마감 **12월 7일**, 결과 발표는 2027년 2월 1일 이내, 심사위원은 9인이다."
+      ],
+      "source": {
+        "outlet": "jootek",
+        "links": [
+          {
+            "text": "공모 정보",
+            "url": "https://jootek.com/folio/contests/19360"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "공모 · 교육시설",
+      "title": "한국인공지능고 기숙사 증축 설계공모 — 연면적 14,562㎡, 공사비 106억",
+      "body": [
+        "강원 화천군 화천읍 소재 학교의 **기숙사 증축공사** 제안설계공모다. 연면적 **14,562㎡**, 설계비 **5.3억원**, 공사비 **106억원**.",
+        "참가등록 마감 **12월 7일**, 결과 발표 2027년 1월 22일, 심사위원 9인."
+      ],
+      "source": {
+        "outlet": "jootek",
+        "links": [
+          {
+            "text": "공모 정보",
+            "url": "https://jootek.com/folio/contests/19355"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "공모 · 교육연구시설",
+      "title": "전주교대 대학본부동 리모델링 제안공모(재공고) — 연면적 4,750㎡, 공사비 100억",
+      "body": [
+        "전북 전주시 완산구 동서학동 전주교대 **대학본부동 리모델링** 제안공모가 재공고됐다. 연면적 **4,750㎡**, 설계비 **6.3억원**, 공사비 **100억원**.",
+        "참가 일정은 12월 7일 시작, 결과 발표는 2027년 1월 8일, 심사위원 7인이다."
+      ],
+      "source": {
+        "outlet": "jootek",
+        "links": [
+          {
+            "text": "공모 정보",
+            "url": "https://jootek.com/folio/contests/19359"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "공모 · 공공임대",
+      "title": "(긴급) 호천마을 통합공공임대주택 복합개발 건축설계 공모 — 연면적 1,143㎡",
+      "body": [
+        "호천마을 **통합공공임대주택 복합개발사업** 건축설계용역 공모가 11월 30일 공고됐다. 연면적 **1,143㎡**, 설계비 **1.4억원**, 공사비 **20.5억원**.",
+        "등록은 12월 8일 시작, 결과 발표는 2027년 3월 10일이다."
+      ],
+      "source": {
+        "outlet": "jootek",
+        "links": [
+          {
+            "text": "공모 정보",
+            "url": "https://jootek.com/folio/contests/19357"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "학교시설 · 정책 세미나",
+      "title": "학교시설 사전기획 실효성은? — 대한건축학회 세미나, 구속력·사후연계 한계 지적",
+      "body": [
+        "11월 26일 대한건축학회 건축센터에서 **'학교시설 사전기획의 실효성 진단과 정책 개선 방향'** 세미나가 열렸다. 김석기 선기획 사장은 신청 시기 제약, **구속력 부족**, 검토 기준 모호성, 사후관리 연계 부족을 한계로 짚었다.",
+        "문정석 건축사는 학교별 참여자 범위 설정, 예비비 등을 활용한 스페이스 프로그램 조정의 유연성, 기획자가 참여하는 **사후기획** 마련을 제안했다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.ancnews.kr/news/articleView.html?idxno=21511"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "수상 그 후 · 주택",
+      "title": "[수상 그 후] 여주 '시백당' — 한 대지에 3대, 2024 경기도건축문화상 은상",
+      "body": [
+        "홍만식 건축사·리슈 건축사사무소의 **시백당(時泊堂)**은 경기 여주 남한강변 대지 **657㎡**, 연면적 **464.66㎡**의 2층 철근콘크리트 주택이다.",
+        "선친이 지은 집은 모친의 집으로 대수선해 남기고, 자녀 세대의 새집을 별동으로 증축했다. 새집은 강 흐름과 나란한 'ㄷ'자, 옛집의 자연석 외벽과 붉은 벽돌 담장을 함께 썼다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.ancnews.kr/news/articleView.html?idxno=21507"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "수상"
+    },
+    {
+      "kicker": "지역답사 · 근대유산",
+      "title": "영주 근대역사문화거리 '관사골' — 보존과 활용 사이",
+      "body": [
+        "1930년대 철도관사가 들어서며 형성된 영주 **관사골**은 2018년 광복로와 함께 근대역사문화거리로 등록됐다. 김현태 건축사는 철도관사 두 동의 보수정비 설계를 맡았다.",
+        "4호 관사는 체험·전시·강연·작가 작업실·카페를 담는 복합공간으로 계획했으나 준공 후 활용되지 못하다 최근 카페로 리모델링해 문을 열었다. 보존 설계와 운영 연계의 과제를 보여준다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.ancnews.kr/news/articleView.html?idxno=21504"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "도시재생"
+    }
+  ],
+  "briefs": [
+    {
+      "title": "일본 나기 '나기코 유치원' — 연면적 2,808㎡",
+      "body": "2024년 준공한 일본 오카야마현 나기의 유치원. ArchDaily에 소개됐다.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189293/nagikko-kindergarten"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "스튜디오 Mc+G, 마이애미비치 델라노 호텔서 1947년 원형 발굴",
+      "body": "복원 과정에서 천체풍 인테리어, 조각적 기둥, 중층 브리지 등 1947년 요소가 드러났다.",
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.designboom.com/architecture/studio-mcg-uncovers-the-forgotten-architecture-of-miami-beachs-iconic-delano-hotel/"
+          }
+        ]
+      },
+      "topic": "프로젝트"
+    },
+    {
+      "title": "알루미늄 복합 외피·대나무 실내 — 아르메니아 '라부' 이동식 주거",
+      "body": "RE 뷰로가 설계한 모바일 홈 유닛. designboom 소개.",
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.designboom.com/architecture/aluminum-composite-shell-bamboo-interior-lavvu-mobile-home-unit-armenia-re-buro/"
+          }
+        ]
+      },
+      "topic": "프로젝트"
+    },
+    {
+      "title": "스탠텍, 캘리포니아 댐 10년 7,500만 달러 계약 수주",
+      "body": "스탠텍이 캘리포니아 댐 사업을 10년간 맡는 **7,500만 달러** 규모 계약을 땄다.",
+      "source": {
+        "outlet": "Construction Dive",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.constructiondive.com/news/stantec-wins-california-dam-contract/875921/"
+          }
+        ]
+      },
+      "topic": "프로젝트"
+    },
+    {
+      "title": "터너, 예일뉴헤이븐병원 4.62억 달러 신경과학센터 준공",
+      "body": "애덤스 신경과학센터는 코네티컷 역사상 같은 유형 최대 프로젝트다.",
+      "source": {
+        "outlet": "Construction Dive",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.constructiondive.com/news/turner-connecticut-yale-neurosciences-construction/875910/"
+          }
+        ]
+      },
+      "topic": "프로젝트"
+    },
+    {
+      "title": "마리암 이수푸의 선택 — 메리엠 샤바니, '향후 20년 가장 영향력 있을 건축가'",
+      "body": "Dezeen '20x20' 시리즈의 인터뷰.",
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/11/30/meriem-chabani-interview-20x20-mariam-issoufous/"
+          }
+        ]
+      },
+      "src_date": "2026-11-30",
+      "topic": "프로젝트"
+    }
+  ],
+  "cardnews": [
+    {
+      "slug": "kanal-pompidou-brussels",
+      "tag": "PROJECT",
+      "title": "시트로엥 차고가 '제3의 장소'로 — 브뤼셀 칸알",
+      "ref": {
+        "section": "top"
+      },
+      "bg": 0,
+      "photo_query": "brussels architecture",
+      "slides": [
+        {
+          "heading": "차고가\n문화시설로",
+          "body": "브뤼셀 칸알-퐁피두센터, 4만㎡의 산업유산 재생"
+        },
+        {
+          "heading": "WHAT",
+          "body": "1933~34년 지은 시트로엥 차고를 시각예술·건축·무용·연극·영화·음악 복합시설로 바꿨다."
+        },
+        {
+          "heading": "WHO",
+          "body": "EM2N, noAarchitecten, 서종베이츠가 꾸린 아틀리에 칸알이 설계했다."
+        },
+        {
+          "heading": "CONCEPT",
+          "body": "집과 직장 사이의 '제3의 장소'. 시민과 단체가 제작·공연·모임에 쓸 수 있게 열어뒀다."
+        },
+        {
+          "heading": "MATERIAL",
+          "body": "전면 쇼룸과 뒤편 대형 공장 공간 구조를 살리고 유리·철·콘크리트로 다듬었다."
+        }
+      ]
+    },
+    {
+      "slug": "africa-cities-sinking",
+      "tag": "RESEARCH",
+      "title": "UN 예측보다 빨리 가라앉는 아프리카 해안 도시",
+      "ref": {
+        "section": "intl_grid",
+        "index": 0
+      },
+      "bg": 1,
+      "photo_query": "lagos nigeria",
+      "slides": [
+        {
+          "heading": "가라앉는\n해안 도시들",
+          "body": "위성 레이더가 드러낸 아프리카 20개 도시의 침하"
+        },
+        {
+          "heading": "RATE",
+          "body": "알렉산드리아 연 6mm, 라고스 약 5mm, 루안다 약 3.8mm. 2021년 IPCC 추정보다 빠르다."
+        },
+        {
+          "heading": "CAUSE",
+          "body": "주요 의심 원인은 지하수 채취. 연구진은 지상 관측 자료가 더 필요하다고 본다."
+        },
+        {
+          "heading": "RISK",
+          "body": "최악 시나리오에서 700만 명 이상, 건물 100만 동 이상, 자산 약 1,800억 달러가 영향권이다."
+        }
+      ]
+    },
+    {
+      "slug": "fuuga-turku-music-centre",
+      "tag": "PROJECT",
+      "title": "투르쿠 음악센터 푸가 개관",
+      "ref": {
+        "section": "intl_feature",
+        "index": 1
+      },
+      "bg": 2,
+      "photo_query": "concert hall architecture",
+      "slides": [
+        {
+          "heading": "투르쿠의\n새 음악당",
+          "body": "PES-아키텍츠의 음악센터 푸가가 문을 열었다"
+        },
+        {
+          "heading": "HALLS",
+          "body": "1,342석 콘서트홀과 321석 다목적홀. 투르쿠 필하모닉의 새 집이다."
+        },
+        {
+          "heading": "SCALE",
+          "body": "연면적 1만 5,300㎡. 11월 18일 시민에게 공개됐다."
+        },
+        {
+          "heading": "ENERGY",
+          "body": "옥상 태양광 패널 260장이 연간 에너지의 약 3분의 1을 공급한다."
+        }
+      ]
+    }
+  ]
+}
