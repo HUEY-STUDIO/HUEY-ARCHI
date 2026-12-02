@@ -1,0 +1,529 @@
+{
+ "vol": "VOL.01  NO.108",
+ "editor": "HUEY",
+ "counts": {
+  "total": 20,
+  "intl": 14,
+  "kr": 6
+ },
+ "outlets": [
+  "Dezeen",
+  "ArchDaily",
+  "Competitions.archi",
+  "건축사신문",
+  "건축사뉴스",
+  "건축공간연구원",
+  "jootek"
+ ],
+ "teasers": [
+  {
+   "title": "헤르조그&드뫼롱 멤피스 미술관",
+   "desc": "12월 6일 개관 — 미시시피 절벽 위 벽돌 파빌리온",
+   "label": "PROJECT"
+  },
+  {
+   "title": "오만 식물원 12월 10일 개장",
+   "desc": "그림쇼, 20년 걸린 496ha 식물원",
+   "label": "PROJECT"
+  },
+  {
+   "title": "민간 설계대가 법제화 2027년 3월",
+   "desc": "개정 건축사법, 민간 발주에도 기준 준용",
+   "label": "REGULATION"
+  },
+  {
+   "title": "제22회 건축의 날 12월 3일",
+   "desc": "국토대전·녹색건축한마당 등 5개 행사",
+   "label": "AWARDS"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 미술관",
+  "lede": "미시시피 절벽 위 벽돌 파빌리온 — 헤르조그&드뫼롱의 멤피스 아트 뮤지엄, 12월 6일 개관",
+  "lede_em": "12월 6일 개관",
+  "image": "https://static-2026.dezeen.com/uploads/2026/12/memphis-art-museum-tennessee-herzog-meuron_dezeen_2364_hero-1024x576.jpg",
+  "image_label": "DEZEEN",
+  "caption": "멤피스 아트 뮤지엄 ⓒ Houston Cofield / Dezeen",
+  "body": [
+   "스위스 건축사무소 **헤르조그&드뫼롱**이 설계한 멤피스 아트 뮤지엄이 **12월 6일** 개관한다. 미국 테네시주 멤피스 프런트 스트리트 **55번지**, 미시시피강 절벽 위 부지다. 기존 오버턴 공원에서 옮겨 오는 신축 이전이며, 부지는 예전에 주차장과 소방서가 있던 자리다.",
+   "건물은 사다리꼴 기단 위에 중정을 품은 단층 직사각형 파빌리온을 얹은 구성이다. 전시실·로비·숍·카페는 상층에 두고, 기단에는 주차장·수장고·하역장을 넣었다. 뒤쪽 파사드에는 넓은 전망창 두 개를 냈다.",
+   "외장은 조지아주 포트밸리에서 만든 **칼슘실리케이트 벽돌**이다. 고온 소성 없이 만든 모래빛 벽돌로, 절벽 지층의 색을 닮았다. 내부에는 남부 옐로 파인 중심의 **집성 매스팀버**를 그대로 드러냈고, 중정은 아카시아(로커스트) 목재 패널로 마감했다.",
+   "설계는 헤르조그&드뫼롱이 디자인 컨설턴트, **archimania**가 설계 감리 건축사, **OLIN**이 조경을 맡았다. 사이니지는 펜타그램이 디자인했다."
+  ],
+  "source": {
+   "outlet": "Dezeen",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.dezeen.com/2026/12/02/herzog-de-meuron-the-memphis-art-museum-tennesseee/"
+    }
+   ]
+  },
+  "src_date": "2026-12-02",
+  "topic": "프로젝트"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "",
+  "image_label": "건축사신문",
+  "title": "민간 설계대가 법제화, 2027년 3월 시행 — 성패는 현장 실천에",
+  "body": [
+   "국토교통부 설계대가 기준을 민간 발주에도 준용하도록 한 개정 건축사법이 **2027년 3월** 시행을 앞두고 있다. 법적 근거 없이 출혈경쟁·덤핑이 만연했던 민간 시장에 처음 기준이 생기는 셈이다."
+  ],
+  "facts": [
+   "의미: 민간 건축 수주에도 설계대가 기준 준용",
+   "시행: **2027년 3월**",
+   "과제: 건축허가 신청 시 표준계약서·대가 산출 내역 첨부, 지자체 관리·감독 지침 보완",
+   "한계: 현실과 맞지 않는 요율 체계 조정, 불공정 계약 관행 자정 장치 필요"
+  ],
+  "body_after": [
+   "전북특별자치도건축사회 이성영 건축사는 칼럼에서 적정 대가를 받는 만큼 설계 품질과 책임도 함께 증명해야 제도에 대한 사회적 지지가 유지된다고 짚었다. (필자 의견 칼럼)"
+  ],
+  "source": {
+   "outlet": "건축사신문",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.ancnews.kr/news/articleView.html?idxno=21502"
+    }
+   ]
+  },
+  "src_date": "2026-11-30",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "공공 · 식물원",
+   "title": "그림쇼, 오만 식물원 — 496ha에 여덟 서식지, 12월 10일 개장",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/oman-botanical-gardens-grimshaw-architecture-public-ecological-destination-arup_dezeen_1704_hero-1024x576.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "알 하자르 산맥 기슭 **496ha** 부지에 오만의 여덟 가지 서식지를 재현한 식물원이다. 여섯은 반건조 협곡과 능선에 야외로 조성하고 둘은 온실 안에 넣었다. 약 **1,500종**의 자생 식물을 선보인다.",
+    "**그림쇼**가 아룹과 설계한 초승달 모양의 두 바이옴이 핵심이다. 도파르 산악 바이옴은 **17,600㎡**에 높이 15m의 내부 암벽이 있고, 55m 그늘 다리와 **210m** 다리로 하자르 산악 바이옴과 이어진다. 고성능 파사드와 외부 차양, 혼합 환기를 적용했다. 20년 넘게 추진한 프로젝트로 12월 10일 문을 연다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/02/grimshaw-oman-botanic-gardens/"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "호텔 · 알프스",
+   "title": "헤르조그&드뫼롱, 스위스 알프스 '그랜드 호텔 존넨호프' — 샬레풍 두 날개",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps-hero_dezeen_2364_col_0-1024x576.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "스위스 알프스 가슈타트 일대에서 **1914년** 건물에 대칭형 두 날개를 덧붙이는 호텔 계획안이다. 기존 건물의 바닥 면적 안에서 증축한다. 객실은 **31실**이고 레스토랑·바, 헬스장, 실내외 수영장 6개를 갖춘 스파, 스키 시설이 들어간다.",
+    "외장은 낙엽송, 구조는 가문비·물푸레 엔지니어드 목재이며 경사지붕에는 태양광 슁글을 얹는다. 인테리어는 Festen, 조경은 Jean Mus & Compagnie가 맡았고 **2027년 12월** 개관 예정이다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "프로젝트"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "공연장 · 모로코",
+   "title": "ZHA '라바트 왕립극장' — 부레그레그강변 2.7만㎡ 공연예술센터",
+   "image": "https://images.adsttc.com/media/images/6b0d/8015/98bf/8f01/883a/245b/newsletter/theatre-royal-de-rabat-zha_14.jpg?1796047031",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "자하 하디드 아키텍츠(ZHA)가 모로코 라바트와 살레 사이 부레그레그 강변에 지은 **27,000㎡** 규모 공연예술센터다. 2026년 준공했고 현지 건축사 Omar Alaoui Architectes가 설계 감리를 맡았다. 구조는 AKT II, 파사드는 Newtecnic·Bollinger & Grohmann이 참여했다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189424/theatre-royal-de-rabat-zha"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "재난 · 멕시코",
+   "title": "규모 6.8 치아파스 지진 — 교회·성당 등 문화유산 피해",
+   "image": "https://images.adsttc.com/media/images/6b0e/ab65/98bf/8f01/883a/2873/newsletter/magnitude-earthquake-strikes-southern-mexico-as-seismic-activity-continues-along-the-pacific-ring-of-fire_3.jpg?1796123524",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "11월 30일 멕시코 남부 치아파스에서 규모 **6.8** 지진이 발생했다. 진원 깊이는 약 **145km**여서 지표 피해가 제한됐고, 학교 14곳·공공건물 13곳·주택 7채·병원 5곳에서 균열·유리 파손 등 비구조 피해가 보고됐다.",
+    "투스틀라 구티에레스 산마르코스 대성당 볼트에 균열이 생겼고, 산크리스토발 데 라스 카사스에서는 교회 3곳과 MUSAC 박물관 피해가 확인됐다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189508/magnitude-earthquake-strikes-southern-mexico-as-seismic-activity-continues-along-the-pacific-ring-of-fire"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "재난유산"
+  },
+  {
+   "kicker": "설계공모 · 이탈리아",
+   "title": "브루녜라 퓨투라 국제설계공모 — 옛 공업부지에 캠퍼스·주거 100세대",
+   "image": "",
+   "image_label": "COMPETITIONS.ARCHI",
+   "body": [
+    "테라비바가 주최하는 2단계 국제 공모다. 이탈리아 북동부 브루녜라의 옛 공업부지에 국제 캠퍼스, 강당, 주거 약 **100세대**, 중앙광장과 수로, 보행·자전거 동선을 갖춘 새 도시 구역을 제안한다.",
+    "1단계 제출 **2027년 3월 26일**, 2단계 5월 21일, 최종 발표 6월 7일. 총상금 **최대 3만 유로**(1등 1.4만 유로)이며 학생·건축가·도시계획가 등 누구나 개인·팀으로 참가할 수 있다."
+   ],
+   "source": {
+    "outlet": "Competitions.archi",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://competitions.archi/competition/brugnera-futura-competition/"
+     }
+    ]
+   },
+   "src_date": "2026-11-24",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "주택 · 코스타리카",
+   "title": "K10 스튜디오 '마레아스 홈즈' — 타마린도 3,500㎡ 주거",
+   "image": "https://images.adsttc.com/media/images/6b10/4d1f/c1e6/c900/01d6/3dae/newsletter/Mareas_1-K10-Aicon-Hacienda_Pinilla_AlvaroFonseca_DepthLens-22.jpg?1796230588",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "코스타리카 타마린도에 K10 스튜디오가 설계한 연면적 **3,500㎡** 규모의 주거 프로젝트다. 알바로 폰세카가 촬영한 사진과 함께 ArchDaily에 소개됐다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189660/mareas-homes-k10-studio"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "프로젝트"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "설계공모 · 전남 장흥",
+   "title": "「공예태후 역사문화자원 개발사업」 건축 설계공모 — 연면적 258㎡, 공사비 23.3억",
+   "body": [
+    "전남 장흥군 관산읍 옥당리 212 일원에서 시행하는 일반설계공모다. 연면적 **258㎡**, 예정 설계비 **1.9억 원**, 예정 공사비 **23.3억 원**이며 심사위원은 7인이다.",
+    "참가등록은 **12월 9일** 시작하고 결과 발표는 2027년 1월 29일이다."
+   ],
+   "source": {
+    "outlet": "jootek",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19364"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "행사 · 건축문화",
+   "title": "국토교통부, 사흘간 건축문화행사 5개 — 국토대전·건축의 날·건축문화대상",
+   "body": [
+    "12월 2~4일 서울 을지로 페럼타워와 드래곤시티 호텔에서 열린다. 2일 국토대전은 8개 부문 **25개** 작품을 시상했고 대통령상은 남해군 해안조망 경관행정이 받았다.",
+    "3일 제22회 건축의 날(주제 '건축은 모두의 예술', 유공자 **33점** 포상), 3~4일 녹색건축한마당, 4일 제35회 한국건축문화대상 시상식(**46점**)이 이어진다. 공공분야 대상은 서울시립 서서울미술관(더시스템랩건축사사무소)."
+   ],
+   "source": {
+    "outlet": "건축사뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.a-news.kr/news/articleView.html?idxno=14057"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "수상"
+  },
+  {
+   "kicker": "정책 · 건설경기",
+   "title": "내년 주택경기, 공공주도 공급 확대로 '공공발주 비중 커질 것'",
+   "body": [
+    "대한건설정책연구원은 2027년 건설경기가 완만히 개선되나 회복 속도는 제한적이라고 전망했다. 건설공사비지수는 올 9월 기준 2020년 대비 **39.5%** 누적 상승했다.",
+    "정부는 도심 유휴부지 **6만 호**를 신속 공급하고 공공택지 착공 기간을 68개월에서 **37개월**로 줄였다. 2027년은 8·13 대책의 실행 단계로, 공공발주 비중이 커질 전망이다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21521"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "연구 · 역사문화권",
+   "title": "역사문화권 정비 선도사업, 지역 장기계획과 연계해야 — 건축공간연구원",
+   "body": [
+    "건축공간연구원은 제1차 선도사업 4곳(강릉·나주·함안·해남)을 진단했다. 토지 확보, 매장유산 조사, 설계 변경·인허가에 시간이 걸렸고 연차별 예산 집행이 현장 준비와 맞지 않았다.",
+    "선도사업을 장기 정비 계획 안의 개별 사업으로 운영하고 전략계획을 법정계획으로 도입하자고 제안했다. 개선안은 제2차 역사문화권 정비기본계획(**2027~2031**)에 반영된다."
+   ],
+   "source": {
+    "outlet": "건축공간연구원",
+    "links": [
+     {
+      "text": "보도자료",
+      "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7718&tag=&nPage=1"
+     }
+    ]
+   },
+   "src_date": "2026-11-30",
+   "topic": "재난유산"
+  },
+  {
+   "kicker": "정책 · 안전",
+   "title": "K-CPTED 정책포럼, 12월 8일 국회서 범죄예방 환경설계 법·제도 공청회",
+   "body": [
+    "건축공간연구원이 황희 의원 등과 **12월 8일** 오후 2시 국회의원회관에서 연다. 건축법 실효성 제고와 건축심의제도 개선, 국회 발의 범죄예방 관련 법안 **3건** 검토 결과를 발표한다.",
+    "종합토론에서는 제도 간 중복·공백, 적용 대상의 적정성, 비용 부담과 실행 주체가 쟁점으로 다뤄진다."
+   ],
+   "source": {
+    "outlet": "건축공간연구원",
+    "links": [
+     {
+      "text": "보도자료",
+      "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7739&tag=&nPage=1"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "전시·문화 · 서울",
+   "title": "윌모트 '한화 퐁피두센터 서울' — 63빌딩 저층부 1.2만㎡",
+   "image": "https://images.adsttc.com/media/images/6b0d/6a30/098c/a801/8ad3/479b/newsletter/wilmotte-and-associes-hanwha-center-extends-centre-pompidous-presence-to-seoul_19.jpg?1796041407",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "여의도 63빌딩 저층부 **12,000㎡**를 고쳐 6월 4일 문을 연 퐁피두센터 분관이다. Wilmotte & Associés가 '덜어내는 건축'으로 기존 철골 구조 안에 다섯 개 층의 유연한 전시 공간을 파냈다.",
+    "임시전시 **1,400㎡**, 한국미술 **1,650㎡** 공간과 강당·조각정원이 있고, 곡면 접합유리 모듈의 이중 파사드가 반투명한 볼륨을 만든다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1040817/centre-pompidou-expands-to-seoul-with-hanwha-center-by-wilmotte-and-associes"
+     }
+    ]
+   },
+   "topic": "프로젝트"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "보위 컨셉트 호텔 — 브라질 치라덴치스 500㎡",
+   "body": "L-ARA 아르키테투라가 설계한 연면적 500㎡ 호텔.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189455/bowi-concept-hotel-l-ara-arquitetura"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "에스토릴 3 하우스 — 포르투갈 500㎡ 주택",
+   "body": "프라그멘투스가 포르투갈 에스토릴에 지은 연면적 500㎡ 주택.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189460/estoril-3-house-fragmentos"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "베데스다 레지던스 — 데사이 치아 아키텍처",
+   "body": "미국 메릴랜드 베데스다의 주택 프로젝트.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "베센호프 — 라이덴 공동주택, VLOT 아키텍텐",
+   "body": "네덜란드 라이덴에 VLOT architecten이 설계한 주거 프로젝트.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1187921/bessenhof-vlot-architecten"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "마구간의 재탄생 — 승마 공간 용도변경 에세이",
+   "body": "옛 마구간을 주택 등으로 바꿀 때 원래의 평면 구조가 설계를 좌우한다는 ArchDaily 기획 에세이.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189391/built-for-another-body-adaptive-reuse-of-equestrian-spaces"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "'아마존 리버 드웰러스' 국제 설계공모 — 상금 1.5만 유로",
+   "body": "마감 2027년 2월 17일, 총상금 15,000유로의 아이디어 공모.",
+   "source": {
+    "outlet": "Competitions.archi",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://competitions.archi/competition/amazon-river-dwellers/"
+     }
+    ]
+   },
+   "topic": "설계공모"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "memphis-art-museum",
+   "tag": "PROJECT",
+   "title": "절벽 위 벽돌 파빌리온 — 멤피스 아트 뮤지엄",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "memphis tennessee mississippi river",
+   "slides": [
+    {
+     "heading": "미시시피 절벽 위\n벽돌 미술관",
+     "body": "헤르조그&드뫼롱의 멤피스 아트 뮤지엄, 12월 6일 개관"
+    },
+    {
+     "heading": "WHERE",
+     "body": "테네시주 멤피스 프런트 스트리트 55번지. 옛 주차장·소방서 자리로, 오버턴 공원에서 옮겨 온다."
+    },
+    {
+     "heading": "FORM",
+     "body": "사다리꼴 기단 위에 중정을 품은 단층 파빌리온. 전시실은 상층, 주차·수장·하역은 기단에 넣었다."
+    },
+    {
+     "heading": "MATERIAL",
+     "body": "고온 소성 없이 만든 칼슘실리케이트 벽돌과 남부 옐로 파인 집성 매스팀버를 그대로 드러냈다."
+    },
+    {
+     "heading": "TEAM",
+     "body": "헤르조그&드뫼롱이 디자인 컨설턴트, archimania가 설계 감리, OLIN이 조경을 맡았다."
+    }
+   ]
+  },
+  {
+   "slug": "oman-botanic-garden",
+   "tag": "PROJECT",
+   "title": "20년 걸린 496ha — 그림쇼의 오만 식물원",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 1,
+   "photo_query": "botanical garden greenhouse",
+   "slides": [
+    {
+     "heading": "여덟 서식지를\n한 곳에",
+     "body": "그림쇼의 오만 식물원, 12월 10일 개장"
+    },
+    {
+     "heading": "SITE",
+     "body": "알 하자르 산맥 기슭 496ha. 여섯 서식지는 야외, 둘은 온실 안에 있다."
+    },
+    {
+     "heading": "BIOME",
+     "body": "도파르 산악 바이옴은 17,600㎡에 높이 15m의 내부 암벽을 품고, 55m 그늘 다리로 진입한다."
+    },
+    {
+     "heading": "LINK",
+     "body": "210m 다리가 더 건조하고 서늘한 하자르 산악 바이옴과 연결한다."
+    },
+    {
+     "heading": "CLIMATE",
+     "body": "고성능 파사드, 외부 차양, 혼합 환기. 약 1,500종 자생 식물을 선보인다."
+    }
+   ]
+  },
+  {
+   "slug": "private-design-fee-law",
+   "tag": "REGULATION",
+   "title": "민간 설계대가 법제화 — 2027년 3월 시행",
+   "ref": {
+    "section": "side"
+   },
+   "bg": 2,
+   "photo_query": "architect drawing desk blueprint",
+   "slides": [
+    {
+     "heading": "민간 설계에도\n대가 기준이 생긴다",
+     "body": "개정 건축사법, 2027년 3월 시행"
+    },
+    {
+     "heading": "WHAT",
+     "body": "국토교통부 설계대가 기준을 민간 발주에도 준용하도록 한 개정 건축사법."
+    },
+    {
+     "heading": "WHY",
+     "body": "법적 근거 없이 출혈경쟁과 덤핑이 만연했던 민간 시장에 처음 기준이 생긴다."
+    },
+    {
+     "heading": "TO-DO",
+     "body": "건축허가 신청 시 표준계약서·대가 산출 내역 첨부, 지자체 관리·감독 지침 보완이 필요하다."
+    },
+    {
+     "heading": "RESPONSIBILITY",
+     "body": "적정 대가를 받는 만큼 도면 품질과 감리 책임도 함께 증명해야 한다."
+    }
+   ]
+  }
+ ]
+}
