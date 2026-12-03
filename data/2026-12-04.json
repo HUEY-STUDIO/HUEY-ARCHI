@@ -1,0 +1,502 @@
+{
+ "vol": "VOL.01  NO.109",
+ "editor": "HUEY",
+ "outlets": [
+  "Designboom",
+  "Dezeen",
+  "ArchDaily",
+  "건축사신문",
+  "jootek",
+  "국토교통부"
+ ],
+ "teasers": [
+  {
+   "title": "소규모 주거용 위반건축물 양성화",
+   "desc": "12월 17일부터 18개월 신고",
+   "label": "POLICY"
+  },
+  {
+   "title": "PLP, 도쿄 NYK 신본사",
+   "desc": "지상 19층·연면적 6.9만㎡",
+   "label": "PROJECT"
+  },
+  {
+   "title": "세움터 한국건축규정 체크리스트",
+   "desc": "용도별 샘플 5종 보급",
+   "label": "PRACTICE"
+  },
+  {
+   "title": "에코1고 교사신축 설계공모",
+   "desc": "공사비 389억 · 12월 11일 마감",
+   "label": "COMPETITION"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 오피스",
+  "lede": "마루노우치에 서는 '바다의 파사드' — PLP 아키텍처의 NYK 도쿄 신본사, 2033년 준공",
+  "lede_em": "PLP 아키텍처의 NYK 도쿄 신본사",
+  "image": "https://www.designboom.com/wp-content/uploads/2026/12/plp-architecture-nyk-tokyo-headquarters-designboom-1800-1.jpg",
+  "image_label": "DESIGNBOOM",
+  "caption": "PLP 아키텍처가 설계한 NYK 도쿄 글로벌 본사 조감 ⓒ PLP Architecture",
+  "body": [
+   "영국 PLP 아키텍처가 해운사 NYK(닛폰유센)의 새 글로벌 본사 설계안을 공개했다. 부지는 도쿄 치요다구 마루노우치 2-3-2, 도쿄역과 황궁 사이 호비야도리 쪽이며 **대지 약 4,800㎡**에 **지상 19층, 연면적 약 6만 9,000㎡** 규모다.",
+   "가장 큰 특징은 외피다. 고성능 유리에 양극산화 알루미늄 수직 핀을 두른 이른바 '미요시 파사드'로, 해운사의 정체성인 항해와 바다를 건축 표면의 리듬으로 옮겼다는 설명이다.",
+   "저층부에서는 1층 천장과 외벽을 잇는 **석재 처마**가 가로와 건물의 경계를 부드럽게 풀어 준다. 도쿄역~황궁 축의 정돈된 가로경관 속에서 보행자 스케일을 확보하려는 장치다.",
+   "준공은 **2033년** 예정이다. 오피스 수요가 몰리는 마루노우치에서 기업 정체성을 담은 본사 건축이 다시 늘고 있다는 점에서 눈여겨볼 사례다."
+  ],
+  "source": {
+   "outlet": "Designboom",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.designboom.com/architecture/plp-architectures-maritime-inspired-facade-shapes-nyks-new-tokyo-headquarters/"
+    }
+   ]
+  },
+  "src_date": "2026-12-02",
+  "topic": "프로젝트"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "",
+  "image_label": "건축사신문",
+  "title": "소규모 주거용 위반건축물 양성화 — 12월 17일부터 18개월, 설계도서는 건축사가",
+  "body": [
+   "허가·신고 없이 건축·대수선·용도변경한 소규모 주거용 건축물을 구제하는 한시 제도가 12월 17일 시작된다. **2023년 12월 31일** 기준으로 사실상 완공된 건물이 대상이다."
+  ],
+  "facts": [
+   "대상: 단독주택 연면적 **165㎡ 이하**(조례로 330㎡까지 완화), 다가구 **660㎡ 이하**, 다세대 세대당 전용 **85㎡ 이하**",
+   "기간: 12월 17일부터 **18개월**, 신고는 2028년 6월 16일까지",
+   "제출: 건축사가 작성한 설계도서·현장조사서, 대지권리 증명서류",
+   "절차: 신고 후 약 **30일 이내** 지방건축위원회 심의 → 사용승인"
+  ],
+  "body_after": [
+   "근린생활시설로 허가받아 주택으로 쓰는 건물, 방 쪼개기로 세대·호수가 늘었지만 주차·피난·방화 기준을 충족하는 건물도 포함된다. 현황 조사와 도서 작성 수요가 건축사 실무로 이어질 전망이다."
+  ],
+  "source": {
+   "outlet": "건축사신문",
+   "links": [
+    {
+     "text": "기사",
+     "url": "http://www.ancnews.kr/news/articleView.html?idxno=21520"
+    }
+   ]
+  },
+  "src_date": "2026-12-02",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "MUSEUM · 청두",
+   "title": "청두 반차오촌의 '촉금 문화박물관' — ARCHSTUDIO, 3,046㎡",
+   "image": "https://images.adsttc.com/media/images/6afd/1082/eabd/2a00/0193/1a74/newsletter/23-_______.jpg?1794969748",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "ARCHSTUDIO(담당 Wenqiang Han)가 중국 청두 솽류구 반차오촌에 **연면적 3,046㎡**의 촉금(蜀錦) 문화박물관을 완공했다. 2025년 준공작이다.",
+    "목재·콘크리트·벽돌을 주재료로 삼아 지역 직물 전통과 농촌 마을의 스케일을 함께 다뤘다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1188820/shu-brocade-culture-museum-archstudio"
+     }
+    ]
+   },
+   "src_date": "2026-11-30",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "HOUSE · 호찌민",
+   "title": "'에바네센스' — 좁고 긴 상가주택을 45도 틀어 재해석한 호찌민의 집",
+   "image": "https://static-2026.dezeen.com/uploads/2026/11/hanh-nguyen-simon-sun-evanescence-home-vietnam-hero_dezeen_2364_col_0-1536x864.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "Hanh Nguyen과 Simon Sun이 베트남 호찌민에 지은 주택 '에바네센스'는 **4×4m 격자를 45도 회전**시킨 평면으로, 좁고 긴 상가주택 '냐 옹(튜브 하우스)'을 새로 풀어냈다.",
+    "콘크리트 골조에 벽돌 채움벽, 내외부 흰색 마감을 쓰고 천장 레일과 슬라이딩 스크린으로 공간을 계속 재구성할 수 있게 했다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/03/hanh-nguyen-simon-sun-ho-chi-minh-city-house-vietnam/"
+     }
+    ]
+   },
+   "src_date": "2026-12-03",
+   "topic": "프로젝트"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "PREFAB · 스웨덴",
+   "title": "스트룀 시리즈 — 건축가 설계 주택을 '기성품'처럼, 9~12개월 턴키",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/magnus-strom-ola-mattisson-pre-designed-homes-hero_dezeen_2364_col_2-1536x864.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "Magnus Ström과 개발자 Ola Mattisson이 **126~224㎡** 3가지 유형의 사전 설계 주택을 내놨다. 턴키로 **9~12개월** 내 인도하며 첫 주택은 스톡홀름에서 짓고 있다. Ström은 맞춤 설계 시 건축가 수수료가 공사비의 **12~15%**에 이른다고 설명했다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/03/magnus-strom-ola-mattisson-pre-designed-homes/"
+     }
+    ]
+   },
+   "src_date": "2026-12-03",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "HOUSE · 영국",
+   "title": "더 롱 하우스 + 그레인 스토어 — SOUP Architects, 1,186㎡",
+   "image": "https://images.adsttc.com/media/images/6b07/f344/6c38/4800/0147/426b/newsletter/036_DSF0286.jpg?1795683214",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "SOUP Architects가 영국에서 **1,186㎡** 규모의 주택과 곡물창고 개조 프로젝트를 2026년 완공했다. 목재와 콘크리트를 주재료로 썼다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189271/the-long-house-plus-grain-store-soup-architects"
+     }
+    ]
+   },
+   "src_date": "2026-12-03",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "HOUSE · 브라질",
+   "title": "상호키 주택 — 티아구 라이트 판 되르선, 260㎡",
+   "image": "https://images.adsttc.com/media/images/6b0e/fb5a/c1e6/c900/01d6/35c8/newsletter/CASA_SAO_ROQUE_TIAGO_WRIGHT_NOVEMBRO_2026_PEDRO_NAPOLITANO_PRATA_102.jpg?1796144002",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "Tiago Wright van Deursen Arquitetura가 브라질 상파울루주 상호키에 **260㎡** 규모 주택을 2025년 완공했다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189563/sao-roque-house-tiago-wright-van-deursen-arquitetura"
+     }
+    ]
+   },
+   "src_date": "2026-12-03",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "TEA HOUSE · 필리핀",
+   "title": "&Matcha 쓰리 야즈 — 다바오의 100㎡ 찻집",
+   "image": "https://images.adsttc.com/media/images/6b0d/51fb/3a16/4b00/0109/34eb/newsletter/_MATCHA_THREE_YARDS-MLA-5.jpg?1796035094",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "MLA at Home(Laurence Angeles)이 필리핀 다바오시에 **100㎡** 규모 찻집을 2025년 완공했다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189403/and-matcha-three-yards-tea-house-mla-at-home"
+     }
+    ]
+   },
+   "src_date": "2026-12-03",
+   "topic": "프로젝트"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "설계 실무 · 세움터",
+   "title": "세움터에 '한국건축규정 체크리스트' — 대한건축사협회, 용도별 샘플 5종 보급",
+   "body": [
+    "정부가 11월 30일 「건축물의 설계도서 작성기준」을 개정·고시하면서 협회가 지침 2종을 보급할 근거가 마련됐다. CAD 레이어·도면번호를 표준화하는 **전자설계도서 작성 지침**과 허가 시 확인할 법령을 정리한 **품질확인 지침**이다.",
+    "건축사는 세움터에서 체크리스트 엑셀을 불러와 대지·도면에 맞게 고쳐 쓸 수 있다. 공동주택·다가구·근생·공장 등 **샘플 5종**은 kira.or.kr 법령자료실에서 받는다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21522"
+     }
+    ]
+   },
+   "src_date": "2026-12-03",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "설계공모 · 부산",
+   "title": "(가칭)에코1고등학교 교사신축 건축설계공모 — 연면적 17,192㎡, 공사비 389억",
+   "body": [
+    "부산 강서구 강동동 4206번지 일원에 짓는 교육연구시설 일반설계공모. 연면적 **17,192㎡**, 예정 설계비 **12.7억 원**, 공사비 **389억 원**이다. 참가등록 마감 **12월 11일**, 결과 발표는 2027년 3월 2일 예정이다."
+   ],
+   "source": {
+    "outlet": "jootek",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19410"
+     }
+    ]
+   },
+   "src_date": "2026-12-03",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "설계공모 · 수원",
+   "title": "세류3동 행정복지센터 건립 설계공모 — 연면적 2,910㎡, 공사비 128억",
+   "body": [
+    "수원시 권선구 세류동 476-11번지 외 4필지의 일반설계공모. 연면적 **2,910㎡**, 설계비 **6.8억 원**, 공사비 **128억 원**이며 참가등록은 **12월 10일** 마감, 결과 발표는 2027년 2월 4일이다."
+   ],
+   "source": {
+    "outlet": "jootek",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19406"
+     }
+    ]
+   },
+   "src_date": "2026-12-03",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "설계공모 · 진주",
+   "title": "진주역세권 공영주차타워 제안공모 — 연면적 7,400㎡, 공사비 133억",
+   "body": [
+    "진주시 가좌동 2071번지 제2종근린생활시설 제안설계공모. 연면적 **7,400㎡**, 설계비 **5.1억 원**, 공사비 **133억 원**, 참가등록 마감 **12월 9일**, 결과 발표 2027년 1월 19일이다."
+   ],
+   "source": {
+    "outlet": "jootek",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19396"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "설계공모 · 포항",
+   "title": "포항의료원 인공신장실·재활치료센터 설계용역 제안공모 — 연면적 2,270㎡",
+   "body": [
+    "포항시 북구 용흥로 36 의료시설 제안설계공모. 연면적 **2,270㎡**, 설계비 **3.6억 원**, 공사비 **76억 원**이며 참가등록은 **12월 9일** 마감, 결과 발표는 2027년 1월 29일이다."
+   ],
+   "source": {
+    "outlet": "jootek",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19401"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "협회 · 대전",
+   "title": "대전건축사회 정기세미나 — '민간대가 기준 법제화' 계약서·건축법 개정안 설명",
+   "body": [
+    "대전광역시건축사회가 11월 25일 제9차 정기세미나를 열고 **민간대가 기준 법제화**를 주제로 계약서 내용과 노하우를 공유했다. 2026년 하반기 발의된 「건축법」 개정안의 주요 내용도 함께 설명했다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21512"
+     }
+    ]
+   },
+   "src_date": "2026-11-30",
+   "topic": "제도규제"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "카코스 아파트 — 상파울루 80㎡ 리노베이션",
+   "body": "Mana arquitetura(Ana Carolina de Siqueira)가 상파울루 **80㎡** 아파트 인테리어를 2025년 완공했다.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189479/cacos-apartment-mana-arquitetura"
+     }
+    ]
+   },
+   "src_date": "2026-12-03",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "교토 산조 초소형 마치야 — 폭 1.9m 골목, 유리 기와로 지하까지 채광",
+   "body": "Tato Architects·Yo Shimada가 연면적 **62.07㎡** 마치야 일부 기와를 유리 기와로 바꿔 빛을 지하층까지 끌어들였다.",
+   "source": {
+    "outlet": "Designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/glass-roof-tiles-daylight-tato-architects-yo-shimada-tiny-machiya-renovation-kyoto-house-sanjo/"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "스튜디오 RE+N — 저장성 송양 빈 슬래브를 이웃 허브로",
+   "body": "대지 **1,300㎡** 유휴 슬래브에 강철 캐노피와 붉은 나선계단을 더해 지역 커뮤니티 공간으로 바꿨다.",
+   "source": {
+    "outlet": "Designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/red-spiral-stair-steel-canopy-studio-re-n-vacant-slab-neighborhood-hub-china-youth-commons/"
+     }
+    ]
+   },
+   "src_date": "2026-12-01",
+   "topic": "도시재생"
+  },
+  {
+   "title": "Dezeen 20x20 — 후지모토가 꼽은 쉬톈톈(DnA), '건축적 침술'",
+   "body": "2004년 베이징 설립한 DnA의 쉬톈톈은 중국 농촌 마을에 최소 개입 프로젝트를 이어 왔고 진윤 폐석산 9곳의 문화공간화도 맡았다.",
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/03/tiantian-xu-interview-20x20-sou-fujimoto/"
+     }
+    ]
+   },
+   "src_date": "2026-12-03",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "Dezeen 20x20 — 마옌쏭이 꼽은 싱 시옹, '화성에 첫 건물을'",
+   "body": "2016년 상하이에서 Xing Design을 연 싱 시옹은 직원 20명과 AI 에이전트 2개로 일하며 칭화대와 화성 건축을 논의 중이다.",
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong/"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "프로젝트"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "plp-nyk-tokyo-hq",
+   "tag": "PROJECT",
+   "title": "마루노우치의 '바다 파사드' — NYK 도쿄 신본사",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "tokyo marunouchi skyscraper",
+   "slides": [
+    {
+     "heading": "마루노우치에\n서는 바다의 파사드",
+     "body": "PLP 아키텍처의 NYK 도쿄 신본사, 2033년 준공"
+    },
+    {
+     "heading": "WHERE",
+     "body": "도쿄 치요다구 마루노우치 2-3-2. 도쿄역과 황궁 사이 호비야도리 쪽 부지다."
+    },
+    {
+     "heading": "SCALE",
+     "body": "대지 약 4,800㎡, 지상 19층, 연면적 약 6만 9,000㎡의 글로벌 본사 건물이다."
+    },
+    {
+     "heading": "FACADE",
+     "body": "고성능 유리에 양극산화 알루미늄 수직 핀을 두른 '미요시 파사드'. 해운사의 항해 이미지를 표면 리듬으로 옮겼다."
+    },
+    {
+     "heading": "GROUND",
+     "body": "1층 천장과 외벽을 잇는 석재 처마가 보행자 스케일을 만든다. 준공은 2033년 예정."
+    }
+   ]
+  },
+  {
+   "slug": "illegal-housing-amnesty",
+   "tag": "POLICY",
+   "title": "소규모 주거용 위반건축물 양성화, 12월 17일 시작",
+   "ref": {
+    "section": "side"
+   },
+   "bg": 1,
+   "photo_query": "korean residential neighborhood houses",
+   "slides": [
+    {
+     "heading": "위반건축물\n양성화 시작",
+     "body": "12월 17일부터 18개월, 건축사 설계도서가 핵심"
+    },
+    {
+     "heading": "WHO",
+     "body": "2023년 12월 31일 기준 사실상 완공된 소규모 주거용 위반건축물이 대상이다."
+    },
+    {
+     "heading": "SCALE",
+     "body": "단독주택 165㎡ 이하(조례로 330㎡), 다가구 660㎡ 이하, 다세대는 세대당 전용 85㎡ 이하."
+    },
+    {
+     "heading": "HOW",
+     "body": "건축사가 작성한 설계도서와 현장조사서를 내면 약 30일 안에 지방건축위원회 심의를 거친다."
+    },
+    {
+     "heading": "DEADLINE",
+     "body": "신고는 2028년 6월 16일까지. 주차·피난·방화 기준을 충족해야 한다."
+    }
+   ]
+  },
+  {
+   "slug": "kyoto-glass-roof-machiya",
+   "tag": "PROJECT",
+   "title": "유리 기와로 빛을 들이는 교토 초소형 마치야",
+   "ref": {
+    "section": "briefs",
+    "index": 1
+   },
+   "bg": 2,
+   "photo_query": "kyoto machiya",
+   "slides": [
+    {
+     "heading": "유리 기와로\n빛을 들이다",
+     "body": "교토 산조, 폭 1.9m 골목의 초소형 마치야"
+    },
+    {
+     "heading": "SITE",
+     "body": "대지 43.83㎡, 연면적 62.07㎡. 폭 1.9m 골목에 면한 2층 마치야다."
+    },
+    {
+     "heading": "ROOF",
+     "body": "점토 기와 일부를 유리 기와로 바꿔 모자이크처럼 흩어 놓았다. 들어온 빛은 지하층까지 내려간다."
+    },
+    {
+     "heading": "FLOOR",
+     "body": "간격을 둔 목재 슬랫 바닥과 목재 수납장, 부순 돌 마당, 흙바닥 도마로 마감했다."
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "total": 19,
+  "intl": 13,
+  "kr": 6
+ }
+}
