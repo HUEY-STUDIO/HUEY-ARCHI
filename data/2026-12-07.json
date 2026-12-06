@@ -1,0 +1,366 @@
+{
+  "vol": "VOL.01  NO.112",
+  "editor": "HUEY",
+  "counts": {
+    "total": 13,
+    "intl": 11,
+    "kr": 2
+  },
+  "outlets": [
+    "Dezeen",
+    "ArchDaily",
+    "competitions.archi",
+    "서울시",
+    "글로벌이코노믹"
+  ],
+  "teasers": [
+    {
+      "title": "서울 남산 작가정원 공모",
+      "desc": "5개소 각 1억 원, 12월 7~9일 접수",
+      "label": "COMPETITION"
+    },
+    {
+      "title": "내년 국토부 예산 69.4조",
+      "desc": "건설 피지컬 AI 'CO.AX' 565억 신규",
+      "label": "KOREA"
+    },
+    {
+      "title": "추락사고 예방 공모전 시상",
+      "desc": "449점 접수, 16점 선정",
+      "label": "AWARDS"
+    },
+    {
+      "title": "2027 스카이스크레이퍼 공모",
+      "desc": "eVolo, 상금 8,000달러",
+      "label": "COMPETITION"
+    }
+  ],
+  "top": {
+    "kicker": "TOP STORY · 주거 리노베이션",
+    "lede": "19세기 런던 테라스 주택, 지하까지 복층 높이로 열다 — Architecture for London의 해머스미스 하우스",
+    "lede_em": "복층 높이",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/hammersmith-house-architecture-for-london-hero_dezeen_2364_col_1-1536x864.jpg",
+    "image_label": "DEZEEN",
+    "caption": "해머스미스 하우스, 런던 ⓒ Dezeen 게재 이미지",
+    "body": [
+      "Architecture for London가 런던 해머스미스의 **브룩 그린 보존지구**에 선 19세기 테라스 주택을 개조했다. 기존 후면 아웃리거를 **목조 프레임과 브릭 슬립 마감**으로 다시 짓고 다락에는 새 도머를 더했다.",
+      "핵심은 뒤쪽 증축부다. **현장타설 콘크리트**로 지은 후면 공간은 바닥과 외부 테라스를 낮춰 **복층 높이**의 거실로 만들었고, 지하층과 상층을 다시 이었다. 슬림한 스틸 프레임 유리 유닛과 스틸 피벗 도어로 정원과의 경계를 줄였다.",
+      "마감은 **그리지오 스쿠로 테라조** 바닥과 난로 주변, 검은 대리석 아일랜드, 애시 목재 패널과 맞춤 조인너리로 구성했다. 목재 마감을 입힌 십자형 스틸 기둥이 계단 주위를 잡는다.",
+      "단열 보강과 트리플 글레이징, 목재섬유·석회 플라스터 같은 재료도 썼다. 보존지구 안에서 외관은 지키되 지하 공간의 채광과 층간 연결을 뜯어고친 사례다. 1층은 응접·서재, 지하는 거실·식당·주방, 2~3층은 침실, 다락은 게스트룸으로 배치했다."
+    ],
+    "source": {
+      "outlet": "Dezeen",
+      "links": [
+        {
+          "text": "Hammersmith house by Architecture for London",
+          "url": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/"
+        }
+      ]
+    },
+    "src_date": "2026-12-06",
+    "topic": "프로젝트"
+  },
+  "side": {
+    "label": "실무 직결 · 제도/규제",
+    "image": "",
+    "image_label": "글로벌이코노믹",
+    "title": "설계 단계부터 '안전대 부착설비' 반영 — 국토부·노동부 추락사고 예방 공모전 시상",
+    "body": [
+      "국토교통부와 고용노동부가 공동 주최한 **'2026 건설 추락사고 예방 콘텐츠 공모전'** 시상식이 12월 4일 열렸다. 9월 14일~10월 13일 **449점**이 접수돼 **16점**(대상 4점·우수상 12점)이 뽑혔다."
+    ],
+    "facts": [
+      "정책제안 대상: 「안전대 부착설비 적정 설계·관리 제도」 — 설계 단계부터 반영",
+      "정책제안 대상: 「소규모안전관리계획 승인 후 추락 위험공정 3회 이행확인」",
+      "후속: 현장 적용성 높은 제안은 **시범 적용** 검토, 추락사고 예방대책·제도 개선에 반영 예정",
+      "홍보영상 우수작은 전국 건설현장 안전교육 자료로 배포"
+    ],
+    "body_after": [
+      "제안 단계라 법적 의무는 아니지만, 작업자가 안전고리를 걸 수 있는 설비를 건축물 설계 단계에서 반영하자는 방향이 제도화 후보로 올라왔다. 설계자 입장에서는 지붕·외벽 유지관리 동선과 고정점 계획을 초기에 검토하는 흐름이 될 수 있다."
+    ],
+    "source": {
+      "outlet": "글로벌이코노믹",
+      "links": [
+        {
+          "text": "국토부·고용부 추락사고 예방 공모전 시상",
+          "url": "https://www.g-enews.com/article/Society/2026/12/2026120611514059362aa6f4cdad_1"
+        }
+      ]
+    },
+    "src_date": "2026-12-06",
+    "topic": "제도규제"
+  },
+  "intl_feature": [
+    {
+      "kicker": "ROUNDUP · 구조",
+      "title": "구조를 밖으로 꺼낸 건물 6선 — 퐁피두에서 뉴펀들랜드까지 '외골격'의 논리",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/powerhouse-parramatta-sydney-opening-museum-australia_dezeen_1704_hero-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "Dezeen이 구조 골조를 외부에 드러내 **내부 기둥을 없앤** 건물 6곳을 모았다. 파리 퐁피두센터(리처드 로저스·렌초 피아노)는 외부 골조로 **기둥 없는 6층** 공간을 얻었다.",
+        "시드니 파라마타의 파워하우스(모로 쿠수노키·젠턴)는 **3겹 강철 격자 외골격**, 뉴욕 270 파크 애비뉴(포스터)는 높이에 따라 물러나는 청동색 외골격을 쓴다. 런던 뉴펀들랜드(호든 체리 리)는 **225m·58층**으로 지하철 터널 위에 서며, 콘크리트 코어였다면 **30% 낮아졌을** 것이라고 설명한다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "Inside-out buildings exoskeleton roundup",
+            "url": "https://www.dezeen.com/2026/12/06/inside-out-buildings-exoskeleton-roundup/"
+          }
+        ]
+      },
+      "src_date": "2026-12-06",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "ESSAY · 유지관리",
+      "title": "준공 사진에 없는 것 — '유지관리를 위한 설계'",
+      "image": "https://images.adsttc.com/media/images/6b00/37e8/8074/f40c/6d6c/d672/medium_jpg/designing-for-maintenance-the-long-term-life-of-buildings_10.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "ArchDaily 기고(Ananya Nayak)는 건축 사진이 보여주는 **준공 직후의 모습** 뒤에 풍화·수리·개조가 쌓인다고 짚는다. 접합부로 스미는 물, 마감의 풍화, 설비 교체는 피할 수 없는 일이다.",
+        "점검 접근성, 접합부와 배수 설계, 자재 선택, 설비 배치는 **설계·시공 단계에서 결정**된다. 같은 결정이 수리를 쉽게도, 특수 장비와 대규모 해체가 필요한 일로도 만든다. 루이비통 재단, 퐁피두 2030, 르 코르뷔지에의 찬디가르 등을 사례로 든다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Designing for Maintenance",
+            "url": "https://www.archdaily.com/1189001/designing-for-maintenance-the-long-life-of-buildings-after-completion"
+          }
+        ]
+      },
+      "src_date": "2026-12-06",
+      "topic": "프로젝트"
+    }
+  ],
+  "intl_grid": [
+    {
+      "kicker": "HOUSE · 아르헨티나",
+      "title": "엘 포소 하우스 — 완만한 경사지에 앉힌 106㎡",
+      "image": "https://images.adsttc.com/media/images/6b15/688f/1c13/4b00/01b8/8002/medium_jpg/04.jpg?1796565152",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "Vagón Arquitectura가 아르헨티나 몬테 에르모소에 지은 **106㎡** 주택(2023). 건축가들은 완만한 경사의 풍경에 대한 '건축의 섬세한 응답'이라고 설명한다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "El Pozo House",
+            "url": "https://www.archdaily.com/1189864/el-pozo-house-vagon-arquitectura"
+          }
+        ]
+      },
+      "src_date": "2026-12-06",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "PAVILION · 인도",
+      "title": "후발리 커뮤니티 파빌리온 — 쓰임을 정하지 않은 95㎡",
+      "image": "https://images.adsttc.com/media/images/6b0e/e017/3a16/4b00/0109/3d89/medium_jpg/8.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "studio sādrśya가 인도 후발리 주거단지 한가운데 지은 **95㎡** 파빌리온(2025). 모임·행사·공연·비공식 교류를 위한 공용 공간으로, 용도를 못 박지 않고 단지 입구에서 가장 먼저 보이되 기념비적이지 않게 앉혔다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Community Pavilion",
+            "url": "https://www.archdaily.com/1189533/community-pavilion-studio-sadrsya"
+          }
+        ]
+      },
+      "src_date": "2026-12-06",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "HOUSE · 스위스",
+      "title": "타이니 하우스 R — 보덴호를 바라보는 130㎡ 원룸",
+      "image": "https://images.adsttc.com/media/images/6b04/351c/94d7/ea00/019d/0103/medium_jpg/Fotograf_Stefan_K_ng__Mark_GmbH__2_.jpg?1795437931",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "KMD Architekten이 스위스 크로이츠링겐의 기존 빌라 부지에 지은 **130㎡** 독립형 원룸 주택(2023). 원래 집의 위치와 **보덴호 전망**을 유지하면서 작은 공간에서 사는 방식을 택했다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Tiny House R",
+            "url": "https://www.archdaily.com/1189055/tiny-house-r-kmd-architekten-ag"
+          }
+        ]
+      },
+      "src_date": "2026-12-06",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "COMPETITION · 아이디어",
+      "title": "2027 스카이스크레이퍼 공모 — eVolo, 상금 8,000달러",
+      "image": "https://competitions.archi/wp-content/uploads/2026/10/CA_post-1080x1080-3.jpg",
+      "image_label": "COMPETITIONS.ARCHI",
+      "body": [
+        "eVolo Magazine의 고층건축 아이디어 공모. 총상금 **$8,000**(1위 $5,000). 등록은 얼리버드 **12월 8일**($135), 이후 2027년 2월 23일까지($175), 제출 **2027년 3월 9일**, 발표 5월 18일. 대지·프로그램·규모 제한이 없고 건축가·학생·엔지니어·아티스트 누구나 참가할 수 있다."
+      ],
+      "source": {
+        "outlet": "competitions.archi",
+        "links": [
+          {
+            "text": "2027 Skyscraper Competition",
+            "url": "https://competitions.archi/competition/2027-skyscraper-competition/"
+          }
+        ]
+      },
+      "src_date": "2026-10-01",
+      "topic": "설계공모"
+    }
+  ],
+  "korea": [
+    {
+      "kicker": "COMPETITION · 서울",
+      "title": "2027 서울국제정원박람회 작가정원 국제공모 — 남산 5개소, 개소당 1억 원",
+      "body": [
+        "서울시가 2027년 5~10월 남산공원 일대에서 열리는 정원박람회의 작가정원을 공모한다. 주제는 **'목멱상화(木覓賞花)—남산에서 꽃을 보다'**, 정원 **5개소**(각 약 **250㎡**)에 개소당 **1억 원**을 지원하며 박람회 뒤에도 존치한다. 접수는 **12월 7~9일 16시** 이메일로만 받고 결과는 **2027년 1월 6일** 발표. 금상 1천만 원·은상 2팀 600만 원·동상 2팀 300만 원이 별도 시상된다. 관련 분야 전문가면 누구나 참여할 수 있다."
+      ],
+      "source": {
+        "outlet": "서울시",
+        "links": [
+          {
+            "text": "2027 서울국제정원박람회 작가정원 국제공모",
+            "url": "https://www.seoul.go.kr/news/news_notice.do?nttNo=470211"
+          }
+        ]
+      },
+      "src_date": "2026-11-12",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "POLICY · 예산",
+      "title": "내년 국토부 예산 역대 최대 69.4조 원 확정 — 건설 '피지컬 AI' 565억 신규",
+      "body": [
+        "국토교통부 내년도 예산이 역대 최대인 **69조 4,000억 원**으로 확정됐다. 건설현장 인력난과 안전사고에 대응하는 **'CO.AX 건설 피지컬 AI'** 사업에 **565억 원**이 새로 배정됐고, 해외건설 관련 펀드 예산도 편성됐다."
+      ],
+      "source": {
+        "outlet": "글로벌이코노믹",
+        "links": [
+          {
+            "text": "내년 국토부 예산 69.4조원",
+            "url": "https://www.g-enews.com/article/Real-Estate/2026/12/202612031243555935d6c92cbcc5_1"
+          }
+        ]
+      },
+      "src_date": "2026-12-03",
+      "topic": "제도규제"
+    }
+  ],
+  "briefs": [
+    {
+      "title": "란초 106 — 브라질 란초 케이마두 208㎡ 주택 리노베이션",
+      "body": "Granatti Studio(2025). 창 없는 욕실이 딸린 침실 스위트 3개를 가진 기존 주택을 고쳤다.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Rancho 106",
+            "url": "https://www.archdaily.com/1189674/rancho-106-granatti-studio"
+          }
+        ]
+      },
+      "src_date": "2026-12-06",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "카바농 — 마드리드 62㎡, 내력벽 자리에 올리브그린 곡면 볼륨",
+      "body": "bardo(2026). 집 중앙 기존 내력벽이 있던 곳에 곡면 볼륨을 놓아 주변 공간의 질서를 잡았다.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Cabanon",
+            "url": "https://www.archdaily.com/1188201/cabanon-bardo"
+          }
+        ]
+      },
+      "src_date": "2026-12-06",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "피시카 — 그리스 섬 계단식 밭 속으로 사라진 450㎡ 지하 주택",
+      "body": "Alexandre Pavlidis Architect(2026). 기존 석조 옹벽을 대체하며 목재·석재·콘크리트로 지었다.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Fysika — Within the Earth",
+            "url": "https://www.archdaily.com/1187774/fysika-within-the-earth-alexandre-pavlidis-architect"
+          }
+        ]
+      },
+      "src_date": "2026-12-06",
+      "topic": "프로젝트"
+    }
+  ],
+  "cardnews": [
+    {
+      "slug": "exoskeleton-six",
+      "tag": "STRUCTURE",
+      "title": "구조를 밖으로 꺼낸 건물 6선",
+      "ref": {
+        "section": "intl_feature",
+        "index": 0
+      },
+      "bg": 0,
+      "photo_query": "centre pompidou paris",
+      "slides": [
+        {
+          "heading": "구조를\n밖으로 꺼내다",
+          "body": "퐁피두에서 뉴펀들랜드까지, 외골격 건축 6곳"
+        },
+        {
+          "heading": "WHY",
+          "body": "골조를 건물 바깥에 두면 내부에 기둥 없는 열린 공간이 생긴다. 퐁피두센터는 기둥 없는 6층을 얻었다."
+        },
+        {
+          "heading": "SYDNEY",
+          "body": "파워하우스 파라마타는 3겹 강철 격자 외골격으로 내부 기둥을 없앴다."
+        },
+        {
+          "heading": "NEW YORK",
+          "body": "포스터의 270 파크 애비뉴는 높이에 따라 뒤로 물러나는 청동색 외골격을 입었다."
+        },
+        {
+          "heading": "LONDON",
+          "body": "뉴펀들랜드는 225m·58층. 마름모꼴 외골격 덕에 콘크리트 코어보다 30% 낮아질 높이를 피했다고 설명한다."
+        }
+      ]
+    },
+    {
+      "slug": "fall-safety-design",
+      "tag": "POLICY",
+      "title": "설계 단계에서 걸 곳을 만든다 — 추락사고 예방 공모전",
+      "ref": {
+        "section": "side"
+      },
+      "bg": 1,
+      "photo_query": "construction worker safety harness",
+      "slides": [
+        {
+          "heading": "안전고리,\n설계도에 먼저",
+          "body": "국토부·고용부 추락사고 예방 공모전 시상"
+        },
+        {
+          "heading": "NUMBERS",
+          "body": "9월 14일~10월 13일 449점 접수, 16점 선정. 대상 4점, 우수상 12점."
+        },
+        {
+          "heading": "POLICY",
+          "body": "대상 정책제안: 안전대 부착설비 적정 설계·관리 제도, 추락 위험공정 3회 이행확인."
+        },
+        {
+          "heading": "NEXT",
+          "body": "현장 적용성 높은 제안은 시범 적용을 검토하고 예방대책·제도 개선에 반영한다."
+        }
+      ]
+    }
+  ]
+}
