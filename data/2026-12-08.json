@@ -1,0 +1,409 @@
+{
+  "vol": "VOL.01  NO.113",
+  "editor": "HUEY",
+  "counts": {
+    "total": 15,
+    "intl": 11,
+    "kr": 4
+  },
+  "outlets": [
+    "Dezeen",
+    "ArchDaily",
+    "건축사신문",
+    "주택폴리오"
+  ],
+  "teasers": [
+    {
+      "title": "BIG, 로마 성당 공모 당선",
+      "desc": "첫 예배 공간, 약 1,000㎡",
+      "label": "COMPETITION"
+    },
+    {
+      "title": "경골목구조 내화 인정",
+      "desc": "1·2시간 내화구조 12종",
+      "label": "REGULATION"
+    },
+    {
+      "title": "OMA, 대구 연호지 미디어아트관",
+      "desc": "수성국제비엔날레 거점",
+      "label": "KOREA"
+    },
+    {
+      "title": "리야드 파이살리아 타워 피격",
+      "desc": "사흘 새 다섯 번째 고층 타격",
+      "label": "NEWS"
+    }
+  ],
+  "top": {
+    "kicker": "TOP STORY · 설계공모 당선",
+    "lede": "BIG, 로마 교구 공모에서 당선 — 두 개의 십자가가 만든 팔각 예배당 '산탄셀모 성당'",
+    "lede_em": "팔각 예배당",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/sant-anselmo-church-parish-center-architecture-worship-big-rome-italy_dezeen_2364_hero-1536x864.jpg",
+    "image_label": "DEZEEN",
+    "caption": "산탄셀모 성당·교구센터 조감 ⓒ Dezeen 게재 이미지",
+    "body": [
+      "덴마크 건축사무소 **BIG**이 로마 교구와 이탈리아 주교회의가 연 공모에서 **산탄셀모 성당·교구센터** 설계안으로 당선됐다. 로마 체칠리뇰라 지구에 들어서는 약 **1,000㎡** 규모로, BIG이 설계하는 **첫 예배 공간**이다.",
+      "핵심은 평면이다. 회전시킨 그리스 십자와 로마 십자를 겹쳐 **팔각형 대예배당**을 만들고, 네 개의 날개동에 예배와 교구 활동을 나눠 담았다. 제단은 층층이 쌓은 유리 상자가 비추는 빛 아래 놓인다.",
+      "재료는 목재와 석재를 중심으로 황동과 자갈을 더했다. 지붕이 곧 구조이고 구조가 곧 십자가라는 것이 BIG 파트너 아구스틴 페레스토레스의 설명이다. 건물 뒤에는 공원, 앞에는 시민이 모이는 광장을 둔다.",
+      "이번 공모는 로마와 오스티아의 새 예배 공간 **5곳**을 뽑았고, 반 시게루 건축사무소의 천막형 성당도 당선작에 올랐다. 태양광 패널, 자연환기, 일사 조절 유리, 빗물 집수 등 환경 계획도 포함된다."
+    ],
+    "source": {
+      "outlet": "Dezeen",
+      "links": [
+        {
+          "text": "기사",
+          "url": "https://www.dezeen.com/2026/12/07/big-santanselmo-church-paris-center/"
+        }
+      ]
+    },
+    "src_date": "2026-12-07",
+    "topic": "설계공모"
+  },
+  "side": {
+    "label": "실무 직결 · 제도/규제",
+    "image": "",
+    "image_label": "건축사신문",
+    "title": "경골목구조 1·2시간 내화구조 인정 — 2023년 만료된 인정서 공백 해소",
+    "body": [
+      "한국목조건축협회가 국립산림과학원·캐나다우드코리아·KCC와 함께 경골목구조 내화구조 인정을 받았다. 2023년 12월 1일 **1시간 내화 인정**이 만료돼 설계자가 쓸 수 있는 조립체가 없던 상황이 풀린다."
+    ],
+    "facts": [
+      "30분 내화: 지붕 **1종**",
+      "1시간 내화: 내벽 3종·외벽 1종·바닥 1종, 모두 **5종**",
+      "2시간 내화: 바닥 3종·내벽 3종, 모두 **6종**",
+      "후속: KS F 1611-1(경골목구조) 개정, KS 인정 갱신 추진"
+    ],
+    "body_after": [
+      "인정 조건 안에서 내화 조립체를 그대로 적용할 수 있어, 소규모를 넘어 더 높은 층수의 경골목구조 설계 검토가 가능해진다. 적용 전 인정서의 조건과 범위를 확인해야 한다."
+    ],
+    "source": {
+      "outlet": "건축사신문",
+      "links": [
+        {
+          "text": "기사",
+          "url": "https://www.ancnews.kr/news/articleView.html?idxno=21528"
+        }
+      ]
+    },
+    "src_date": "2026-12-07",
+    "topic": "제도규제"
+  },
+  "intl_feature": [
+    {
+      "kicker": "KOREA · 미디어아트",
+      "title": "OMA, 대구 수성 '연호지 미디어아트관' — 옛 저수지를 향해 휘어 열리는 갤러리",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/yeonhoji-media-art-gallery-oma-south-korea-hero_dezeen_2364_col_0-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "OMA가 대구 수성구 연호지 옆에 **연호지 미디어아트관**을 설계했다. 바닥과 천장이 물가 쪽으로 갈수록 넓어지는 두 개의 곡면이다. 부석사 안양루 등 한국 산사의 누각에서 영감을 얻었다.",
+        "내부에는 지름 **10m** 유리 원통이 있어 저수지 풍경, 몰입형 작품, 또는 둘을 함께 보여준다. 수성국제비엔날레의 거점이 되며 독일 ZKM이 큐레이터로 참여하고 현지 건축사는 아틀리에 보스케다. 착공은 **2027년 4월** 예정."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/12/07/yeonhoji-media-art-gallery-oma-south-korea/"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "TIMBER · 싱가포르",
+      "title": "세리 아키텍츠의 '제네오' — 글루램 아치가 덮은 27m 높이 이벤트 플라자",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza_dezeen_2364_hero_10-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "세리 아키텍츠와 멀티플라이 아키텍츠가 싱가포르 사이언스파크(55ha) 재편의 일환으로 **제네오**를 완공했다. 바이오·생명과학용 오피스·실험실 **180,600㎡**, 5개 동이다.",
+        "동 사이의 **2,000㎡** 이벤트 플라자는 갈라지는 기둥과 아치형 **글루램** 지붕으로 덮였고 천장고는 **27m**다. 모든 동은 깊이 20m의 무주 바닥판이며, 40년 전 도로 중심으로 끊겨 있던 캠퍼스를 광장과 공원으로 잇는다. 발주는 캐피탈랜드."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/12/06/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza/"
+          }
+        ]
+      },
+      "src_date": "2026-12-06",
+      "topic": "프로젝트"
+    }
+  ],
+  "intl_grid": [
+    {
+      "kicker": "CHINA · 증류소",
+      "title": "천안 증류소 — 박토 3,000㎥로 쌓은 다짐흙 벽에 돛 모양 지붕",
+      "image": "https://static-2026.dezeen.com/uploads/2026/11/chunan-distillery-pra-architecture-infrastructure-tourism-china_dezeen_2364_hero-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "PRA가 중국 저장성 치엔다오호 반도에 앵거스 던디의 **23,433㎡** 증류소를 지었다. 굴착한 흙 약 **3,000㎥**로 1층 다짐흙 벽을 세우고 상층은 전면 유리, 지붕은 구리빛 알루미늄 타일의 삼각 돛 4개다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/12/07/chunan-distillery-pra/"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "RIYADH · 피격",
+      "title": "리야드 파이살리아 타워, 드론 피격 — 사흘 새 다섯 번째 고층 건물 타격",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/faisaliah-tower-damage_dezeen_2364_col_0-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "노먼 포스터가 설계한 **267m** 높이의 파이살리아 타워(2000년 준공)가 12월 6일 밤 드론에 맞았다. 사우디 민방위는 **제한적 물적 피해**, 인명 피해 없음을 발표했다. 한 달 사이 리야드 고층 건물 피격은 다섯 번째다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/12/07/foster-faisaliah-tower-riyadh-damage/"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "재난유산"
+    },
+    {
+      "kicker": "PRAGUE · 소형 주택",
+      "title": "워드로브 하우스 — 프라하 39㎡ 주택",
+      "image": "https://images.adsttc.com/media/images/6b12/da8d/1c13/4b00/01b8/7d86/medium_jpg/Exterior_spring__6_.jpg?1796397919",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "ŠÉPKA ARCHITEKTI가 프라하에 지은 **39㎡**(2026) 주택이다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189798/wardrobe-house-sepka-architekti"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "MEXICO · 주택",
+      "title": "우마이 하우스 — 푸에르토 에스콘디도 250㎡",
+      "image": "https://images.adsttc.com/media/images/6b11/ed63/1c13/4b00/01b8/79e6/newsletter/Umai-01-Daniel_V_squez_Estrada.jpg?1796337025",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "Veö estudio가 멕시코 푸에르토 에스콘디도에 완공한 **250㎡**(2026) 주거다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189813/umai-house-veo-estudio"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "프로젝트"
+    }
+  ],
+  "korea": [
+    {
+      "kicker": "한옥 · 공공청사",
+      "title": "서촌에 '전통 한옥 파출소' 준공 — 사직파출소 232㎡",
+      "image": "",
+      "image_label": "건축사신문",
+      "body": [
+        "서울경찰청이 **국내 첫 한옥 파출소**를 준공했다. 연면적 **232㎡**, 지상 2층. 사직단 원형 복원사업으로 옮겨오며, 경복궁서측 지구단위계획구역 한옥 지정에 따라 전통 목구조로 지었다.",
+        "설계는 정봉원 건축사(주.디앤오). 1층은 골목에 열고 2층에는 마당을 들였다. 2020년 협의에서 2024년 착공까지 서울시 건축자산전문위원회 한옥 심의를 거쳤다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.ancnews.kr/news/articleView.html?idxno=21529"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "설계공모 · 청사",
+      "title": "어룡동 복합청사 건립 2단계 설계공모 — 연면적 4,263㎡, 공사비 113억 원",
+      "image": "",
+      "image_label": "주택폴리오",
+      "body": [
+        "광주 광산구가 소촌동 선운2지구에 짓는 복합청사 공모다. 연면적 **4,263.8㎡**, 설계비 약 **4.9억 원**. **2단계** 방식이며 1단계 등록은 12월 8~16일, 작품 제출은 2027년 1월 20일, 결과 발표는 4월 22일이다."
+      ],
+      "source": {
+        "outlet": "주택폴리오",
+        "links": [
+          {
+            "text": "공고",
+            "url": "https://www.jootek.com/folio/contests/19468"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "설계공모 · 소방",
+      "title": "화성소방서 마도119안전센터 신축 설계공모 — 지상 3층, 공사비 75.5억 원",
+      "image": "",
+      "image_label": "주택폴리오",
+      "body": [
+        "경기도 소방재난본부가 화성시 마도면에 짓는 지상 3층 **1,496㎡** 센터다. 설계비 약 **3.7억 원**. 참가등록 12월 14~15일, 작품접수 **2027년 2월 11일**, 당선작 발표 2월 26일."
+      ],
+      "source": {
+        "outlet": "주택폴리오",
+        "links": [
+          {
+            "text": "공고",
+            "url": "https://www.jootek.com/folio/contests/19467"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "설계공모 · 기숙사",
+      "title": "국가식품클러스터 근로자 기숙사 설계공모 — 연면적 3,343㎡",
+      "image": "",
+      "image_label": "주택폴리오",
+      "body": [
+        "익산시 왕궁면 지원시설용지에 짓는 기숙사 공모다. 연면적 **3,343㎡**, 설계비 약 **8.2억 원**, 공사비 약 **140억 원**. 참가등록 **12월 11일**, 작품접수 2027년 1월 20일(방문접수만), 결과발표 2월 3일."
+      ],
+      "source": {
+        "outlet": "주택폴리오",
+        "links": [
+          {
+            "text": "공고",
+            "url": "https://www.jootek.com/folio/contests/19465"
+          }
+        ]
+      },
+      "src_date": "2026-12-04",
+      "topic": "설계공모"
+    }
+  ],
+  "briefs": [
+    {
+      "title": "쿠키 커터 리트릿 — 포르투갈 500㎡ 복합 주택",
+      "body": "fala가 포르투갈 소브랄 드 몬트 아그라수에 지은 500㎡ 주택(2024).",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189724/cookie-cutter-retreat-fala"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "피게이라 하우스 — 캄피나스 2,497㎡ 문화센터",
+      "body": "안드라지 모레틴이 브라질 캄피나스에 완공(2026).",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189711/figueira-house-andrade-morettin-arquitetos-associados"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "빌라 모이라 — 인도 고아 주택",
+      "body": "에이브러햄 존 아키텍츠가 2025년 완공한 고아의 주택.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189778/villa-moira-abraham-john-architects"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "프로젝트"
+    }
+  ],
+  "cardnews": [
+    {
+      "slug": "big-sant-anselmo",
+      "tag": "COMPETITION",
+      "title": "BIG의 첫 성당 — 로마 산탄셀모",
+      "ref": {
+        "section": "top"
+      },
+      "bg": 0,
+      "photo_query": "rome church architecture",
+      "slides": [
+        {
+          "heading": "BIG의\n첫 성당",
+          "body": "로마 교구 공모 당선, 두 개의 십자가가 만든 팔각 예배당"
+        },
+        {
+          "heading": "WHAT",
+          "body": "체칠리뇰라 지구, 약 1,000㎡의 성당·교구센터. 공모는 로마·오스티아 예배 공간 5곳을 뽑았다."
+        },
+        {
+          "heading": "PLAN",
+          "body": "회전한 그리스 십자와 로마 십자를 겹쳐 팔각 대예배당을 만들고 네 개의 날개동을 붙였다."
+        },
+        {
+          "heading": "MATERIAL",
+          "body": "목재와 석재에 황동·자갈 디테일. 층층이 쌓은 유리 상자가 제단에 빛을 떨어뜨린다."
+        },
+        {
+          "heading": "PUBLIC",
+          "body": "뒤에는 공원, 앞에는 광장. 태양광·자연환기·빗물 집수를 갖춘다."
+        }
+      ]
+    },
+    {
+      "slug": "light-timber-fire",
+      "tag": "POLICY",
+      "title": "경골목구조 내화 인정 12종",
+      "ref": {
+        "section": "side"
+      },
+      "bg": 1,
+      "photo_query": "timber frame house construction",
+      "slides": [
+        {
+          "heading": "경골목구조\n내화 공백 해소",
+          "body": "1·2시간 내화구조 인정 확보"
+        },
+        {
+          "heading": "WHY",
+          "body": "2023년 12월 1일 1시간 내화 인정이 만료돼 설계자가 쓸 조립체가 없었다."
+        },
+        {
+          "heading": "NUMBERS",
+          "body": "30분 1종, 1시간 5종, 2시간 6종, 모두 12종."
+        },
+        {
+          "heading": "NEXT",
+          "body": "KS F 1611-1 개정과 KS 인정 갱신을 추진한다. 적용 전 인정 조건을 확인할 것."
+        }
+      ]
+    }
+  ]
+}
