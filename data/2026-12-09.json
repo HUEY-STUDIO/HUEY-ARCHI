@@ -1,0 +1,519 @@
+{
+ "vol": "VOL.01  NO.114",
+ "editor": "HUEY",
+ "counts": {
+  "total": 19,
+  "intl": 13,
+  "kr": 6
+ },
+ "outlets": [
+  "ArchDaily",
+  "Dezeen",
+  "건축사신문(ancnews)",
+  "건축사뉴스(a-news)",
+  "주택폴리오",
+  "나라장터",
+  "대한건설협회"
+ ],
+ "teasers": [
+  {
+   "title": "2027 서울건축도시비엔날레",
+   "desc": "총감독 카를로 라티, 주제는 '오픈 서울'",
+   "label": "BIENNALE"
+  },
+  {
+   "title": "2026 한국건축문화대상",
+   "desc": "서서울미술관·경계 위의 집 대상",
+   "label": "AWARDS"
+  },
+  {
+   "title": "시게루 반 회고전",
+   "desc": "퐁피두 메스, 2027년 8월까지",
+   "label": "EXHIBITION"
+  },
+  {
+   "title": "건물신축단가표 개정",
+   "desc": "모듈러 공동주택 단가 신설",
+   "label": "POLICY"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 서울건축도시비엔날레",
+  "lede": "2027 서울건축도시비엔날레 주제는 '오픈 서울' — 총감독 카를로 라티, AI로 시민 목소리를 설계로 옮긴다",
+  "lede_em": "'오픈 서울'",
+  "image": "https://images.adsttc.com/media/images/6b17/cb78/205a/8d71/0ca2/10b9/medium_jpg/carlo-ratti-announces-open-seoul-as-theme-for-the-2027-seoul-biennale-of-architecture-and-urbanism_5.jpg",
+  "image_label": "ARCHDAILY",
+  "caption": "카를로 라티, 2027 서울건축도시비엔날레 주제 '오픈 서울' 발표 ⓒ ArchDaily",
+  "body": [
+   "서울시는 12월 8일 서울시청에서 열린 프리 비엔날레 행사에서 제6회 서울건축도시비엔날레(2027년 가을)의 주제를 **'오픈 서울(Open Seoul)'**로 공개했다. 총감독은 11월 25일 오세훈 서울시장이 위촉한 건축가 **카를로 라티**다. 2017년 시작된 비엔날레는 이번이 **10주년**이며, 2025년에는 토머스 헤더윅이 '래디컬리 모어 휴먼'을 이끌었다.",
+   "핵심 구상은 AI와 시민 참여다. AI 도구로 시민의 경험과 의견을 모으고, 이를 서울 기반의 젊은 건축가들이 실제 제안으로 번역하는 방식으로 도시·건축 설계에 시민의 목소리를 직접 끌어들이겠다는 것이다.",
+   "큐레이터 진용도 함께 공개됐다. 라티가 주제전을, **토신 오시노워**가 도시전을, 정이삭(동양대·a.co.lab)이 서울전을, 김진휴·남호진(김남)이 현장프로젝트를, 카를로 안토넬리(밀라노 트리엔날레 Voce)가 학술포럼과 개막주간 프로그램을 맡는다.",
+   "정확한 개최 일정은 아직 발표되지 않았다. **2027년 2월 28일**까지 10주년 회고 프로그램이 이어지며, 전시 제안 공모(오픈콜)는 추후 안내될 예정이다."
+  ],
+  "source": {
+   "outlet": "ArchDaily",
+   "links": [
+    {
+     "text": "ArchDaily 기사",
+     "url": "https://www.archdaily.com/1189950/carlo-ratti-announces-open-seoul-as-theme-for-the-2027-seoul-biennale-of-architecture-and-urbanism"
+    }
+   ]
+  },
+  "src_date": "2026-12-08",
+  "topic": "프로젝트"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "",
+  "image_label": "한국부동산원",
+  "title": "한국부동산원 「2026년도 건물신축단가표」 개정 — 모듈러 공동주택 표준단가 신설",
+  "body": [
+   "한국부동산원이 12월 8일 건물신축단가표 2026년판을 발간했다. 공사비 산정과 감정평가의 기준이 되는 자료로, 설계 단계 공사비 검토에도 참고된다."
+  ],
+  "facts": [
+   "수록: 건물신축표준단가 **434종**",
+   "부대설비 보정단가: 전기설비·신재생에너지 발전설비 등 **49종**",
+   "신규: 모듈러 공동주택 **저층형·중층형** 2종 표준단가",
+   "추가: 전기차 스마트 충전설비 보정단가"
+  ],
+  "body_after": [
+   "구매는 한국부동산원 누리집(reb.or.kr)에서 신청하며, 금융기관 등은 데이터베이스 형태로도 살 수 있다."
+  ],
+  "source": {
+   "outlet": "건축사뉴스",
+   "links": [
+    {
+     "text": "기사 원문",
+     "url": "http://www.a-news.kr/news/articleView.html?idxno=14062"
+    }
+   ]
+  },
+  "src_date": "2026-12-08",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "EXHIBITION · 시게루 반",
+   "title": "시게루 반 회고전 '더 나은 세상을 짓다' — 퐁피두 메스, 40년 건축 여정",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/sceneography-shigeru-ban-pompidou-metz-exhibition_dezeen_2364_hero-1536x864.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "시게루 반이 설계한 센터 퐁피두-메스(2004)에서 12월 5일 회고전이 열렸다. **2027년 8월 30일**까지이며, 반 본인이 큐레이션과 전시 디자인을 맡았다. 약 **40년** 경력의 스케치·모형·사진·영상 수백 점이 나온다.",
+    "1993년 L-유닛 가구, 1997년 월리스 하우스 모형, 2001년 종이통 재난 대피소 '페이퍼 로그 하우스', 2000년의 정사각 화장지까지 하이라이트가 이어진다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "Dezeen 기사",
+      "url": "https://www.dezeen.com/2026/12/08/shigeru-bans-building-better-world/"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "VOICE · 노먼 포스터",
+   "title": "노먼 포스터 \"AI 순응 압력이 진짜 창의적인 이들의 가치를 높인다\"",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/norman-foster-artificial-intelligence-creative-conformity-speech_dezeen_2364_col_0-1536x864.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "프리츠커상 수상자 노먼 포스터가 11월 런던 로열 오페라하우스의 딜진 어워즈 2026 파티 기조연설에서, AI가 결과물을 획일화하는 압력이 되겠지만 그럴수록 **\"진정 창의적인 이들이 더 가치 있어질 것\"**이라고 말했다.",
+    "그는 AI가 합리적 데이터 종합에는 강하지만 건축 결정은 인간 복지를 향한 가치 판단이라고 짚었다. 제도판에서 CAD·BIM으로 넘어온 때처럼 도구는 바뀌어도 창의성은 변하지 않는다는 것이다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "Dezeen 기사",
+      "url": "https://www.dezeen.com/2026/12/07/norman-foster-ai-artificial-intelligence-dezeen-awards/"
+     }
+    ]
+   },
+   "src_date": "2026-12-07",
+   "topic": "프로젝트"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "HOUSE · 일본",
+   "title": "기타모토의 집 — 고분시대 움집을 닮은 낮은 처마",
+   "image": "https://static-2026.dezeen.com/uploads/2026/11/house-in-kitamoto-Shigeo-Takizawa-Architects_dezeen_2364_col_hero-1536x864.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "다키자와 시게오 건축사무소가 사이타마 기타모토 농촌 대지에 대각선으로 앉힌 **단층 주택**. 1.5켄(약 2.73m) 그리드의 목구조를 노출하고 섬유시멘트판으로 채웠다.",
+    "대지에서 발굴된 고분시대 움집을 닮은 낮은 처마, 툇마루, 흙바닥 도마가 풍경을 일상으로 끌어들인다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "Dezeen 기사",
+      "url": "https://www.dezeen.com/2026/12/08/shigeo-takizawa-architects-minimalist-japanese-kitamoto/"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "INFRASTRUCTURE · 호주",
+   "title": "멜버른 메트로 터널 — 5개 역, 트램과 철도의 첫 연결",
+   "image": "https://images.adsttc.com/media/images/6b0e/ff85/e442/ec01/8a49/a4b8/medium_jpg/metro-tunnel-hassell-plus-ww-plus-p-architects-plus-rshp_23.jpg",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "하셀·RSHP·WW+P가 설계한 멜버른 메트로 터널은 **5개 역**(아든·파크빌·주립도서관·타운홀·앤잭)을 잇는다. 멜버른 트램과 철도망의 **최초 연결**이다.",
+    "2025년 11월 말 감축 시간표로 개통했고 2026년 2월 1일부터 전면 운행한다. 시공은 크로스 야라 파트너십(린드리스·존홀랜드·부이그)이 맡았다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "ArchDaily 기사",
+      "url": "https://www.archdaily.com/1189561/metro-tunnel-rshp-plus-hassell-plus-ww-plus-p-architects"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "URBAN · 수상 공간",
+   "title": "떠다니는 미래 — 수변을 시민 플랫폼으로 바꾼 5개 프로젝트",
+   "image": "https://images.adsttc.com/media/images/6b0b/20dd/098c/a801/8ad3/4568/medium_jpg/floating-futures-5-projects-turning-waterways-into-civic-platforms_8.jpg",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "엘 엠바르카데로 문화센터(나투라 푸투라), 브뤼허 디프티크(PARA), 플로팅 밤부 하우스(H&P), 플로팅 사우나(DinellJohansson), 아마존 자급 보트 BALSA(CASA)를 소개한다.",
+    "부력 드럼 위 대나무 구조, 모듈형 부유 플랫폼, 빗물 집수·태양광 같은 오프그리드 설비가 공통 특징이다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "ArchDaily 기사",
+      "url": "https://www.archdaily.com/1189384/floating-futures-5-projects-turning-waterways-into-civic-platforms"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "도시재생"
+  },
+  {
+   "kicker": "HOUSE · 영국",
+   "title": "고목림 옆 중정 주택 — 45도 회전한 기둥 위에 뜬 410㎡ 큐브",
+   "image": "https://images.adsttc.com/media/images/6b11/9158/1c13/4b00/01b8/7781/newsletter/AMA_Courtyard_House__Sta_le_Eriksen_03.jpg",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "앤절라 마르키토 아키텍처가 웨스트서식스의 가파른 경사지, 고목림 옆에 지은 **410㎡** 주택(2025). 중앙을 파낸 직육면체가 큰 중정을 만든다.",
+    "기둥을 45도 회전시켜 건물이 경사면 위에 떠 있는 듯 보이게 했다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "ArchDaily 기사",
+      "url": "https://www.archdaily.com/1189716/courtyard-house-adjacent-to-ancient-woodland-angela-marquito-architecture"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "프로젝트"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "AWARDS · 건축문화대상",
+   "title": "2026 한국건축문화대상 — 서서울미술관·경계 위의 집 대상",
+   "image": "https://cdn.ancnews.kr/news/photo/202612/21527_24439_341.jpg",
+   "image_label": "건축사신문",
+   "body": [
+    "12월 4일 시상식에서 3개 부문 **64점**이 선정됐다. 건축물 부문 대상은 공공 '서울시립 서서울미술관', 민간 '경계 위의 집'(승효상), 주택 '고덕 풍경채 어바니티', 한옥 '명지각 1956'이다.",
+    "학생설계 일반 대상은 서울대 서정원의 '콘트라포스토: 남산 맥락의 재연결'이며 대상자에게 상금 **500만 원**이 수여된다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사 원문",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21527"
+     }
+    ]
+   },
+   "src_date": "2026-12-07",
+   "topic": "수상"
+  },
+  {
+   "kicker": "POLICY · 공공건축",
+   "title": "공공건축물 성능관리 세미나 — 서울시, 2027년 시범사업·전담조직 제안",
+   "body": [
+    "12월 4일 서울시의회 제2대회의실에서 「공공건축물 성능 현황과 자산관리 선진화 방안」 세미나가 열렸다. 서울시 공공시설물 약 **170곳**을 조사해 누수 등 결함과 마감 품질 취약점을 확인했다.",
+    "6D 자산관리 체계와 건축물 성능관리 시스템(BPMS)이 발표됐고, **2027년** 서울시·자치구 공동 시범사업과 전담 조직 설치가 제안됐다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사 원문",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21531"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "COMPETITION · 공항",
+   "title": "김포국제공항 관제탑 신축 제안설계공모 — 설계비 22.4억 원, 공사비 330억 원",
+   "body": [
+    "서울지방항공청이 조달청을 통해 관제탑 신축 기본 및 실시설계 제안설계공모를 냈다. 서울 강서구 대지 **5,900㎡**, 연면적 6,840㎡(지침상 사업규모 3,420㎡로 원문 확인 필요), 예정 공사비 **330억 원**이다.",
+    "참가등록은 12월 9일 마감, 작품접수는 2027년 1월 19~20일, 심사는 2월 23일 투표제로 진행한다."
+   ],
+   "source": {
+    "outlet": "주택폴리오",
+    "links": [
+     {
+      "text": "공모 상세",
+      "url": "https://jootek.com/folio/contests/19466"
+     }
+    ]
+   },
+   "src_date": "2026-12-04",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "COMPETITION · 국립공원",
+   "title": "태백산국립공원 탐방안내소 신축 설계공모 — 연면적 600㎡, 공사비 26억 원",
+   "body": [
+    "국립공원공단 태백산국립공원사무소가 조달청에서 일반설계공모를 공고했다. 강원 태백시 소도동, 대지 4,266㎡, 지상 1층 **600㎡** 관광휴게시설이다.",
+    "예정 설계비 **1.4억 원**, 공사비 **26억 원**. 참가등록은 12월 17일, 작품접수는 2027년 1월 25~26일, 심사는 2월 11일이다."
+   ],
+   "source": {
+    "outlet": "주택폴리오",
+    "links": [
+     {
+      "text": "공모 상세",
+      "url": "https://jootek.com/folio/contests/19469"
+     }
+    ]
+   },
+   "src_date": "2026-12-07",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "COMPETITION · 농어촌",
+   "title": "광덕면 기초생활거점조성사업 건축설계 간이공모 — 553㎡, 공사비 25억 원",
+   "body": [
+    "한국농어촌공사 충남지역본부가 천안시 광덕면 복지회관 부지(신흥리 298-10)의 **553㎡** 제1종 근린생활시설 설계를 간이공모로 낸다.",
+    "예정 설계비 **1.3억 원**, 공사비 25억 원. 참가등록 12월 14일, 작품접수 2027년 1월 11일(방문), 투표제 심사다."
+   ],
+   "source": {
+    "outlet": "주택폴리오",
+    "links": [
+     {
+      "text": "공모 상세",
+      "url": "https://jootek.com/folio/contests/19471"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "COMPETITION · 경찰",
+   "title": "경남 경찰특공대 훈련시설 증축 제안설계공모 — 2,036㎡, 공사비 47.6억 원",
+   "body": [
+    "경상남도경찰청이 의령군 용덕면에 지하1~지상3층 **2,036㎡** 훈련시설 증축을 조달청 제안설계공모로 공고했다.",
+    "예정 설계비 **2.8억 원**, 공사비 47.6억 원. 참가등록 12월 14일, 작품접수 2027년 1월 13~14일, 심사 1월 28일."
+   ],
+   "source": {
+    "outlet": "주택폴리오",
+    "links": [
+     {
+      "text": "공모 상세",
+      "url": "https://jootek.com/folio/contests/19470"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "설계공모"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "예수이노 하우스 — 상파울루 이타임 145㎡",
+   "body": "카노아 아르키테투라(2025). 벽돌·목재·조명으로 구성한 도심 주택.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "ArchDaily",
+      "url": "https://www.archdaily.com/1189790/jesuino-house-canoa-arquitetura"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "렌즈 하우스 — 몬트리올 빌레리 5,910ft²",
+   "body": "MU 아키텍처 설계(2026). 목재·콘크리트·유리를 쓴 주택.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "ArchDaily",
+      "url": "https://www.archdaily.com/1189827/the-lens-house-mu-architecture"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "코스탈 그린하우스 — 페루 파차카막 32,292ft²",
+   "body": "유기비료 회사의 채소 재배 다각화를 위해 강재·플라스틱으로 지은 온실(2021).",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "ArchDaily",
+      "url": "https://www.archdaily.com/1189821/coastal-greenhouse-carlos-pastor-santa-maria-arquitectos-colaboradores"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "프리즘 게이트 — 나가노 상업시설 개장",
+   "body": "나가야마 유코 설계. 자동차 쇼룸형 저층부를 카페·서점·광장·코워킹의 공공 거점으로 개조, 12월 5일 개장.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "ArchDaily",
+      "url": "https://www.archdaily.com/1189930/commercial-complex-prism-gate-yuko-nagayama-and-associates"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "힌데리 뷘테 — 빌리자우 182㎡ 2세대 주택",
+   "body": "콜렉티프.w AG(2026). 지하를 반쯤 묻은 기단 위에 지상층 두 볼륨을 올렸다.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "ArchDaily",
+      "url": "https://www.archdaily.com/1189951/two-family-house-hinderi-bunte-kollekti-ag"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "프로젝트"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "seoul-biennale-open-seoul",
+   "tag": "BIENNALE",
+   "title": "'오픈 서울' — 2027 서울건축도시비엔날레",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "seoul city skyline",
+   "slides": [
+    {
+     "heading": "오픈 서울\n2027 비엔날레",
+     "body": "카를로 라티가 이끄는 10주년 서울건축도시비엔날레"
+    },
+    {
+     "heading": "WHO",
+     "body": "총감독은 카를로 라티. 11월 25일 오세훈 서울시장이 위촉했다."
+    },
+    {
+     "heading": "THEME",
+     "body": "AI로 시민 경험과 의견을 모으고, 서울 젊은 건축가들이 이를 설계 제안으로 옮긴다."
+    },
+    {
+     "heading": "TEAM",
+     "body": "도시전 토신 오시노워, 서울전 정이삭, 현장프로젝트 김남, 포럼 카를로 안토넬리."
+    },
+    {
+     "heading": "NEXT",
+     "body": "2027년 가을 개최. 10주년 회고 프로그램은 2월 28일까지, 전시 오픈콜은 추후 안내."
+    }
+   ]
+  },
+  {
+   "slug": "shigeru-ban-pompidou-metz",
+   "tag": "EXHIBITION",
+   "title": "시게루 반, 퐁피두 메스에서 40년을 풀다",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 1,
+   "photo_query": "cardboard paper tube architecture",
+   "slides": [
+    {
+     "heading": "시게루 반\n40년 회고전",
+     "body": "퐁피두-메스, 2027년 8월 30일까지"
+    },
+    {
+     "heading": "WHERE",
+     "body": "반이 직접 설계한 센터 퐁피두-메스(2004)에서 열린다."
+    },
+    {
+     "heading": "SELF-CURATED",
+     "body": "큐레이션과 전시 디자인을 모두 본인이 맡았다. 스케치·모형·사진·영상 수백 점."
+    },
+    {
+     "heading": "PAPER",
+     "body": "2001년 페이퍼 로그 하우스는 1995년 고베 지진 뒤 만든 종이통 재난 대피소에서 출발했다."
+    },
+    {
+     "heading": "DETAIL",
+     "body": "1993년 L-유닛 가구, 2000년 정사각 화장지까지 실내 요소를 모두 설계하려던 태도가 보인다."
+    }
+   ]
+  },
+  {
+   "slug": "korea-architecture-culture-awards",
+   "tag": "AWARDS",
+   "title": "2026 한국건축문화대상 64점",
+   "ref": {
+    "section": "korea",
+    "index": 0
+   },
+   "bg": 2,
+   "photo_query": "korean modern architecture museum",
+   "slides": [
+    {
+     "heading": "한국건축문화대상\n2026",
+     "body": "3개 부문 64점 선정, 12월 4일 시상식"
+    },
+    {
+     "heading": "PUBLIC",
+     "body": "공공분야 대상은 서울시립 서서울미술관."
+    },
+    {
+     "heading": "PRIVATE",
+     "body": "민간분야 대상은 승효상의 '경계 위의 집'."
+    },
+    {
+     "heading": "HOUSING & HANOK",
+     "body": "주택은 고덕 풍경채 어바니티, 한옥은 명지각 1956이 대상."
+    },
+    {
+     "heading": "STUDENTS",
+     "body": "학생설계 일반 대상은 서울대 서정원의 '콘트라포스토'. 대상 상금은 500만 원."
+    }
+   ]
+  }
+ ]
+}
