@@ -1,0 +1,517 @@
+{
+  "vol": "VOL.01  NO.115",
+  "editor": "HUEY",
+  "counts": {
+    "total": 19,
+    "intl": 14,
+    "kr": 5
+  },
+  "outlets": [
+    "Dezeen",
+    "ArchDaily",
+    "designboom",
+    "건축사신문(ancnews)",
+    "건축공간연구원",
+    "주택폴리오",
+    "대한건설협회"
+  ],
+  "teasers": [
+    {
+      "title": "리야드 킹덤타워 피격",
+      "desc": "99층 랜드마크, 한 달 새 여섯 번째 고층 타격",
+      "label": "BREAKING"
+    },
+    {
+      "title": "수마야 발리",
+      "desc": "건축가 최초 아트바젤 어워즈 금메달",
+      "label": "AWARDS"
+    },
+    {
+      "title": "지적통합증명부",
+      "desc": "2027년 3월 도입, 지적도·토지대장 한 장으로",
+      "label": "POLICY"
+    },
+    {
+      "title": "Pavilion Atlas 2027",
+      "desc": "1등 상금 2만 5천 유로 아이디어 공모",
+      "label": "COMPETITION"
+    }
+  ],
+  "top": {
+    "kicker": "TOP STORY · 리야드",
+    "lede": "리야드 킹덤타워, 후티 공격에 피해 — 한 달 새 여섯 번째로 고층 건물이 타격받았다",
+    "lede_em": "여섯 번째",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/riyadh-kingdom-tower-hero_dezeen_2364_col_0-1536x864.jpg",
+    "image_label": "DEZEEN",
+    "caption": "리야드 킹덤타워 ⓒ Dezeen",
+    "body": [
+      "사우디아라비아 수도 리야드의 **킹덤타워**가 12월 9일(현지 화요일 밤) 예멘 후티 반군이 쏜 발사체에 피해를 입었다. 사우디 민방위는 타워에 '물적 피해'가 있다고 밝혔고, 최소 **13명**이 다친 것으로 전해졌다. 요격된 미사일의 파편인지 다른 발사체가 직접 맞은 것인지는 아직 분명하지 않다.",
+      "킹덤타워는 **99층, 높이 300m**로 2002년 준공 당시 사우디 최고층이었다. 미국의 엘러비 베켓과 사우디 오므라니아가 설계했으며 쇼핑몰·호텔·아파트·오피스·모스크가 들어 있고, 꼭대기에는 **65m** 길이의 스카이브리지가 놓여 있다. 인근 상점의 유리문이 깨지는 등 주변 피해도 보고됐다.",
+      "이번이 최근 한 달 사이 리야드 고층 건물에 대한 **여섯 번째** 공격이다. 지난 일요일에는 노먼 포스터가 설계한 파이살리아 타워가 피해를 입었고, 11월에는 도시 최고층인 **385m**의 공공투자기금(PIF) 타워가 여러 차례 타격받았다. 후티는 전날 사우디의 사나 공습에 대한 보복이라고 주장했다.",
+      "배경에는 미국-이란 분쟁이 예멘 내전을 다시 격화시키고 사우디와 후티의 긴장을 키운 상황이 있다. 피해 규모는 평가가 진행 중이며, 초고층 건축물의 방호·피난 설계 기준을 다시 묻는 계기가 될 수 있다."
+    ],
+    "source": {
+      "outlet": "Dezeen",
+      "links": [
+        {
+          "text": "Kingdom Tower in Riyadh damaged by Houthi strike",
+          "url": "https://www.dezeen.com/2026/12/09/kingdom-tower-riyadh-houthi-strike/"
+        }
+      ]
+    },
+    "src_date": "2026-12-09",
+    "topic": "재난유산"
+  },
+  "side": {
+    "label": "실무 직결 · 제도/규제",
+    "image": "",
+    "image_label": "건축사신문",
+    "title": "셉테드 의무화, 현장은 따라오지 못했다 — 건축법 제53조의2 개선 국회 공청회",
+    "body": [
+      "12월 8일 국회의원회관에서 'K-CPTED 정책포럼 – 범죄예방 환경조성 법·제도 개선 국회 공청회'가 열렸다. 국토교통위 황희 의원이 주최하고 건축공간연구원·한국셉테드학회·건축성능원·연세대 BK21이 주관했다."
+    ],
+    "facts": [
+      "근거: 건축법 **제53조의2**(건축물의 범죄예방) — 범죄예방환경설계 의무화",
+      "실효성 저해 요인 **4가지**: 고정관념, 실무자 인식, 전문가 인프라 부족, 건축법 체계의 구체성 부족",
+      "제안: 계획부터 평가까지 잇는 **5단계 순환체계**",
+      "최근 발의된 셉테드 법안 **3건**의 기존 건축법·고시와의 정합성 문제 제기",
+      "'범죄예방'·'범죄예방 디자인'·'범죄예방 환경설계' 용어 혼용 — 현행법 기준으로 통일 필요"
+    ],
+    "body_after": [
+      "건축사 실무교육에는 이미 셉테드 과목이 있지만 대학 교육으로도 넓혀야 한다는 제안이 나왔다. 설계자는 향후 법·고시 정비에 따라 심의 단계의 셉테드 검토 요구가 구체화될 수 있다는 점을 염두에 둘 만하다."
+    ],
+    "source": {
+      "outlet": "건축사신문",
+      "links": [
+        {
+          "text": "범죄예방 환경조성, 건축법 연계·현장 적용 강화 필요성 대두",
+          "url": "https://www.ancnews.kr/news/articleView.html?idxno=21534"
+        }
+      ]
+    },
+    "src_date": "2026-12-09",
+    "topic": "제도규제"
+  },
+  "intl_feature": [
+    {
+      "kicker": "PROJECT · 밴쿠버",
+      "title": "밴쿠버 '더 하이브' — 글루램 허니콤 가새가 감싼 목조 사옥",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/dialog-the-hive-vancouver-mass-timber-office_dezeen_2364_hero-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "다이얼로그(Dialog)가 동밴쿠버 경전철역 옆 좁은 경사지에 지은 보험사 사옥이다. 외곽 글루램(집성목) **가새**가 벌집 모양으로 하중과 지진력을 받는 방식이며, 전단벽은 CLT, 기단부는 콘크리트다.",
+        "Tectonus 감쇠 접합부로 지진 뒤 스스로 제자리로 돌아오는 구조라, 설계사는 이를 **북미에서 가장 높은 목조 내진 건물**이라 설명한다. 비가 많은 기후에 맞춰 외곽 목재는 알루미늄 복합 패널로 싸고, 발코니 소핏과 감쇠기는 노출했다. 전관 전기식이다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "Dialog wraps Vancouver building in mass-timber exoskeleton",
+            "url": "https://www.dezeen.com/2026/12/09/dialog-the-hive-vancouver-mass-timber-exoskeleton/"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "PROJECT · 키갈리",
+      "title": "아자예, 옛 '1930' 교도소 터에 키갈리 성모대성당 — 7,360석",
+      "image": "https://images.adsttc.com/media/images/6b19/1305/1c72/c96d/fef3/bb81/medium_jpg/mater-misericordiae-cathedral-by-adjaye-associates-transforms-former-1930-prison-site-in-kigali-rwanda_5.jpg?1796805422",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "아자예 어소시에이츠가 르완다 키갈리의 **약 19에이커** 부지에 마테르 미세리코르디아 대성당 설계를 공개했다. 옛 니아루젠게 교도소('1930')가 있던 자리다. 대성당은 **7,360명**을 수용하고, 야외 원형극장은 최대 **3만 명**까지 받는다.",
+        "교도소는 르완다의 역사·치유·화해를 다루는 유산·전시 공간으로 보존한다. 형태는 우유를 휘젓는 전통 용기 '이기사보'에서 따왔고, 건축 설계 단계는 끝나 재료·엔지니어링 기술 검토가 진행 중이다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Mater Misericordiae Cathedral by Adjaye Associates",
+            "url": "https://www.archdaily.com/1190005/mater-misericordiae-cathedral-by-adjaye-associates-transforms-former-1930-prison-site-in-kigali-rwanda"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "재난유산"
+    }
+  ],
+  "intl_grid": [
+    {
+      "kicker": "PROJECT · 프랑스",
+      "title": "님 컨벤션센터 — 두 개의 곡면 석회암 볼륨이 입맞춤하듯 만난다",
+      "image": "https://www.designboom.com/wp-content/uploads/2026/12/3xn-gxn-nimes-congress-centre-nimes-france-designboom-1800-1.jpg",
+      "image_label": "DESIGNBOOM",
+      "body": [
+        "3XN GXN과 샤반(Chabanne)이 설계해 2025년 12월 문을 연 시설로 연면적 약 **1만㎡**, 주강당 **700석**이다. 로마인이 메종 카레에 쓴 석회암을 같은 채석장에서 가져왔고, 지열 프로브 **20개**(150m)가 냉난방의 약 **90%**를 맡는다."
+      ],
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "3XN GXN's congress center in Nîmes",
+            "url": "https://www.designboom.com/architecture/limestone-facades-3xn-gxn-congress-center-nimes-france-chabanne/"
+          }
+        ]
+      },
+      "src_date": "2026-12-08",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "PROJECT · 멜버른",
+      "title": "브루스 스트리트 하우스 — 보호림 너머로 '보이는' 2층 벽돌집",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/muir-architecture-bruce-street-house-melbourne-australia_dezeen_1704_col_hero-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "뮤어 아키텍처가 경사지에 지은 주택으로, 고령 거주자를 위해 주생활 공간을 지상층에 두고 침실 두 개를 아래층에 배치했다. 이층 높이의 중앙 복도와 중정 **2개**로 맞통풍을 만들고, 지붕은 **10도** 경사에 태양광 패널을 숨겼다. 회색 벽돌은 인접 자연보호구역과 어우러지게 골랐다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "Muir Architecture designs Melbourne home",
+            "url": "https://www.dezeen.com/2026/12/09/muir-architecture-bruce-street-house-melbourne-australia/"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "COMPETITION · 우주 건축",
+      "title": "아우렐리아 연구소 '우주 도시설계상' — 달 정착지 구상에 상금 10만 달러",
+      "image": "https://images.adsttc.com/media/images/6b0f/f403/c1e6/c900/01d6/3994/medium_jpg/2.jpg?1796207627",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "미국 케임브리지의 비영리 우주건축 연구소 아우렐리아 인스티튜트가 달 정착지 설계안을 모은다. 지표 기지·궤도 정거장·탐사차·에너지 인프라·채굴 거점 등이 대상이며, '대담하되 실현 가능한' 지속적 인류 거주 비전을 요구한다.",
+        "전 세계 건축가·디자이너·엔지니어가 참가할 수 있고 대상 상금은 **10만 달러**, 접수 마감은 **2027년 1월 15일**이다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Aurelia Institute Prize in Design for Space Urbanism",
+            "url": "https://www.archdaily.com/1189614/call-for-submissions-aurelia-institute-prize-in-design-for-space-urbanism"
+          }
+        ]
+      },
+      "src_date": "2026-12-02",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "COMPETITION · 아이디어",
+      "title": "빌드너 'Pavilion Atlas 2027' — 한 나라의 이야기를 담는 개념 파빌리온",
+      "image": "https://static-2026.dezeen.com/uploads/2026/11/Buildner_dezeen_2364_col_0-1-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "국가 상징이나 스펙터클 대신 공간 구성으로 한 나라의 정체성을 풀어내는 개념 파빌리온 공모다. 위치·예산·시공 가능성 제약이 없고 영문 제출이다.",
+        "상금은 1등 **2만 5천 유로**, 2등 1만 5천 유로, 3등 5천 유로, 학생상 5천 유로. 얼리버드 등록은 2027년 1월 20일까지, 제출 마감은 **7월 19일**, 발표는 10월 5일이다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "Pavilion Atlas 2027",
+            "url": "https://www.dezeen.com/competitions/pavilion-atlas-2027/"
+          }
+        ]
+      },
+      "src_date": "2026-11-12",
+      "topic": "설계공모"
+    }
+  ],
+  "korea": [
+    {
+      "kicker": "POLICY · 지적",
+      "title": "지적도·토지대장 합친 '지적통합증명부', 2027년 3월 시행 — 1.3억 건 발급 구조 바뀐다",
+      "image": "https://cdn.ancnews.kr/news/photo/202612/21536_24461_1410.jpg",
+      "image_label": "건축사신문",
+      "body": [
+        "국토교통부는 지적도와 토지대장을 합친 **지적통합증명부**를 2027년 3월부터 발급한다고 밝혔다. 임야도·임야대장도 통합되며, 일제강점기 토지조사사업 이후 **116년** 만의 변화다. 공간정보관리법 시행규칙 개정안은 12월 중 공포되고 3개월 뒤 시행된다.",
+        "현장 발급 수수료는 도면+대장 1,200원에서 **500원**으로 낮아지고, 온라인은 무료다. 가로형이던 토지대장 등 5종 서식은 세로형으로 통일된다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "지적도·토지대장 통합…지적통합증명부, '27년 3월부터 시행",
+            "url": "https://www.ancnews.kr/news/articleView.html?idxno=21536"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "RESEARCH · 건축공간연구원",
+      "title": "옥상온실형 스마트 그린빌딩 — 법적 정의부터 만들어야 한다",
+      "image": "https://www.auri.re.kr/upload/editor/images/000034/20261207094517492_UF5IJM2I.jpg",
+      "image_label": "AURI",
+      "body": [
+        "건축공간연구원이 'auri brief 317호'에서 옥상온실형 스마트 그린빌딩 확산을 위한 제도 개선 과제를 제시했다. 2021년부터 6년간 국가 R&D 실증이 이어졌고, 1차 실증지에서 냉난방에너지 **17.8~24.3%** 절감이 확인됐다.",
+        "그러나 옥상온실의 법적 정의와 설치기준은 아직 없다. 연구원은 유형별 인허가 기준 마련, 거실 전제 건축기준의 차등 적용, 녹색건축 인증·에너지 평가 반영, 건축·농업 법령 연계를 단계적으로 제도화하자고 제안했다."
+      ],
+      "source": {
+        "outlet": "건축공간연구원",
+        "links": [
+          {
+            "text": "옥상온실형 스마트 그린빌딩 확산을 위한 제도 개선 과제",
+            "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7753&tag=&nPage=1"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "INDUSTRY · 건설업",
+      "title": "2025년 결산 건설업 경영분석 — 부채비율 97.2%, 10년 만에 100% 아래",
+      "body": [
+        "대한건설협회가 12월 4일 공표한 종합건설업체 경영분석에서 부채비율은 **97.2%**(전년 109.6%)로 최근 10년 만에 처음 100%를 밑돌았다. 유동비율은 150.3%, 매출액영업이익률은 3.5%로 개선됐다.",
+        "반면 건설매출액증가율은 **-7.3%**로 10년 중 가장 낮았고, 매출채권회전기간은 87.5일로 가장 길었다. 재무는 튼튼해졌지만 일감과 대금 회수는 여전히 부담이다."
+      ],
+      "source": {
+        "outlet": "대한건설협회",
+        "links": [
+          {
+            "text": "2025년 결산 건설업 경영분석 공표",
+            "url": "https://www.cak.or.kr/lay1/bbs/S1T9C12/A/2/view.do?article_seq=163279"
+          }
+        ]
+      },
+      "src_date": "2026-12-04",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "COMPETITION · 무안",
+      "title": "맛뜰무안 먹거리 통합플랫폼 일반설계공모 — 연면적 1,223㎡, 공사비 57.7억 원",
+      "body": [
+        "무안군이 일로읍 오룡2지구 스카이팜 1블록(대지 **9,995㎡**)에 지상 2층 판매시설을 짓기 위한 일반설계공모를 냈다. 예정 설계비 약 3억 원, 공사비 약 **57.7억 원**이다.",
+        "참가등록은 12월 15일(방문), 작품접수는 2027년 1월 22일, 심사는 2월 1일, 발표는 2월 2일이다."
+      ],
+      "source": {
+        "outlet": "주택폴리오",
+        "links": [
+          {
+            "text": "맛뜰무안 먹거리 통합플랫폼 구축사업 건축 설계공모",
+            "url": "https://jootek.com/folio/contests/19472"
+          }
+        ]
+      },
+      "src_date": "2026-12-08",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "FIRM · 건축사사무소",
+      "title": "AA아키그룹, 가족친화인증기업 재인증 — 프로젝트 업무의 육아·돌봄 공백 줄이기",
+      "image": "https://cdn.ancnews.kr/news/photo/202612/21533_24453_1351.png",
+      "image_label": "건축사신문",
+      "body": [
+        "AA아키그룹이 성평등가족부 가족친화인증기업 재인증을 받았다. 2023년 첫 인증(유효 3년)에 이은 결과다. 육아휴직·육아기 근로시간 단축·가족돌봄휴가 등을 운영하고, 프로젝트 단위 업무 특성상 휴·복직 때 일정 조정과 업무 분담으로 공백을 줄인다고 밝혔다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "AA아키그룹, 가족친화인증기업 재인증 획득",
+            "url": "https://www.ancnews.kr/news/articleView.html?idxno=21533"
+          }
+        ]
+      },
+      "src_date": "2026-12-08",
+      "topic": "프로젝트"
+    }
+  ],
+  "briefs": [
+    {
+      "title": "수마야 발리, 건축가 최초 아트바젤 어워즈 금메달",
+      "body": "카운터스페이스 설립자. 12월 3일 마이애미비치에서 '크로스디서플리너리 크리에이터' 부문 수상.",
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "designboom",
+            "url": "https://www.designboom.com/architecture/counterspace-founder-sumayya-vally-first-architect-receive-art-basel-awards-gold-medal/"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "수상"
+    },
+    {
+      "title": "루이스 칸의 마지막 주택 — 코먼 하우스 아들이 말하다",
+      "body": "1971~73년 작 코먼 하우스. 맥스 코먼의 영화 '조이 윌 프리베일'로 본 벽돌 굴뚝 세 개의 집.",
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "designboom",
+            "url": "https://www.designboom.com/architecture/louis-kahn-final-house-max-korman-stories-childhood-home-joy-will-prevail-film-interview/"
+          }
+        ]
+      },
+      "src_date": "2026-12-08",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "루너 커피 — 청두 호수섬의 곡면 유리 카페",
+      "body": "LZA 설계. 전면 곡면 유리와 거울 장식으로 건축을 뒤로 물리고 기존 나무를 살렸다.",
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "Dezeen",
+            "url": "https://www.dezeen.com/2026/12/09/lza-luner-coffee-cafe-pavilion-china/"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "에네르지아 다스 나센치스 — 브라질 보전지구 커뮤니티센터 422㎡",
+      "body": "파블로 파트리오타 설계(2025). 카팅가와 대서양림 전이지대, 비투리강 발원지 보호와 주민 생활을 잇는다.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "ArchDaily",
+            "url": "https://www.archdaily.com/1189582/energia-das-nascentes-environmental-reserve-community-center-pablo-patriota-arquitetos-associados"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "타이탄 — 방콕 돈므앙, 검은 U자 지붕 아래 계단식 숲",
+      "body": "언노운 서피스 스튜디오. 부지 60% 이상을 조경으로 채운 레스토랑·카페 복합 공간.",
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "designboom",
+            "url": "https://www.designboom.com/architecture/unknown-surface-studio-terraced-urban-forest-u-shaped-black-roof-bangkok-restaurant-taitaan/"
+          }
+        ]
+      },
+      "src_date": "2026-12-05",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "카사 두 코르데이루 — 이중 외벽이 완충공간을 만든 대칭 주택",
+      "body": "마테오 아르노네 설계. 브라질 상미겔두고스토수, 중심축 끝에 석호 풍경 하나만 담았다.",
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "designboom",
+            "url": "https://www.designboom.com/architecture/symmetrical-plan-doubled-perimeter-walls-casa-do-cordeiro-brazil-matteo-arnone/"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "프로젝트"
+    }
+  ],
+  "cardnews": [
+    {
+      "slug": "riyadh-kingdom-tower-strike",
+      "tag": "BREAKING",
+      "title": "리야드 킹덤타워 피격 — 한 달 새 여섯 번째",
+      "ref": {
+        "section": "top"
+      },
+      "bg": 0,
+      "photo_query": "riyadh skyline kingdom centre",
+      "slides": [
+        {
+          "heading": "리야드\n킹덤타워 피격",
+          "body": "99층 랜드마크, 한 달 새 여섯 번째 고층 타격"
+        },
+        {
+          "heading": "WHAT",
+          "body": "12월 9일 밤 후티 반군의 발사체로 킹덤타워에 물적 피해. 최소 13명이 다쳤다."
+        },
+        {
+          "heading": "TOWER",
+          "body": "99층·300m, 2002년 준공. 쇼핑몰·호텔·오피스·모스크가 들어 있고 꼭대기엔 65m 스카이브리지."
+        },
+        {
+          "heading": "PATTERN",
+          "body": "일요일엔 포스터의 파이살리아 타워가 피해. 11월엔 385m PIF 타워가 여러 차례 타격받았다."
+        },
+        {
+          "heading": "NEXT",
+          "body": "피해 규모는 평가 중. 초고층 방호·피난 설계 기준을 다시 묻게 될 수 있다."
+        }
+      ]
+    },
+    {
+      "slug": "dialog-the-hive-vancouver",
+      "tag": "PROJECT",
+      "title": "밴쿠버 '더 하이브' — 북미 최고 목조 내진 건물",
+      "ref": {
+        "section": "intl_feature",
+        "index": 0
+      },
+      "bg": 1,
+      "photo_query": "timber building",
+      "slides": [
+        {
+          "heading": "벌집처럼 엮은\n목조 사옥",
+          "body": "다이얼로그가 지은 밴쿠버 보험사 본사"
+        },
+        {
+          "heading": "STRUCTURE",
+          "body": "외곽 글루램 가새가 하중과 지진력을 받는다. 전단벽은 CLT, 기단은 콘크리트."
+        },
+        {
+          "heading": "SEISMIC",
+          "body": "Tectonus 감쇠 접합부로 지진 뒤 스스로 제자리로 돌아온다. '북미 최고 목조 내진 건물'을 내세운다."
+        },
+        {
+          "heading": "FACADE",
+          "body": "비가 많은 기후에 맞춰 목재 가새를 알루미늄 복합 패널로 감쌌다. 발코니 소핏은 목재 노출."
+        },
+        {
+          "heading": "GREEN",
+          "body": "전관 전기식. 발코니 화단과 홈통이 빗물을 가새를 따라 걸러 내린다."
+        }
+      ]
+    },
+    {
+      "slug": "kigali-mater-misericordiae-cathedral",
+      "tag": "PROJECT",
+      "title": "키갈리 옛 교도소 터에 7,360석 대성당",
+      "ref": {
+        "section": "intl_feature",
+        "index": 1
+      },
+      "bg": 2,
+      "photo_query": "kigali rwanda",
+      "slides": [
+        {
+          "heading": "교도소 터에\n서는 대성당",
+          "body": "아자예 어소시에이츠의 키갈리 마테르 미세리코르디아"
+        },
+        {
+          "heading": "SCALE",
+          "body": "약 19에이커 부지. 대성당 7,360석, 야외 원형극장 최대 3만 명."
+        },
+        {
+          "heading": "MEMORY",
+          "body": "옛 '1930' 교도소는 역사·치유·화해를 다루는 유산·전시 공간으로 보존한다."
+        },
+        {
+          "heading": "FORM",
+          "body": "우유를 휘젓는 전통 용기 '이기사보'에서 형태를 가져왔다. 풍요와 축복의 상징."
+        },
+        {
+          "heading": "STATUS",
+          "body": "건축 설계 단계는 완료, 재료·엔지니어링 기술 검토가 진행 중이다."
+        }
+      ]
+    }
+  ]
+}
