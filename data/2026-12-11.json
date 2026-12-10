@@ -1,0 +1,528 @@
+{
+  "vol": "VOL.01  NO.116",
+  "editor": "HUEY",
+  "outlets": [
+    "Dezeen",
+    "ArchDaily",
+    "designboom",
+    "Bustler",
+    "정책브리핑(korea.kr)",
+    "한국건축가협회",
+    "주택폴리오",
+    "한국건설산업연구원",
+    "건축사뉴스(a-news)"
+  ],
+  "teasers": [
+    {
+      "title": "구겐하임 아부다비 개관",
+      "desc": "프랭크 게리 유작, 연면적 8.4만㎡",
+      "label": "OPENING"
+    },
+    {
+      "title": "AIA 골드메달",
+      "desc": "토드 윌리엄스·빌리 치엔 선정",
+      "label": "AWARDS"
+    },
+    {
+      "title": "제5차 국가철도망",
+      "desc": "신규 75개 사업, 103조 6천억 원",
+      "label": "POLICY"
+    },
+    {
+      "title": "애월항 여객터미널",
+      "desc": "제주 제안공모, 작품접수 2027.2.11",
+      "label": "COMPETITION"
+    }
+  ],
+  "top": {
+    "kicker": "TOP STORY · 아부다비",
+    "lede": "프랭크 게리의 마지막 대작, 구겐하임 아부다비가 문을 열었다 — 연면적 8만 4천㎡, 원뿔 10개의 미술관",
+    "lede_em": "연면적 8만 4천㎡",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens-hero_dezeen_2364_col_0.jpg",
+    "image_label": "DEZEEN",
+    "caption": "구겐하임 아부다비 ⓒ Dezeen",
+    "body": [
+      "프랭크 게리가 설계한 **구겐하임 아부다비**가 12월 11일 사디야트섬에서 일반에 공개된다. 2006년 처음 발표된 이후 20년 만이며, 당초 2025년 완공 예정이었다. 게리는 2025년 12월 96세로 세상을 떠났다.",
+      "건물은 지붕 위로 원뿔형 볼륨이 흩어진 해체주의 문법을 따른다. 원뿔은 최대 **88m** 높이로, 환기와 차양 역할을 겸한다. 아홉 개는 스테인리스 스틸 메시로, 하나는 오닉스와 유리로 마감됐다.",
+      "총 연면적은 **84,000㎡**로 구겐하임 네 곳 가운데 가장 크다. 중앙 아트리움을 따라 **28개** 전시실과 열 개의 원뿔 속 전시 공간이 이어지고, 아트&테크놀로지 센터·어린이 교육 시설·아카이브·도서관·보존 연구실이 함께 들어갔다.",
+      "개관전에는 게리의 초기 스케치와 모형을 보여주는 전시가 포함됐다. 1997년 준공한 빌바오가 게리의 대표작이라면, 이번 건물은 그가 남긴 두 번째 구겐하임이자 마지막 대형 문화시설로 기록된다."
+    ],
+    "source": {
+      "outlet": "Dezeen",
+      "links": [
+        {
+          "text": "Frank Gehry's Guggenheim Abu Dhabi opens to the public",
+          "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/"
+        }
+      ]
+    },
+    "src_date": "2026-12-10",
+    "topic": "프로젝트"
+  },
+  "side": {
+    "label": "실무 직결 · 제도/규제",
+    "image": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/04/46eeb7604c12d856ea88aaa048d1f925.jpg",
+    "image_label": "정책브리핑",
+    "title": "제5차 국가철도망 계획안 공개 — 신규 75개 사업, 103조 6천억 원, GTX-D·E·F 포함",
+    "body": [
+      "국토교통부가 2026~2035년 **제5차 국가철도망 구축계획**안을 12월 4일 공개했다. 신규 철도사업 75개에 총 **103조 6천억 원**으로, 제4차(약 43조 원)의 2.4배다."
+    ],
+    "facts": [
+      "지역별: 비수도권 **53조 7천억 원**, 수도권 **35조 9천억 원**, 전국 단위 철도·물류 **14조 원**",
+      "수도권: GTX-D·E·F, 2호선 신정지선 김포 연장, 6호선 남양주 연장, 위례신사선 하남 연장",
+      "비수도권 신설: 전주~김천, 원주~춘천 (대전~전주 77분→31분)",
+      "영업거리 **4,496km → 5,827km**(약 30% 증가)",
+      "일정: 공청회·관계기관 협의·철도산업위원회 심의 후 연내 확정·고시 목표, 35개 사업은 추가 검토"
+    ],
+    "body_after": [
+      "주택 개발 초기부터 철도계획을 함께 검토해 입주 초기 교통 불편을 줄이겠다는 방향도 제시됐다. 역세권·신도시 인접 부지의 설계·지구단위계획은 확정 노선과 개통 시점에 따라 입지 전제가 달라질 수 있어, 최종 고시를 확인할 필요가 있다."
+    ],
+    "source": {
+      "outlet": "정책브리핑",
+      "links": [
+        {
+          "text": "제5차 국가철도망 계획안 공개…GTX-D·E·F 구축 등 103조 6000억 규모",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977224"
+        }
+      ]
+    },
+    "src_date": "2026-12-04",
+    "topic": "제도규제"
+  },
+  "intl_feature": [
+    {
+      "kicker": "MUSEUM · 멤피스",
+      "title": "멤피스 아트 뮤지엄 — 헤르조그 & 드뫼롱, 미시시피 절벽 위 벽돌·목조 미술관",
+      "image": "https://images.adsttc.com/media/images/6b15/93dc/205a/8d01/89a6/e975/large_jpg/memphis-art-museum-herzog-and-de-meuron-plus-archimania_6.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "헤르조그 & 드뫼롱이 현지 건축사사무소 archimania와 함께 설계한 **멤피스 아트 뮤지엄**이 12월 6일 개관했다. 멤피스 시내 미시시피강 절벽 위에 들어섰다.",
+        "연면적은 약 **123,500ft²(약 1만 1,500㎡)** 이며 벽돌과 목재가 주요 재료다. 강변 지형을 따라 앉힌 건물로, 현지 설계사가 실시 건축사를 맡았다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Memphis Art Museum / Herzog & de Meuron + archimania",
+            "url": "https://www.archdaily.com/1189862/memphis-art-museum-herzog-and-de-meuron-plus-archimania"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "CULTURE · 코펜하겐",
+      "title": "KAI 물 문화의 집 — 쿠마 겐고, 코펜하겐 파피르외엔의 수영장·사우나 문화시설",
+      "image": "https://images.adsttc.com/media/images/6b12/a901/1c72/c901/8964/4de1/large_jpg/kai-water-culture-house-kengo-kuma-and-associates_6.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "쿠마 겐고 어소시에이츠가 덴마크 코펜하겐 파피르외엔(Papirøen)에 지은 **KAI 물 문화의 집**이 2026년 완공됐다. 연면적 **5,700㎡**에 수영장·사우나·문화 프로그램을 담았다.",
+        "유리·강재·벽돌을 주 재료로 썼고 지붕은 Kalzip, 벽돌은 Petersen Tegl 제품이다. 발주처는 Ejendomsfonden Vandkulturhuset Papirøen이다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "KAI - Water Culture House / Kengo Kuma and Associates",
+            "url": "https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "프로젝트"
+    }
+  ],
+  "intl_grid": [
+    {
+      "kicker": "MIXED USE · 암스테르담",
+      "title": "THIS. — 파워하우스 컴퍼니, 암스테르담 노르트 217세대 복합 블록",
+      "image": "https://images.adsttc.com/media/images/6b18/4fb8/205a/8d68/2046/adf5/large_jpg/this-powerhouse-company_5.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "부이크슬로터함에 들어선 연면적 **39,000㎡** 복합단지. 건물 다섯 동에 **217세대**(사회임대 **76세대**)와 오피스를 담고 일반에 열린 '히든 가든' 중정과 IJpark 수변공원을 이었다. 조경은 DELVA."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "THIS. / Powerhouse Company",
+            "url": "https://www.archdaily.com/1189982/this-powerhouse-company"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "OFFICE · 기센",
+      "title": "헤일리겐슈테트 비즈니스파크 — 스뇌헤타, 독일 산업부지의 목재·유리 업무단지",
+      "image": "https://images.adsttc.com/media/images/6b19/80cf/1c72/c96d/fef3/be78/large_jpg/heyligenstaedt-business-park-snohetta_3.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "스뇌헤타가 현지 Studio AW와 함께 독일 기센에 완성한 연면적 **25,000㎡** 규모 비즈니스파크. 목재·유리·강재를 쓴 건축과 조경을 함께 설계했고 사진은 Lars Gruber가 찍었다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Heyligenstaedt Business Park / Snøhetta + Studio AW",
+            "url": "https://www.archdaily.com/1190040/heyligenstaedt-business-park-snohetta-plus-studio-aw"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "HERITAGE · 글래스고",
+      "title": "화재로 8년째 비계 속 매킨토시 빌딩 — 스코틀랜드 정부, 미래 논의 그룹 구성",
+      "image": "https://static-2026.dezeen.com/uploads/2018/07/glasgow-school-art-charles-rennie-mackintosh-architecture-education-scotland_dezeen_2364_hero-1024x576.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "글래스고 예술학교와 스코틀랜드 정부가 **매킨토시 빌딩**의 복원·재원 방안을 논의할 그룹을 꾸린다. 의장은 은행가 베니 히긴스, 첫 회의는 **2027년 1월**이다.",
+        "건물은 1897~1909년에 지어졌고 2014년과 2018년(3,500만 파운드 복원 공사 중) 두 차례 불탔다. 학교는 7월 외부 지원 없이는 재건이 어렵다고 밝혔다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "Scottish Government form group to ensure a sustainable and flourishing future for Mackintosh Building",
+            "url": "https://www.dezeen.com/2026/12/10/mackintosh-building-future-scottish-government-glasgow-school-art/"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "재난유산"
+    },
+    {
+      "kicker": "COMPETITION · 토론토",
+      "title": "페르시아 정원 스위트 국제 아이디어 공모 — 토론토 뒷마당에 짓는 별채",
+      "image": "",
+      "image_label": "BUSTLER",
+      "body": [
+        "북미 이란계 커뮤니티를 위한 별채를 토론토 노스욕 주택의 뒷마당에 설계하는 단일 단계 공개 아이디어 공모. 프라이버시(하림), 공간 시퀀스(차하르 바그), 패시브 기후 대응 같은 페르시아 원리를 캐나다 맥락에 옮기는 것이 과제다.",
+        "등록은 11월 30일 시작, 작품 제출은 **2027년 3월 31일**까지. 건축가·디자이너·학생 누구나 참가할 수 있다."
+      ],
+      "source": {
+        "outlet": "Bustler",
+        "links": [
+          {
+            "text": "New Architecture and Design Competitions",
+            "url": "https://bustler.net/news/11082/new-architecture-and-design-competitions-student-steel-design-persian-garden-suite-open-chair-and-the-quiet-tower"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "설계공모"
+    }
+  ],
+  "korea": [
+    {
+      "kicker": "COMPETITION · 제주",
+      "title": "애월항 여객터미널 조성사업 건축 설계공모 — 제안공모, 작품접수 2027년 2월 11일",
+      "image": "https://www.kia.or.kr/admin/data/webedit/2612/20261207105159_ssqopnga.jpg",
+      "image_label": "한국건축가협회",
+      "body": [
+        "한국건축가협회가 「애월항 여객터미널 조성사업」 건축 설계공모 공고를 알렸다. 공모 방식은 **제안공모**이며 공고일은 12월 11일이다.",
+        "참가등록은 **12월 18일** 18시까지, 질의접수는 12월 22~23일, 질의답변은 12월 31일, 작품접수는 **2027년 2월 11일**이다. 접수·질의는 건축HUB로 한다."
+      ],
+      "source": {
+        "outlet": "한국건축가협회",
+        "links": [
+          {
+            "text": "「애월항 여객터미널 조성사업」 건축 설계공모 공고 알림",
+            "url": "https://www.kia.or.kr/news/notice.php?ptype=view&idx=20901&category=9"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "COMPETITION · 부산",
+      "title": "두루 교육지원센터 조성사업 설계공모 — 연면적 921㎡, 공사비 46.9억 원",
+      "body": [
+        "부산 사상구 도시재생과가 주례동 94-4 일대(대지 **770.5㎡**)에 지상 3층 이하 주민공동이용시설을 짓는 일반 설계공모를 냈다. 예정 공사비 **46억 8,500만 원**, 설계비 2억 2,685만 원이다.",
+        "참가등록 12월 15일(방문), 작품제출 **2027년 3월 11일**, 1차 심사 3월 30일, 2차 3월 31일, 발표 4월 6일."
+      ],
+      "source": {
+        "outlet": "주택폴리오",
+        "links": [
+          {
+            "text": "두루 교육지원센터 조성사업 설계공모",
+            "url": "https://jootek.com/folio/contests/19473"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "POLICY · 세무",
+      "title": "개발지역 알박기·골목길 쪼개기 기획부동산 — 국세청, 탈세혐의자 84명 세무조사",
+      "body": [
+        "국세청이 주택공급을 막는 알박기와 골목길 쪼개기 기획부동산 등 개발지역 탈세혐의자 **84명**에 대한 세무조사에 착수했다. 추정 탈루액은 **1,500억 원** 이상이다.",
+        "기획부동산 **22개** 업체(골목길 쪼개기 10개 포함), 알박기 **20명**, 토지보상금을 자녀에게 증여해 고가 아파트를 사게 한 **7명** 등이 대상이다."
+      ],
+      "source": {
+        "outlet": "정책브리핑",
+        "links": [
+          {
+            "text": "주택공급 발목 잡는 알박기, 골목길 쪼개기 기획부동산 등 개발지역 탈세혐의자 84명 세무조사 실시",
+            "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156792942"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "INDUSTRY · 건설",
+      "title": "중동 건설시장 구조 변화 — 건산연 '수주 확대 넘어 사업수행 전략 전환해야'",
+      "body": [
+        "한국건설산업연구원이 12월 8일 보도자료를 내 중동 건설시장의 구조 변화를 짚고, 국내 건설기업이 '수주 확대'를 넘어 **사업수행 전략**을 바꿔야 한다고 제언했다.",
+        "본문 수치는 첨부 원문(HWPX)으로만 제공돼 이 지면에서는 제목 수준으로 소개한다."
+      ],
+      "source": {
+        "outlet": "한국건설산업연구원",
+        "links": [
+          {
+            "text": "중동 건설시장 구조 변화… 국내 건설기업의 사업수행 전략 전환 필요",
+            "url": "https://www.cerik.re.kr/board/press/778"
+          }
+        ]
+      },
+      "src_date": "2026-12-08",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "PROFESSION · 화성",
+      "title": "화성오산지역건축사회, 송년 건축사랑 전시회·회장 이취임식 — 제15대 정남수 회장 취임",
+      "body": [
+        "화성오산지역건축사회가 12월 7일 호텔 푸르미르에서 건축사진 전시회와 이·취임식을 열었다. 제14대 전영식 회장이 물러나고 제15대 **정남수** 회장이 취임했다.",
+        "화성특례시에 **1천만 원**, 화성시자원봉사센터에 **200만 원**을 기탁했다."
+      ],
+      "source": {
+        "outlet": "건축사뉴스",
+        "links": [
+          {
+            "text": "화성·오산지역건축사회, 2026 송년 건축사랑 전시회 및 회장 이·취임식 개최",
+            "url": "http://www.a-news.kr/news/articleView.html?idxno=14065"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "EVENT · 서울",
+      "title": "제6회 서울도시건축비엔날레 프리비엔날레 — 12월 8일 서울시청 서울갤러리",
+      "body": [
+        "서울도시건축비엔날레의 사전 행사인 프리비엔날레가 12월 8일 14:00~16:30 서울시청 지하 서울갤러리에서 열렸다. 서울도시건축전시관 전시 관람이 함께 진행됐다."
+      ],
+      "source": {
+        "outlet": "한국건축가협회",
+        "links": [
+          {
+            "text": "제6회 서울도시건축비엔날레 프리비엔날레 개최 안내",
+            "url": "https://www.kia.or.kr/news/notice.php?ptype=view&idx=20892&category=9"
+          }
+        ]
+      },
+      "src_date": "2026-12-01",
+      "topic": "도시재생"
+    }
+  ],
+  "briefs": [
+    {
+      "title": "토드 윌리엄스·빌리 치엔, 2027 AIA 골드메달 수상",
+      "body": "'공공선을 위한 건축'을 인정받았다. 대표작은 오바마 대통령센터·데이비드 게펜 홀·반스 재단.",
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "AIA Gold Medal 2026",
+            "url": "https://www.dezeen.com/2026/12/10/aia-gold-medal-2026-tod-williams-billie-tsien/"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "수상"
+    },
+    {
+      "title": "투파나 하우스 — 아마존 강변, 헌 목조주택을 해체해 다시 지은 186㎡",
+      "body": "브라질 카레이루 카스타뉴. 목재를 전량 재사용한 공동체 예술 실험 공간.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Tupana House / Dimitri Buriti",
+            "url": "https://www.archdaily.com/1189796/tupana-house-dimitri-buriti"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "카사 샬바 — 유카탄 아시엔다를 곡면 콘크리트로 읽은 260㎡ 주택",
+      "body": "멕시코, 2024년 작. 곡선 벽과 아치로 주변 정글과 대화한다.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Casa Shalva / Arquitectura Mixta",
+            "url": "https://www.archdaily.com/1189848/casa-shalva-arquitectura-mixta"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "채텀 레지던스 — 뉴욕 컬럼비아 카운티 80에이커 숲 속 주택",
+      "body": "옛 돌담이 지나는 2차림 부지에 지역의 농경·목축 역사를 반영했다.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "The Chatham Residence / Desai Chia Architecture",
+            "url": "https://www.archdaily.com/1189680/the-chatham-residence-desai-chia-architecture"
+          }
+        ]
+      },
+      "src_date": "2026-12-07",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "라 메종 드 랑세트르 — 몬트리올 1770년대 석조 주택을 잇는 232㎡",
+      "body": "소로레콜레 마을 구랭 대로의 초기 민가를 기리는 석조 건물, 이중 경사 양철 지붕.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "La Maison de l'Ancêtre / naturehumaine architecture",
+            "url": "https://www.archdaily.com/1190088/la-maison-de-lancetre-naturehumaine-architecture"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "재난유산"
+    },
+    {
+      "title": "바로네자 지 이투 아파트 — 상파울루 145㎡, 칸막이 많던 집을 한데 잇다",
+      "body": "같은 고객의 두 번째 리노베이션. 사회·사적 공간이 만나도록 평면을 재편했다.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "Baronesa de Itu Apartment / Margem Arquitetos",
+            "url": "https://www.archdaily.com/1190102/baronesa-de-itu-apartment-margem-arquitetos"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "프로젝트"
+    }
+  ],
+  "counts": {
+    "total": 20,
+    "intl": 14,
+    "kr": 6
+  },
+  "cardnews": [
+    {
+      "slug": "gehry-guggenheim-abu-dhabi",
+      "tag": "OPENING",
+      "title": "게리의 마지막 대작, 구겐하임 아부다비 개관",
+      "ref": {
+        "section": "top"
+      },
+      "bg": 0,
+      "photo_query": "guggenheim museum architecture",
+      "slides": [
+        {
+          "heading": "구겐하임\n아부다비 개관",
+          "body": "프랭크 게리가 남긴 두 번째 구겐하임"
+        },
+        {
+          "heading": "SCALE",
+          "body": "연면적 8만 4천㎡로 구겐하임 네 곳 중 가장 크다. 중앙 아트리움을 따라 전시실 28개가 이어진다."
+        },
+        {
+          "heading": "CONES",
+          "body": "원뿔 10개가 지붕 위에 흩어져 있다. 최대 높이 88m, 환기와 차양을 겸하며 아홉 개는 스테인리스 메시로 마감했다."
+        },
+        {
+          "heading": "PROGRAM",
+          "body": "아트&테크놀로지 센터, 어린이 교육 시설, 아카이브, 도서관, 보존 연구실이 함께 들어갔다."
+        },
+        {
+          "heading": "LEGACY",
+          "body": "2006년 발표 후 20년 만의 개관. 게리는 2025년 12월 세상을 떠났다."
+        }
+      ]
+    },
+    {
+      "slug": "mackintosh-building-future",
+      "tag": "HERITAGE",
+      "title": "8년째 비계 속 매킨토시 빌딩, 미래 논의 그룹 출범",
+      "ref": {
+        "section": "intl_grid",
+        "index": 2
+      },
+      "bg": 1,
+      "commons_photos": [
+        "File:Glasgow School of Art Mackintosh Building (27459187647).jpg"
+      ],
+      "photo_query": "glasgow architecture",
+      "slides": [
+        {
+          "heading": "비계 속\n매킨토시 빌딩",
+          "body": "스코틀랜드 정부, 미래 논의 그룹 구성"
+        },
+        {
+          "heading": "WHAT",
+          "body": "글래스고 예술학교와 스코틀랜드 정부가 복원 방향과 재원을 논의할 그룹을 만든다. 의장은 베니 히긴스."
+        },
+        {
+          "heading": "HISTORY",
+          "body": "1897~1909년 건립. 2014년과 2018년 두 차례 화재를 겪었고, 2018년에는 3,500만 파운드 복원 공사 중이었다."
+        },
+        {
+          "heading": "NEXT",
+          "body": "첫 회의는 2027년 1월. 학교는 외부 지원 없이 재건이 어렵다고 밝혔다."
+        }
+      ]
+    },
+    {
+      "slug": "national-rail-plan-5th",
+      "tag": "POLICY",
+      "title": "제5차 국가철도망 — 103.6조 원, 신규 75개 사업",
+      "ref": {
+        "section": "side"
+      },
+      "bg": 2,
+      "photo_query": "railway station architecture",
+      "slides": [
+        {
+          "heading": "제5차\n국가철도망",
+          "body": "2035년까지 신규 75개 사업, 103조 6천억 원"
+        },
+        {
+          "heading": "SCALE",
+          "body": "제4차(약 43조 원)의 2.4배. 비수도권 53.7조, 수도권 35.9조 원."
+        },
+        {
+          "heading": "ROUTES",
+          "body": "GTX-D·E·F, 김포·남양주·하남 연장, 전주~김천과 원주~춘천 신설이 담겼다."
+        },
+        {
+          "heading": "NEXT",
+          "body": "영업거리는 4,496km에서 5,827km로. 공청회와 심의를 거쳐 연내 확정·고시가 목표다."
+        }
+      ]
+    }
+  ]
+}
