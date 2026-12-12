@@ -1,0 +1,531 @@
+{
+ "vol": "VOL.01  NO.118",
+ "editor": "HUEY",
+ "counts": {
+  "total": 20,
+  "intl": 14,
+  "kr": 6
+ },
+ "outlets": [
+  "Dezeen",
+  "designboom",
+  "ArchDaily",
+  "Bustler",
+  "ARBV",
+  "주택폴리오",
+  "건축사뉴스(a-news)",
+  "한국건축가협회"
+ ],
+ "teasers": [
+  {
+   "title": "빅토리아주, 12월 1일 건축 계약법 개정",
+   "desc": "도면·시방서 작성은 주택공사 아님, 보증 구상권 주의",
+   "label": "REGULATION"
+  },
+  {
+   "title": "애월항 여객터미널 설계공모",
+   "desc": "공사비 89.2억 원, 12월 18일 참가등록 마감",
+   "label": "COMPETITION"
+  },
+  {
+   "title": "Dezeen Weekly, 올해의 팟캐스트",
+   "desc": "IBP 어워즈 2026 수상",
+   "label": "INDUSTRY"
+  },
+  {
+   "title": "JPMorgan 카나리 워프 265m",
+   "desc": "포스터 + 파트너스의 피라미드형 초고층",
+   "label": "TOWER"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 초고층",
+  "lede": "카나리 워프에 '피라미드' 타워 — 포스터 + 파트너스, JPMorgan 영국 본사 265m 공개",
+  "lede_em": "JPMorgan 영국 본사 265m",
+  "image": "https://static-2026.dezeen.com/uploads/2026/12/foster-partners-canary-wharf-skyscraper-jp-morgan_dezeen_2364_hero_2-1536x864.jpg",
+  "image_label": "DEZEEN",
+  "caption": "카나리 워프 리버사이드 사우스 부지에 제안된 JPMorgan 타워 렌더링. ⓒ DBOX for Foster + Partners",
+  "body": [
+   "포스터 + 파트너스가 런던 카나리 워프 템스 강변 '리버사이드 사우스' 부지에 **265m** 높이의 피라미드형 초고층 건물을 제안했다. 실현되면 영국에서 세 번째로 높은 건물이 되며, 현재 카나리 워프 최고층인 원 캐나다 스퀘어보다 약 **30m** 높다.",
+   "발주처는 미국 은행 JPMorgan이다. 약 **11,000명**이 근무하는 영국 본사이자 유럽 최대 사무소가 될 예정이다. 설계는 뉴욕 파크 애비뉴 270번지(**423m**) 타워와 닮은 점이 많다는 평가다.",
+   "이 부지는 2008년 **999년 임대**로 은행에 넘어갔다. 당시 RSHP가 쌍둥이 타워를 설계했으나 2010년 공사가 중단됐고 이후 빈 땅으로 남았다.",
+   "계획에는 강변 공원과 보행로 개선도 포함된다. 사무 수요가 재편되는 가운데 본사 집중형 초고층이 다시 등장했다는 점에서 런던 업계의 관심이 크다."
+  ],
+  "source": {
+   "outlet": "Dezeen",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.dezeen.com/2026/12/10/foster-partners-canary-wharf-skyscraper-jp-morgan/"
+    }
+   ]
+  },
+  "src_date": "2026-12-10",
+  "topic": "프로젝트"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "",
+  "image_label": "ARBV",
+  "title": "빅토리아주 건축 개혁 — 12월 1일부터 '도면·시방서 작성'은 주택공사로 보지 않는다",
+  "body": [
+   "호주 빅토리아주가 건축 규제를 전면 개편하고 있다. 건축사 등록위원회(ARBV) 안내에 따르면 **2026년 12월 1일**부터 도면·시방서 작성은 '주택 건축 공사(domestic building work)'로 취급되지 않는다. 설계자에게 가장 직접적인 변화다."
+  ],
+  "facts": [
+   "12월 1일: 주택공사 계약법 개정 — 쿨링오프 **5일**, 물가연동 조항은 계약 **100만 호주달러** 초과 때만 허용(상한 5%)",
+   "7월 1일: 주택 보증제도 시행 — 3층 이하, 계약 **2만 호주달러** 초과, 한도 **40만 호주달러**, 중대 하자 **6년**",
+   "하자시정명령: 준공 후 최대 **10년**까지 발령 가능(건축사는 대상 아님)",
+   "구상권: 보증 지급 후 부적합 설계에 대해 설계자에게 구상 가능 → 전문인 배상보험료 인상 우려",
+   "개발업자 보증금: 4층 이상 아파트 공사비의 **2%**(시행 시기는 2027년 가능성)"
+  ],
+  "body_after": [
+   "건축사에게 직접 시정명령이 내려지지는 않지만, 보증제도의 구상권으로 설계 하자의 재정적 책임이 커진다. 시정명령이 시공 중 발령되면 공정에도 영향을 줄 수 있어 설계 일정 계획에 반영이 필요하다."
+  ],
+  "source": {
+   "outlet": "Architects Registration Board of Victoria",
+   "links": [
+    {
+     "text": "안내",
+     "url": "https://www.arbv.vic.gov.au/how-overhaul-victorias-building-regulation-laws-may-impact-architects-and-their-work"
+    }
+   ]
+  },
+  "src_date": "2026-06-24",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "해안 침식 · 영국",
+   "title": "해안선과 함께 물러나는 목조주택 — 스튜디오 바크, 서퍽 해안 4채",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/studio-bark-coastal-erosion-houses-suffolk-uk-hero_dezeen_2364_col_0-1536x864.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "영국 서퍽 이스턴 바번츠의 가족 사유지는 해안선이 매년 **4~5m** 깎여 지난 한 세기 동안 약 **200에이커**를 잃었다. 스튜디오 바크는 이미 바다에 잠긴 코티지 3채를 대신할 주택 3채와, 20년 안에 철거 위기에 놓일 주택 1채를 대비한 주택을 설계했다.",
+    "주택은 접착제 대신 기계식 접합을 쓰는 플랫팩 목구조 'U-Build'로 지어 해체·재사용이 가능하다. 대체 주택 3채는 각 **140㎡** 2층이며, 선제 이주용 1채는 침실 5개를 갖는다. 이스트 서퍽 의회는 항소 끝에 기존 주택을 먼저 철거한다는 조건으로 승인했다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/10/studio-bark-coastal-erosion-houses/"
+     }
+    ]
+   },
+   "src_date": "2026-12-10",
+   "topic": "재난유산"
+  },
+  {
+   "kicker": "커뮤니티 · 런던",
+   "title": "CobBauge 흙벽의 교실 — 스튜디오 데라, 미첨 시민농원 커뮤니티 허브",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/hadley-road-community-hub-studio-dera-hero_dezeen_2364_col_1-1536x864.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "스튜디오 데라가 런던 미첨 폴라즈 힐의 해들리 로드 시민농원을 위해 교실과 장애인 화장실, 두 동을 설계했다. 흙 시공업자 폴 바클레이와 지역 자원봉사자가 함께 지었다.",
+    "벽은 **CobBauge** 공법의 이중 구조다. 바깥층은 삼과 점토를 섞은 단열층, 안쪽층은 점토·골재·짚으로 만들어 금속 메시 거푸집 자국이 그대로 드러난다. 지붕은 곡선형 목구조다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/12/hadley-road-community-hub-studio-dera/"
+     }
+    ]
+   },
+   "src_date": "2026-12-12",
+   "topic": "프로젝트"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "인테리어 · 파리",
+   "title": "극장 안에서 '움직이지 않고 움직이다' — 콩스탕스 기세, mk2 비블리오테크",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/constance-guisset-mk2-bibliotheque-cinema-paris-france-designboom-1800.jpg",
+   "image_label": "DESIGNBOOM",
+   "body": [
+    "콩스탕스 기세 스튜디오가 파리 mk2 비블리오테크의 상영관 **16개**와 로비, 박물관 진입부를 새로 디자인했다. 객석 붉은 천은 스크린 쪽으로 갈수록 한 줄씩 어두워져 검정에 이른다. 벽과 천장을 따라 빛 띠가 흐르고 조명은 아우라 스튜디오가 맡았다."
+   ],
+   "source": {
+    "outlet": "designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/constance-guisset-cinema-paris-mk2-bibliotheque-france/"
+     }
+    ]
+   },
+   "src_date": "2026-12-11",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "전망대 · 브라질",
+   "title": "나무 사이에 띄운 지름 57m 원형 리본 — 알랑 추, 미란치 지 상조르지",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/alan-chu-mirante-de-sao-jorge-circular-timber-restaurant-ring-courtyard-brazil-designboom-1800.jpg",
+   "image_label": "DESIGNBOOM",
+   "body": [
+    "브라질 고이아스 상조르지, 샤파다 도스 베아데이루스 국립공원 가장자리에 폭 **8m**, 지름 **57m**의 원형 목조 띠가 들어섰다. 중앙에는 **1,256㎡** 야외 중정이 있다. 흙 작업 없이 목재 기둥 위에 올려 기존 나무가 건물을 관통해 자란다. 지붕은 손으로 쪼갠 구아자라 널이다."
+   ],
+   "source": {
+    "outlet": "designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/hand-split-guajara-shingles-timber-ring-pavilion-stilts-trees-brazil-alan-chu-mirante-de-sao-jorge/"
+     }
+    ]
+   },
+   "src_date": "2026-12-11",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "리노베이션 · 마이애미",
+   "title": "1940년 아르데코 호텔, 바다의 움직임으로 — 안다즈 마이애미 비치",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/andaz-miami-beach-resort-spa-designboom-1800.jpg",
+   "image_label": "DESIGNBOOM",
+   "body": [
+    "EoA 그룹이 하얏트 라이프스타일 팀과 함께 옛 로드 타를턴 호텔을 **'Aqueous World'** 콘셉트로 고쳤다. 건물은 1940년 빅터 넬렌보겐이 설계했고 1955년 증축됐다. 약 18개월 공사는 2025년 5월 시작됐으며, 유리 바닥 수영장과 올라오는 유압식 바닥을 갖춘 상층 수영장이 특징이다."
+   ],
+   "source": {
+    "outlet": "designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/andaz-miami-beach-art-deco-hotel-eoa-group/"
+     }
+    ]
+   },
+   "src_date": "2026-12-11",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "주택 · 네덜란드",
+   "title": "리듬 반스 — 율리우스 타미니아우, 니우쿠프의 400㎡ 목조 주택",
+   "image": "https://images.adsttc.com/media/images/6af7/d2fe/eabd/2a00/0192/f23b/medium_jpg/Julius-Taminiau-Architects-Rhythm-Barn-84.jpg?1794626334",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "율리우스 타미니아우 아키텍츠가 네덜란드 니우쿠프에 연면적 **400㎡**의 주택 '리듬 반스'를 2026년 준공했다. 재료는 목재 중심이며 시공은 아너머르 볼렌담이 맡았다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1188646/rhythm-barns-julius-taminiau-architects-tao"
+     }
+    ]
+   },
+   "src_date": "2026-12-12",
+   "topic": "프로젝트"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "건축문화 · 교육",
+   "title": "화성오산건축사회 '건축사와 함께하는 주택설계' — 중·고생 4주 과정 두 차례 마무리",
+   "body": [
+    "화성오산건축사회가 화성오산교육지원청 '화성오산공유학교'의 지역 연계 과정으로 중·고등학생 대상 주택설계 교육을 올해 상·하반기 두 차례 마쳤다. 각 **4주** 과정이며 건축사들이 재능기부로 강사를 맡았다.",
+    "건축 기초, 주택 공간계획, 도면 작성, 모형 제작까지 전 과정을 체험한다. 재료비·모형 제작비 등 운영 예산이 부족해 안정적 지원이 필요하다고 협회는 밝혔다."
+   ],
+   "source": {
+    "outlet": "건축사뉴스(a-news)",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.a-news.kr/news/articleView.html?idxno=14063"
+     }
+    ]
+   },
+   "src_date": "2026-12-10",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "설계공모 · 제주",
+   "title": "애월항 여객터미널 조성사업 건축 설계공모 — 지상 1층 2,000㎡, 공사비 89억 원",
+   "image": "https://assets.jootek.com/storage/design-public-contest/thumbnails/19479/14550/f79c7123de651e6cf3d76b45404dbaa1fe1a876d93902e8197216d98890a2d93/920ae9b457dd8ee9/thumbnail.png",
+   "image_label": "주택폴리오",
+   "body": [
+    "제주특별자치도가 제주시 애월읍 애월항 내 대지 **8,684㎡**에 연면적 최대 **2,000㎡**, 지상 1층 여객터미널을 짓는 일반설계공모를 냈다. 공사비 약 **89.2억 원**, 설계비 **4.5억 원**, 설계기간 300일이다.",
+    "참가등록은 **12월 18일 18시** 마감, 작품 제출 2027년 2월 11일, 심사 3월 4일이다."
+   ],
+   "source": {
+    "outlet": "주택폴리오",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19479"
+     }
+    ]
+   },
+   "src_date": "2026-12-11",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "설계공모 · 양평",
+   "title": "용문면 농촌중심지활성화사업 제안설계공모 — 연면적 2,200㎡, 설계비 4.8억 원",
+   "image": "https://assets.jootek.com/storage/design-public-contest/thumbnails/19480/14555/c740b005d71b0f0f0cfba96b31a12ee79869a006af3e07eea447c24ef7b3848a/57f4410281250719/thumbnail.png",
+   "image_label": "주택폴리오",
+   "body": [
+    "한국농어촌공사 경기지역본부가 양평군 용문면 다문리에 주민공동이용시설(지상 2층, 연면적 **2,200㎡**)을 짓는 제안설계공모를 공고했다. 총사업비 **103억 원**, 예정 설계비 약 **4.8억 원**, 설계기간 330일이다.",
+    "참가등록은 12월 18일(이메일), 작품 접수 2027년 1월 8일, 심사 1월 19일, 결과 발표 1월 26일 예정이다."
+   ],
+   "source": {
+    "outlet": "주택폴리오",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19480"
+     }
+    ]
+   },
+   "src_date": "2026-12-10",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "설계공모 · 성남",
+   "title": "분당서울대병원 제2동력동 증축 제안설계공모 — 연면적 7,200㎡, 설계비 19.7억 원",
+   "image": "",
+   "body": [
+    "분당서울대학교병원이 성남시 분당구 부지에 지상 4개 층, 증축 연면적 **7,200㎡**의 제2동력동(기계·전기시설)을 증축하는 설계용역 제안설계공모를 냈다. 기존 1동 **620㎡** 리모델링을 포함한다.",
+    "예정 설계비 **19.7억 원**, 전기·통신 제외 추정 공사비 약 **360억 원**, 과업기간 29개월이다. 참가등록 12월 17일, 제안서 제출 2027년 1월 7일이다."
+   ],
+   "source": {
+    "outlet": "주택폴리오",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19476"
+     }
+    ]
+   },
+   "src_date": "2026-12-09",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "건축문화 · 출간",
+   "title": "2026 젊은건축가상 수상자 단행본·특강 — 새건축사협의회, 텀블벅 펀딩 안내",
+   "body": [
+    "한국건축가협회가 12월 11일 새건축사협의회의 '2026 젊은건축가상 수상자 단행본 & 특강' 텀블벅 펀딩 소식을 공지했다. 수상자 작업을 책과 특강으로 엮는 프로젝트다.",
+    "후원 금액과 마감일 등 세부 내용은 공지 본문 이미지에만 담겨 있어 원문에서 확인해야 한다."
+   ],
+   "source": {
+    "outlet": "한국건축가협회",
+    "links": [
+     {
+      "text": "공지",
+      "url": "https://www.kia.or.kr/news/notice.php?ptype=view&idx=20903&category=9"
+     }
+    ]
+   },
+   "src_date": "2026-12-11",
+   "topic": "수상"
+  },
+  {
+   "kicker": "협회 · 선거",
+   "title": "한국건축가협회 제69회 정기총회 임원선출 선거 공고",
+   "body": [
+    "한국건축가협회가 12월 7일 '제69회 정기총회 임원선출 선거 공고(공고 제2026-01호)'를 게시했다. 공고문 PDF와 후보자 등록 신청서 양식, 기재요령이 첨부됐다.",
+    "선거 일정과 선출 직위 등 세부 내용은 첨부 공고문에 있으며 협회 알림마당에서 확인할 수 있다."
+   ],
+   "source": {
+    "outlet": "한국건축가협회",
+    "links": [
+     {
+      "text": "공지",
+      "url": "https://www.kia.or.kr/news/notice.php?ptype=view&idx=20899&category=6"
+     }
+    ]
+   },
+   "src_date": "2026-12-07",
+   "topic": "프로젝트"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "마야 버드머피 — 젠 갱이 '앞으로 20년을 이끌' 건축가로 지목",
+   "body": "시카고 건축가. 트럭을 개조한 이동 메이커스페이스 'Mobile Makers'(내년 10주년) 설립, 디자인 서밋 운영. Dezeen 20x20 시리즈.",
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/11/maya-bird-murphy-jeanne-gang-20x20-interview/"
+     }
+    ]
+   },
+   "src_date": "2026-12-11",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "Dezeen Weekly, IBP 어워즈 '올해의 팟캐스트'",
+   "body": "런던 시상식에서 후보 5개 중 선정. 2026년 1월 시작해 매주 금요일 발행. 심사위원은 '자연스러운 진행과 폭넓은 주제'를 평가했다.",
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/08/dezeen-weekly-podcast-of-the-year-ibp-awards/"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "수상"
+  },
+  {
+   "title": "모스크바의 계획에서 포스터의 렌더링까지 — 카자흐스탄 정체성의 100년",
+   "body": "아스타나는 외부 건축가에 의존해 왔다. 소련 시기 모스크바의 도시계획 지침부터 포스터의 칸 샤티르까지 이어지는 흐름을 짚은 에세이.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189380/from-moscows-plans-to-fosters-renderings-a-century-of-outsourced-kazakhstans-identity"
+     }
+    ]
+   },
+   "src_date": "2026-12-12",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "Bellano Cotton Mill Museum 공모",
+   "body": "이탈리아 벨라노 면방적 공장 박물관 계획 공모. 제출 마감 2027년 5월 24일.",
+   "source": {
+    "outlet": "Bustler",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://bustler.net/competitions/latest/10701/bellano-cotton-mill-museum"
+     }
+    ]
+   },
+   "topic": "설계공모"
+  },
+  {
+   "title": "Italy Olive Pavilion 공모",
+   "body": "이탈리아 올리브 파빌리온 설계 공모. 제출 마감 2027년 7월 5일.",
+   "source": {
+    "outlet": "Bustler",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://bustler.net/competitions/latest/10750/italy-olive-pavilion"
+     }
+    ]
+   },
+   "topic": "설계공모"
+  },
+  {
+   "title": "MICROHOME 2027 공모",
+   "body": "초소형 주거 설계 공모. 제출 마감 2027년 7월 21일.",
+   "source": {
+    "outlet": "Bustler",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://bustler.net/competitions/latest/10709/microhome-2027"
+     }
+    ]
+   },
+   "topic": "설계공모"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "foster-jpmorgan-canary-wharf",
+   "tag": "TOWER",
+   "title": "카나리 워프의 피라미드 — JPMorgan 265m",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "canary wharf london",
+   "slides": [
+    {
+     "heading": "카나리 워프에\n뜨는 피라미드",
+     "body": "포스터 + 파트너스, JPMorgan 영국 본사 265m 제안"
+    },
+    {
+     "heading": "WHAT",
+     "body": "템스 강변 리버사이드 사우스 부지에 피라미드형 초고층을 제안했다. 실현되면 영국 3번째 높이다."
+    },
+    {
+     "heading": "SCALE",
+     "body": "265m로 원 캐나다 스퀘어보다 약 30m 높다. 약 11,000명이 근무하는 유럽 최대 사무소가 된다."
+    },
+    {
+     "heading": "SITE",
+     "body": "2008년 999년 임대로 넘어간 부지. RSHP의 쌍둥이 타워는 2010년 중단됐고 이후 공터였다."
+    },
+    {
+     "heading": "LINK",
+     "body": "뉴욕 파크 애비뉴 270번지(423m)와 닮은 설계. 강변 공원과 보행로 개선도 계획에 포함된다."
+    }
+   ]
+  },
+  {
+   "slug": "studio-bark-erosion-houses",
+   "tag": "CLIMATE",
+   "title": "바다가 삼킨 땅 위의 이동식 목조주택",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 1,
+   "photo_query": "eroding coastline cliff",
+   "slides": [
+    {
+     "heading": "해안선과 함께\n물러나는 집",
+     "body": "스튜디오 바크의 서퍽 침식 해안 주택 4채"
+    },
+    {
+     "heading": "PROBLEM",
+     "body": "해안선이 매년 4~5m 깎인다. 지난 한 세기 동안 약 200에이커가 사라졌다."
+    },
+    {
+     "heading": "SYSTEM",
+     "body": "접착제 대신 기계식 접합의 U-Build 목구조. 해체해 내륙으로 옮겨 재사용할 수 있다."
+    },
+    {
+     "heading": "HOMES",
+     "body": "140㎡ 2층 주택 3채와 20년 뒤 철거 위기에 대비한 침실 5개 주택 1채."
+    },
+    {
+     "heading": "PLANNING",
+     "body": "이스트 서퍽 의회가 항소 끝에 승인. 조건은 기존 주택을 먼저 철거하는 것이다."
+    }
+   ]
+  },
+  {
+   "slug": "victoria-building-reform",
+   "tag": "REGULATION",
+   "title": "빅토리아주 건축 개혁 — 설계자가 알아야 할 것",
+   "ref": {
+    "section": "side"
+   },
+   "bg": 2,
+   "photo_query": "melbourne architecture",
+   "slides": [
+    {
+     "heading": "설계자를 겨냥한\n규제 개편",
+     "body": "호주 빅토리아주 건축 개혁, 12월 1일 시행분"
+    },
+    {
+     "heading": "DEC 1",
+     "body": "도면·시방서 작성은 더 이상 '주택공사'로 취급되지 않는다. 계약 쿨링오프는 5일."
+    },
+    {
+     "heading": "WARRANTY",
+     "body": "3층 이하·계약 2만 호주달러 초과 주택에 보증제도. 중대 하자 6년, 한도 40만 호주달러."
+    },
+    {
+     "heading": "RISK",
+     "body": "보증 지급 뒤 부적합 설계는 설계자에게 구상 가능. 전문인 배상보험료 상승 우려."
+    },
+    {
+     "heading": "ORDERS",
+     "body": "하자시정명령은 준공 후 10년까지. 건축사는 대상이 아니지만 시공 중 공정 영향은 있다."
+    }
+   ]
+  }
+ ]
+}
