@@ -1,0 +1,410 @@
+{
+  "vol": "VOL.01  NO.119",
+  "editor": "HUEY",
+  "counts": {
+    "total": 13,
+    "intl": 9,
+    "kr": 4
+  },
+  "outlets": [
+    "Construction Dive",
+    "Dezeen",
+    "designboom",
+    "ArchDaily",
+    "Bustler",
+    "정책브리핑(국토교통부)",
+    "건축공간연구원",
+    "한국건축가협회"
+  ],
+  "teasers": [
+    {
+      "title": "Nscale, AI 데이터센터 690억 달러 공사 중단",
+      "desc": "자금 조달 난항 — 2027년 1분기 재개 전망",
+      "label": "CONSTRUCTION"
+    },
+    {
+      "title": "국립도시건축박물관 사전 전시",
+      "desc": "12월 15일~1월 31일, 서울 국토발전전시관",
+      "label": "MUSEUM"
+    },
+    {
+      "title": "LAGI 2027 솔트레이크시티",
+      "desc": "총상금 15만 달러, 2027년 4월 12일 마감",
+      "label": "COMPETITION"
+    },
+    {
+      "title": "미국 수자원개발법(WRDA) 2026 합의",
+      "desc": "상수도 SRF 4년간 165억 달러 — NDAA 연계",
+      "label": "REGULATION"
+    }
+  ],
+  "top": {
+    "kicker": "TOP STORY · 건설 산업",
+    "lede": "AI 데이터센터 690억 달러 공사, 자금 조달 난항으로 멈췄다",
+    "lede_em": "690억 달러",
+    "image": "https://imgproxy.divecdn.com/lbTPkJ3RebuTDeaF7ids4Ark35AR26e9xyelBzVc6Pk/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS82YTgyZjdjYTIzZTk3YzYzNzFiYmY3MDFfZTI1ZDY2MmEzODhlZmFlZTVjNWNhMzVjZDZkYTNmMWFfc3BsaXRfMi0xLTIuanBn.webp",
+    "image_label": "CONSTRUCTION DIVE",
+    "caption": "모나크 컴퓨트 캠퍼스 조감도 ⓒ Nscale",
+    "body": [
+      "영국 기반 AI 인프라 기업 **Nscale**이 미국 웨스트버지니아 메이슨 카운티에서 추진하는 **690억 달러** 규모 '모나크 컴퓨트 캠퍼스'의 공사를 12월 9일부터 단계적으로 줄이기 시작했다. 사업 금융(파이낸싱)이 마무리되지 않은 탓이다. 회사는 금융 종결을 **2027년 1분기**로 보고 있으며, 그 뒤 공사를 재개한다는 계획이다.",
+      "부지는 약 **2,250에이커**. 1단계만 약 **1.38GW**의 연산 용량을 지원하고, 후속 단계까지 합치면 **8GW** 이상으로 커진다. 공공 전력망에 기대지 않고 현장에서 전력을 자체 생산하며, 시 상수도를 쓰지 않는 폐루프 냉각 방식을 쓰도록 설계됐다.",
+      "Nscale은 8월 앤트로픽(Anthropic)에 이 캠퍼스의 전용 연산 용량을 약 **446억 달러** 규모로 제공하기로 계약했다(11월 12일 SEC 제출 서류). 계약에는 특정 구간(트랜치)의 인도 기한을 넘기면 앤트로픽이 해당 구간을 책임 없이 해지할 수 있다는 조항이 있다. 블룸버그에 따르면 엔비디아에서 기대했던 자금이 들어오지 않았고 회사는 IPO도 미룬 상태다.",
+      "시공에는 Ames Construction, Kiewit, Apex, Rettew, Thrasher가 참여해 왔다. 데이터센터는 올해 미국 비주거 건설의 가장 큰 성장 축으로 꼽혀 왔기에, 초대형 현장 하나의 중단은 시공사 수주 잔고와 자재·전력 설비 공급망에 파장을 줄 수 있다."
+    ],
+    "source": {
+      "outlet": "Construction Dive",
+      "links": [
+        {
+          "text": "기사",
+          "url": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/"
+        }
+      ]
+    },
+    "src_date": "2026-12-11",
+    "topic": "프로젝트"
+  },
+  "side": {
+    "label": "실무 직결 · 제도/규제",
+    "image": "https://imgproxy.divecdn.com/dyfZEBuzQrqaWne9ijFJrcE2iN2IZKuteXLbCuvNXiI/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzEzOTA2OTE3LmpwZw==.webp",
+    "image_label": "CONSTRUCTION DIVE",
+    "title": "미국 수자원개발법(WRDA) 2026 최종 합의 — 상수도 SRF 4년간 165억 달러",
+    "body": [
+      "미 의회 양원 지도부가 **수자원개발법(WRDA) 2026**에 최종 합의했다. 다만 법안이 아직 협상 중인 FY2027 국방수권법(NDAA)에 붙어 있어 연내 통과는 불확실하다."
+    ],
+    "facts": [
+      "지역 사업: 신규 타당성 조사 **170건 이상**, 육군공병단 검토를 마친 착공 준비 사업 **20건 이상**",
+      "청정수 주정부순환기금(CWSRF): 연 최대 **35억 달러** 승인",
+      "식수 주정부순환기금(DWSRF): 향후 4년간 **165억 달러**",
+      "WIFIA 대출: 연 **6,500만 달러**, 대체수원 프로그램 연 **2,500만 달러**",
+      "중·대형 상수도 회복탄력성 보조금: 연 **4,500만 달러**"
+    ],
+    "body_after": [
+      "미국수도협회(AWWA)는 상수도 사업자가 2050년까지 **2조 1천억~2조 4천억 달러**를 필요로 한다고 추산한다. 통과된다면 토목·수처리 설계와 시공 발주 파이프라인에 직접 영향을 주는 법안이다."
+    ],
+    "source": {
+      "outlet": "Construction Dive",
+      "links": [
+        {
+          "text": "기사",
+          "url": "https://www.constructiondive.com/news/congress-authorizes-billions-water-infrastructure-bill/877059/"
+        }
+      ]
+    },
+    "src_date": "2026-12-11",
+    "topic": "제도규제"
+  },
+  "intl_feature": [
+    {
+      "kicker": "호텔 · 멕시코",
+      "title": "담배 한 병 색의 중정 호텔 — 에스파시오 18, 푸에르토 에스콘디도 '다마후아나'",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-espacio-18-oaxaca-hero_dezeen_2364_col_0-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "멕시코 푸에르토 에스콘디도의 에스파시오 18 아르키텍투라가 객실 **11개**짜리 '다마후아나' 호텔을 완공했다. 기존 콘크리트 슬래브 위에 석회로 마감한 직육면체 볼륨 **4개**를 중정과 수영장을 둘러싸게 배치했다.",
+        "바다 조망이 거의 없는 대지라 건물을 안으로 향하게 했다. 벽은 녹색 안료를 섞은 석회 미장으로 마감해 메스칼을 담던 유리병 '다마후아나'의 색을 닮았고, 마쿠일 목재로 가구와 목공을 더했다. 수영장 위에는 곡선의 콘크리트 캐노피가 직교 볼륨과 대비를 이룬다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/"
+          }
+        ]
+      },
+      "src_date": "2026-12-13",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "주택 · 일본",
+      "title": "곡면 벽 하나로 사생활을 만든 오사카 주택 — 후지와라무로 아키텍츠",
+      "image": "https://images.adsttc.com/media/images/6b19/b72a/205a/8d52/a6f6/f306/newsletter/house-with-curvedwall-fujiwaramuro-architects_17.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "후지와라무로 아키텍츠가 일본 오사카에 연면적 **110㎡**의 '곡면 벽 주택(House with CurvedWall)'을 2026년 완공했다. 사진은 히라타 카츠야(studioREM)가 맡았다.",
+        "ArchDaily 사진 설명으로 보면 콘크리트·목재·유리를 주 재료로 삼아 곡면 벽이 실내외를 가르는 구성이다. 작은 대지에서 벽 하나가 시선 차단과 공간 구분을 함께 맡는 접근이 눈에 띈다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189534/house-with-curvedwall-fujiwaramuro-architects"
+          }
+        ]
+      },
+      "src_date": "2026-12-13",
+      "topic": "프로젝트"
+    }
+  ],
+  "intl_grid": [
+    {
+      "kicker": "인테리어 · 보르도",
+      "title": "흐린 하늘에서 따온 30㎡ 레인웨어 매장 — 지바 스튜디오, 플로트 보르도",
+      "image": "https://www.designboom.com/wp-content/uploads/2026/12/Zyva-Studio_Flotte-Bordeaux_02_Photo-Yohann-Fontaine.jpg",
+      "image_label": "DESIGNBOOM",
+      "body": [
+        "파리의 지바 스튜디오(앤서니 오티에)가 보르도 구도심에 브랜드 플로트의 **30㎡** 매장을 2026년 11월 열었다. 회색 화강암 바닥, 백라이트 스트레치 천장, 위아래 모서리를 곡선으로 깎은 밝은 오크 합판 벽, 거울 광택 파이프 행거로 흐린 날의 하늘을 표현했다. 탈의실은 하늘색 벽과 벨벳 커튼으로 마감했다."
+      ],
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.designboom.com/architecture/zyva-studio-flotte-rainwear-store-bordeaux-france/"
+          }
+        ]
+      },
+      "src_date": "2026-12-10",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "건설 · 원전",
+      "title": "터너·호크티프, 현대건설과 북미·유럽 원전 공동 수행 MOU",
+      "image": "https://imgproxy.divecdn.com/Wvfk6koroLfhPusYrBDjHJGrTTZ4EsuCxVP5OqGn-F0/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UVVJORVItVEVORk9MRC0wMjMuanBn.webp",
+      "image_label": "CONSTRUCTION DIVE",
+      "body": [
+        "터너 컨스트럭션과 모회사 호크티프가 현대건설과 북미·유럽 신규 원전 사업을 함께 추진하는 비독점 양해각서를 맺었다. 합작법인 가능성도 열어뒀다. 터너와 호크티프는 모두 ACS 그룹 소속이다.",
+        "키위트는 원전 시공을 연 10억 달러 이상 규모의 사업으로 본다. 올 3월 미 원자력규제위원회가 테라파워에 약 10년 만의 상업용 원자로 건설 허가를 내줬고, 벡텔은 9월 와이오밍 나트리움 현장에서 빠졌다."
+      ],
+      "source": {
+        "outlet": "Construction Dive",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.constructiondive.com/news/turner-hochtief-partner-hyundai-nuclear-construction/877054/"
+          }
+        ]
+      },
+      "src_date": "2026-12-11",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "출판 · 인도",
+      "title": "인도·글로벌 사우스 건축가 99팀 — 'Built99' 120쪽 아카이브 북",
+      "image": "https://www.designboom.com/wp-content/uploads/2026/12/built99-coffee-table-book-designboom-700-1-400x320-22b08q85r876.jpg",
+      "image_label": "DESIGNBOOM",
+      "body": [
+        "디샤 샤가 설립한 Built99가 designboom·ArchDaily·DAAily Platforms 심사로 뽑은 건축사무소 **99곳**을 한 쪽씩 소개한 **120쪽** 하드커버(380×267mm, 약 **700부**)를 11월 14일 뉴델리에서 공개했다.",
+        "재건축 폐기물과 현장 흙으로 벽을 만드는 월메이커스(비누 대니얼), 아메다바드의 나무 사이 L자 주택 등이 실렸다."
+      ],
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.designboom.com/architecture/built99-coffee-table-book-indian-architecture/"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "프로젝트"
+    }
+  ],
+  "korea": [
+    {
+      "kicker": "박물관 · 서울",
+      "title": "2027년 개관 국립도시건축박물관, 서울 국토발전전시관에서 사전 전시",
+      "body": [
+        "국토교통부가 2027년 개관 예정인 **국립도시건축박물관**을 미리 보여주는 사전 전시를 **12월 15일부터 2027년 1월 31일**까지 서울 국토발전전시관에서 연다. 주관은 건축문화경관과다.",
+        "보도자료 본문은 공공누리 제1유형으로 개방돼 있으나 사진은 별도 허락이 필요하다. 세부 프로그램은 첨부 파일에 담겨 있다."
+      ],
+      "source": {
+        "outlet": "정책브리핑(국토교통부)",
+        "links": [
+          {
+            "text": "보도자료",
+            "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793476"
+          }
+        ]
+      },
+      "src_date": "2026-12-13",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "상업건축 · 제주",
+      "title": "제주공항 맞은편 렌터카 터미널 — 바운들리스 아키텍츠 '쏘카 터미널 제주'",
+      "image": "https://images.adsttc.com/media/images/6b16/d783/1c13/4b00/01b8/84c4/newsletter/BOUNDLESS_SOCAR_JEJU__3_.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "바운들리스 아키텍츠(이동민·문주호)가 제주국제공항 맞은편에 연면적 **7,149㎡**의 쏘카 터미널을 2025년 완공했다. 설계팀은 '차를 받고 반납하는 짧은 순간이 섬의 풍경과 만나는 경험이 되게 하려 했다'고 밝혔다.",
+        "조명 고리(GORI), 구조 SDM파트너스, 설비 IECO, 조경 플롯(PLOTT)이 참여했다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1189924/socar-terminal-jeju-boundless-architects"
+          }
+        ]
+      },
+      "src_date": "2026-12-12",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "정책연구 · AURI",
+      "title": "노후 청사 2050년 1만 동 넘는다 — 건축공간연구원 '청사관리법' 제정 제안",
+      "body": [
+        "건축공간연구원이 국가 공공자산으로서 청사를 체계적으로 관리하기 위한 법률 제정 연구를 내놨다. 2024년 12월 기준 국가·공공청사는 **12,411동**이며, 준공 30년 이상 노후 청사는 2050년 **1만 동**을 넘는다(국가 5,388동·공공 5,056동). 2025~2050년 누적 운영·유지관리비는 약 **14조 36억 원**으로 추산됐다.",
+        "예방 중심 관리로 최대 약 **3조 6,113억 원**을 줄일 수 있다는 분석이다. 제안은 조사·성능진단–계획–예산–사업–평가를 잇는 관리 순환, 구조안전을 넘어선 성능진단, 5개년 종합계획, 보수이력·예산 정보시스템, 수요 기반 신축 기준이다."
+      ],
+      "source": {
+        "outlet": "건축공간연구원",
+        "links": [
+          {
+            "text": "보도자료",
+            "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7520&tag=&nPage=2"
+          }
+        ]
+      },
+      "src_date": "2026-09-07",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "정책토론 · AURI",
+      "title": "AI 시대 건축도면정보 활용과 저작권 보호 — 국회도서관 정책토론회",
+      "body": [
+        "건축공간연구원이 복기왕·이정문 의원, 대한건축사협회와 함께 국회도서관 소강당에서 '건축도면정보 활용과 저작권 보호방안' 토론회를 열었다. 도면 데이터베이스 구축·유통, AI 학습용 활용, 저작권자 권리 보호와 보상, 공공·민간 역할이 쟁점이다.",
+        "연구원은 도면을 AI 기반 건설 혁신의 핵심 데이터이자 건축사 전문성이 담긴 지식재산으로 보고, 재난·화재·범죄 예방 활용과 온라인 인허가 속도 향상을 기대한다고 밝혔다."
+      ],
+      "source": {
+        "outlet": "건축공간연구원",
+        "links": [
+          {
+            "text": "보도자료",
+            "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7538&tag=&nPage=2"
+          }
+        ]
+      },
+      "src_date": "2026-09-14",
+      "topic": "제도규제"
+    }
+  ],
+  "briefs": [
+    {
+      "title": "LAGI 2027 솔트레이크시티 — 재생 공공예술 2단계 공모",
+      "body": "시빅센터 플라자를 그늘지게 하고 전기를 생산하는 작품 공모. 총상금 15만 달러, 2027년 1월 5일 개시·4월 12일 마감.",
+      "source": {
+        "outlet": "Bustler",
+        "links": [
+          {
+            "text": "공고",
+            "url": "https://bustler.net/competitions/10766/lagi-2027-salt-lake-city"
+          }
+        ]
+      },
+      "topic": "설계공모"
+    },
+    {
+      "title": "IE 건축·디자인 졸업작품상 2026",
+      "body": "2015~2026년 졸업·상위 25% 대상, 학비 40%·20% 장학. 2027년 1월 11일 마감, 1월 22일 발표.",
+      "source": {
+        "outlet": "Bustler",
+        "links": [
+          {
+            "text": "공고",
+            "url": "https://bustler.net/competitions/10738/outstanding-architecture-and-design-thesis-award-2026-submit-your-final-degree-project"
+          }
+        ]
+      },
+      "topic": "설계공모"
+    }
+  ],
+  "cardnews": [
+    {
+      "slug": "nscale-monarch-pause",
+      "tag": "INFRA",
+      "title": "690억 달러 AI 캠퍼스, 공사가 멈췄다",
+      "ref": {
+        "section": "top"
+      },
+      "bg": 0,
+      "photo_query": "data center construction",
+      "slides": [
+        {
+          "heading": "690억 달러\nAI 캠퍼스 공사 중단",
+          "body": "Nscale, 웨스트버지니아 모나크 캠퍼스 단계적 감축"
+        },
+        {
+          "heading": "WHAT",
+          "body": "12월 9일부터 공사를 줄였다. 사업 금융이 닫히지 않았고, 재개는 2027년 1분기 금융 종결 이후로 본다."
+        },
+        {
+          "heading": "SCALE",
+          "body": "부지 약 2,250에이커. 1단계 1.38GW, 전체 8GW 이상. 현장에서 전력을 자체 생산한다."
+        },
+        {
+          "heading": "DEAL",
+          "body": "앤트로픽과 약 446억 달러 규모 용량 계약. 인도 기한을 넘기면 해당 구간을 해지할 수 있다."
+        },
+        {
+          "heading": "IMPACT",
+          "body": "Ames·Kiewit 등 시공사의 수주 잔고와 전력·냉각 설비 공급망에 파장이 예상된다."
+        }
+      ]
+    },
+    {
+      "slug": "damajuana-oaxaca-hotel",
+      "tag": "HOTEL",
+      "title": "메스칼 병 색을 입은 중정 호텔",
+      "ref": {
+        "section": "intl_feature",
+        "index": 0
+      },
+      "bg": 1,
+      "photo_query": "oaxaca mexico courtyard architecture",
+      "slides": [
+        {
+          "heading": "안으로 열린\n11실 호텔",
+          "body": "에스파시오 18, 푸에르토 에스콘디도 '다마후아나'"
+        },
+        {
+          "heading": "SITE",
+          "body": "바다 조망이 거의 없는 대지. 건물을 안쪽 중정으로 향하게 했다."
+        },
+        {
+          "heading": "FORM",
+          "body": "기존 콘크리트 슬래브 위에 직육면체 볼륨 4개. 중정과 수영장을 둘러싼다."
+        },
+        {
+          "heading": "MATERIAL",
+          "body": "녹색 안료를 섞은 석회 미장과 노출 콘크리트, 마쿠일 목재 가구·목공."
+        },
+        {
+          "heading": "NAME",
+          "body": "메스칼을 담던 유리병 '다마후아나'의 색에서 이름과 벽색을 따왔다."
+        }
+      ]
+    },
+    {
+      "slug": "national-urban-architecture-museum-preview",
+      "tag": "MUSEUM",
+      "title": "2027 개관 국립도시건축박물관, 미리 보기",
+      "ref": {
+        "section": "korea",
+        "index": 0
+      },
+      "bg": 2,
+      "photo_query": "seoul architecture museum",
+      "slides": [
+        {
+          "heading": "국립도시건축박물관\n서울에서 먼저 만난다",
+          "body": "12월 15일~1월 31일 사전 전시"
+        },
+        {
+          "heading": "WHEN",
+          "body": "2026년 12월 15일부터 2027년 1월 31일까지 열린다."
+        },
+        {
+          "heading": "WHERE",
+          "body": "서울 국토발전전시관. 국토교통부 건축문화경관과가 주관한다."
+        },
+        {
+          "heading": "NEXT",
+          "body": "박물관 정식 개관은 2027년. 세부 프로그램은 보도자료 첨부에 담겼다."
+        }
+      ]
+    }
+  ]
+}
