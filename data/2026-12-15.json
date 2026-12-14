@@ -1,0 +1,514 @@
+{
+  "vol": "VOL.01  NO.120",
+  "editor": "HUEY",
+  "outlets": [
+    "Dezeen",
+    "ArchDaily",
+    "Construction Dive",
+    "대한경제",
+    "건축사신문",
+    "건축사뉴스",
+    "건축공간연구원",
+    "Jootek"
+  ],
+  "teasers": [
+    {
+      "title": "튀르쿠 음악센터 '푸우가' 개관",
+      "desc": "구리와 스프루스로 지은 1,342석 콘서트홀",
+      "label": "PROJECT"
+    },
+    {
+      "title": "공공입찰 심사 포기 시 제재 부활",
+      "desc": "7년 만에 최대 2개월 입찰 제한",
+      "label": "REGULATION"
+    },
+    {
+      "title": "Fed 금리 인상, 건설 입찰에 압박",
+      "desc": "자재가 13.3% 상승 vs 입찰가 5.5%",
+      "label": "INDUSTRY"
+    },
+    {
+      "title": "서울비엔날레 주제 '오픈 서울'",
+      "desc": "2027년 9월 개막, 총감독 카를로 라티",
+      "label": "EXHIBITION"
+    }
+  ],
+  "top": {
+    "kicker": "TOP STORY · 문화시설",
+    "lede": "튀르쿠 강변에 구리 옷을 입은 음악센터 '푸우가'가 문을 열었다",
+    "lede_em": "구리",
+    "image": "https://static-2026.dezeen.com/uploads/2026/12/turku-music-centre-fuuga-pes-architects-finland-architecture-public-leisure_dezeen_2364_hero-1536x864.jpg",
+    "image_label": "DEZEEN",
+    "caption": "튀르쿠 음악센터 푸우가 ⓒ Marc Goodwin",
+    "body": [
+      "핀란드 PES 아키텍츠가 설계한 튀르쿠 음악센터 '**푸우가(Fuuga)**'가 아우라강변에 들어섰다. 연면적은 **15,300㎡**로, 튀르쿠 시립극장과 WAM 현대디자인박물관 등 기존 문화시설 옆에 자리한다. 총괄 설계는 투오마스 실벤노이넨, 공연장 설계 총괄은 마르틴 루카시크가 맡았다.",
+      "외관은 **구리 패널**로 마감했다. 이웃한 시립극장의 붉은 벽돌과 색을 맞추려는 선택이다. 강 쪽 입면에는 콘크리트 기둥이 늘어서고, 멀리온(창틀 세로 부재)에는 밝은 핀란드산 스프루스를 썼다.",
+      "내부에는 **1,342석** 타원형 콘서트홀과 **321석** 다목적홀이 있다. 콘서트홀은 연한 스프루스로 마감했고, 로비의 물결치는 벽에는 갈색·테라코타·크림색 세라믹 가는 바(batten)를 붙였다.",
+      "옥상에는 레스토랑과 강을 향한 원형극장식 객석의 공공 테라스를 두어, 공연이 없는 시간에도 시민이 올라올 수 있게 했다. 사진은 마크 굿윈이 찍었다."
+    ],
+    "source": {
+      "outlet": "Dezeen",
+      "links": [
+        {
+          "text": "기사",
+          "url": "https://www.dezeen.com/2026/12/14/pes-architects-music-centre-fuuga/"
+        }
+      ]
+    },
+    "src_date": "2026-12-14",
+    "topic": "프로젝트"
+  },
+  "side": {
+    "label": "실무 직결 · 제도/규제",
+    "image": "https://image.dnews.co.kr/photo/photo/2026/12/14/202612141256206360168-2-713163.png",
+    "image_label": "대한경제",
+    "title": "공공입찰 '심사 포기' 제재 7년 만에 부활 — 종심제 기준 300억 원으로",
+    "body": [
+      "기획재정부가 10일 **국가계약법 시행령**을 개정해, 공공공사 입찰에서 정당한 사유 없이 심사 서류를 내지 않거나 낙찰자 결정 전에 포기하면 제재하는 규정을 되살렸다. 2019년 완화 이후 7년 만이다."
+    ],
+    "facts": [
+      "제재: 정당한 사유 없는 서류 미제출·포기 시 입찰참가 제한 **최대 2개월**",
+      "대상: 적격심사·종합심사낙찰제(종심제)·턴키(설계·시공 일괄). 턴키는 적격자 선정 후 상세설계 서류 미제출도 포함",
+      "종심제 대상: 추정가격 **100억 원 이상 → 300억 원 이상**. 100억~300억 원 공사는 내년부터 적격심사로 전환(경력·안전·품질 기술자 기준 강화)",
+      "적격심사 동점 시: 추첨 대신 인구감소지역·비수도권 업체 우대",
+      "시행: 10일 이후 공고분부터. K-water·LH는 즉시, 철도公·도공은 시행일부터 적용"
+    ],
+    "body_after": [
+      "업계에서는 '단순히 안 한다거나 연습 삼아 입찰을 봤다는 식의 사례'를 걸러내려는 취지로 보고 있다. 입찰 참여를 검토하는 설계·시공 사업자는 서류 제출 일정 관리가 곧 리스크 관리가 됐다."
+    ],
+    "source": {
+      "outlet": "대한경제",
+      "links": [
+        {
+          "text": "기사",
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141256206360168"
+        }
+      ]
+    },
+    "src_date": "2026-12-15",
+    "topic": "제도규제"
+  },
+  "intl_feature": [
+    {
+      "kicker": "주거 · 미국 유타",
+      "title": "모카신 플랫츠 I — 사막 메사 앞에 박스 셋을 계단식으로 놓은 집",
+      "image": "https://static-2026.dezeen.com/uploads/2026/11/woods-dangaran-moccasin-flats-_dezeen_2364_hero-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "LA의 우즈 + 당가란이 유타 남부 시온 국립공원 인근에 연면적 **953㎡(10,255sq ft)** 주택을 지었다. 높이 **366m** 메사를 등지고, 직사각 박스 세 동이 완만한 경사를 따라 내려가며 유리 브리지로 이어진다. 별채 게스트하우스가 따로 있고 수영장·테라스를 갖췄다.",
+        "외장은 황갈색 스터코와 대형 유리, 실내는 오크 가구장·트래버틴 바닥·에라모사 석회암 상판이다. 현장 암석 **약 5.4톤(12,000lb)** 으로 쌓은 벽난로가 거실 중심을 잡는다. 사진은 윌리엄 제스 레어드."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/12/14/woods-dangaran-moccasin-flats-house-utah-desert/"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "전시 · 올해의 건축",
+      "title": "디진이 꼽은 2026 최고의 건축 11선 — 게리의 구겐하임 아부다비부터 OMA 항저우까지",
+      "image": "https://static-2026.dezeen.com/uploads/2026/05/kuma-elsa-nakano-house-apartments-japan_dezeen_2364_col_0-1-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "디진이 연말 결산으로 올해 가장 눈에 띈 건축 **11건**을 발표했다. 쿠마&엘사의 나카노 하우스(일본), 쿠마 겐고의 카이 물문화관(덴마크), YOD 그룹의 하타-마잔카(우크라이나), OMA의 항저우 프리즘이 포함됐다.",
+        "스뇌헤타의 시어도어 루스벨트 대통령 도서관, 니시자와 류에의 전망대, 헤르조그 & 드뫼롱의 티틀리스 타워, DS+R의 메트로폴리탄 창고(MET), TWBTA의 오바마 대통령센터, 그룹워크의 페트라 하이츠, 게리의 구겐하임 아부다비가 뒤를 잇는다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/12/14/best-architecture-2026-review/"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "프로젝트"
+    }
+  ],
+  "intl_grid": [
+    {
+      "kicker": "산업 · 금리",
+      "title": "Fed 금리 또 인상 — 건설 입찰가에 가해지는 압박",
+      "image": "https://imgproxy.divecdn.com/WgVufU8GecFIeYdMLAoJV9CrUT8w3YSeQ_0G7KKsVRo/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4ODQ5MzI5LmpwZw==.webp",
+      "image_label": "CONSTRUCTION DIVE",
+      "body": [
+        "미 연준이 기준금리를 **25bp** 올려 **4~4.25%** 로 만들었다. 10월 비주거 건설 자재가는 전년 대비 **13.3%** 올랐지만 시공사 입찰가 상승은 **5.5%** 에 그쳤다. 데이터센터를 뺀 민간 비주거 건설 지출은 **8.5%** 감소했고, 데이터센터는 **94%** 늘었다. 업계는 내년 초 추가 인상을 예상한다."
+      ],
+      "source": {
+        "outlet": "Construction Dive",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.constructiondive.com/news/federal-reserve-rate-hike-pressure-construction-bids/876854/"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "인프라 · 캘리포니아",
+      "title": "캘리포니아 고속철도 감사 — 자문 계약 220만 달러에 '낭비·남용'",
+      "image": "https://imgproxy.divecdn.com/vQ1G5s4TdhNdpVuTsisBQSR7kx4XyAvcYRDXWD5bL0c/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0LTAxLTMwLU1vdW50YWluX1ZpZXdfQXZlbnVlX0dyYWRlX1NlcGFyYXRpb25fMy5KUEc=.webp",
+      "image_label": "CONSTRUCTION DIVE",
+      "body": [
+        "캘리포니아 고속철도청 감사관실이 12월 7일 보고서에서 법률·재무 자문 계약 **220만 달러 이상**에 낭비와 남용이 있었다고 밝혔다. 한 변호사에게 **78만 달러** 넘게 지급됐고, 시간당 **589달러**는 계약 상한 440달러를 넘었다. 연방은 미집행 **약 40억 달러**를 회수했으며, 자금은 2027년 12월께 바닥날 수 있다."
+      ],
+      "source": {
+        "outlet": "Construction Dive",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.constructiondive.com/news/waste-and-abuse-alleged-in-california-high-speed-rail-watchdog-report/877196/"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "문화 · 리스본",
+      "title": "지진박물관 — 프라그멘투스, 벨렝 옛 왕실마차박물관 인근에 1,700㎡",
+      "image": "https://images.adsttc.com/media/images/6b1b/02f3/1c13/4b00/01b8/9e20/newsletter/Fragmentos_Quake_Museum__Francisco_Nogueira_013.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "포르투갈 프라그멘투스(마르쿠스 세르데이라)가 리스본 벨렝에 연면적 **1,700㎡** 의 '지진박물관'을 설계했다. 큐레이터는 수사나 모레이라, 발주처는 투르쿨투르다. 2022년 작업으로, 사진은 프란시스쿠 노게이라."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1190126/quake-museum-fragmentos"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "포용설계 · 영국",
+      "title": "포스터 + 파트너스 백서 '포용을 위한 공간' — 기준 준수를 넘어서",
+      "image": "https://images.adsttc.com/media/images/6b1f/5b46/a0b8/6004/d282/0c4b/medium_jpg/foster-plus-partners-publishes-white-paper-on-designing-inclusive-spaces_2.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "포스터 + 파트너스가 디스오디너리 건축 프로젝트와 함께 백서를 냈다. 7월 **68명** 라운드테이블과 장애인 창작자 **21명**의 답사 연구가 바탕이다. 입구·화장실·공용공간·신경다양성·청각장애 접근성 **5개 영역**에서 규정을 지켜도 실패할 수 있다고 짚고, 영국 등록 건축사 중 장애를 공개한 비율은 **3%** 라고 밝혔다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.archdaily.com/1190212/foster-plus-partners-publishes-white-paper-on-designing-inclusive-spaces"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "제도규제"
+    }
+  ],
+  "korea": [
+    {
+      "kicker": "건설 · 자재",
+      "title": "非KS H형강 현장 퇴출 수순 — LH, 전문시방서 개정 착수",
+      "image": "https://image.dnews.co.kr/photo/photo/2026/12/11/202612111729059060994-2-712777.jpg",
+      "image_label": "대한경제",
+      "body": [
+        "LH가 전문시방서 개정안 의견 수렴(16일 마감)에 들어갔다. 흙막이·동바리·배관 등 **23개 공종**이 대상이며, H-PILE 흙막이의 영구앵커 등급은 **SS400에서 SS275** 로 바뀐다. 2017년 KS 개정 후 약 10년이 지났지만 LH·K-water·서울시 등 **124개** 시방서가 아직 구 등급을 따른다. 지난해 수입 H형강의 절반 넘게가 非KS다."
+      ],
+      "source": {
+        "outlet": "대한경제",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111729059060994"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "연구 · 용도전환",
+      "title": "빈 상가의 주거 전환 — 건축공간연구원, 14개 설계 분야 기준 제시",
+      "body": [
+        "건축공간연구원이 「건축물의 용도 전환 및 복합 활용을 위한 설계 기준 연구」를 냈다. 행복도시 상가 **296개 동 18,829호** 중 **4,811호가 공실**(공실률 26.0%)이었다. 기존 건축물 전환 기준을 **14개 설계 분야** 로 정리하고, 신축은 가변성·전환성·확장성에 따라 **1~3등급** 적응형 설계등급을 두자고 제안했다. 주차는 증가 수요 규모별 차등 적용을 제안했다."
+      ],
+      "source": {
+        "outlet": "건축공간연구원",
+        "links": [
+          {
+            "text": "보도자료",
+            "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7779&tag=&nPage=1"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "전시 · 서울",
+      "title": "제6회 서울도시건축비엔날레 주제는 '오픈 서울' — 2027년 9월 개막",
+      "body": [
+        "서울시가 9일 프리비엔날레에서 제6회 서울도시건축비엔날레 주제 **'오픈 서울'** 을 공개했다. 총감독은 **카를로 라티**이며, 시민 참여와 남산 등 자연과 도시의 연결이 핵심이다. 본 행사는 **2027년 9월** 개막(10주년)하고, 기념 전시는 2027년 2월 28일까지 서울도시건축전시관에서 열린다. 현장 프로젝트는 서울 **33곳** 에서 진행된다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "기사",
+            "url": "http://www.ancnews.kr/news/articleView.html?idxno=21539"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "주거 · 정비",
+      "title": "소규모주택정비사업, 공급 속도 넘어 도시 정체성 고려해야",
+      "image": "https://cdn.ancnews.kr/news/photo/202612/21540_24479_233.jpg",
+      "image_label": "건축사신문",
+      "body": [
+        "한국도시설계학회·LH 토지주택연구원·한국부동산원이 11일 공동 세미나를 열었다. LH는 관리계획과 건축설계를 병행해 한 사업에서 **약 16개월** 을 줄였다고 밝혔다. 토론에서는 권리 기준일 명확화, 공공의 생활SOC 설치에 대한 용적률 인센티브, 저층·중층 주택 유형 다양화가 제안됐다."
+      ],
+      "source": {
+        "outlet": "건축사신문",
+        "links": [
+          {
+            "text": "기사",
+            "url": "http://www.ancnews.kr/news/articleView.html?idxno=21540"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "도시재생"
+    },
+    {
+      "kicker": "설계공모 · 충남 보령",
+      "title": "충남형 공동생활홈(보령) 조성사업 제안공모 — 연면적 659㎡, 공사비 32.1억 원",
+      "image": "https://assets.jootek.com/storage/design-public-contest/representative-images/19482/5991/8306fe99f98037ebcbcae288fecab36e5a26fb1e04707a90a53456f053433c4f.png",
+      "image_label": "JOOTEK",
+      "body": [
+        "보령시 건축과가 성주면 일대에 **연면적 659㎡** 공동생활홈을 짓는 제안공모를 냈다. 예정 공사비 **32.1억 원**, 설계비 **1.7억 원**이다. 참가등록은 **12월 23~24일**, 작품 제출은 **2027년 1월 29일**, 결과 발표는 2월 25일 예정이다. 평가는 투표제가 원칙이다."
+      ],
+      "source": {
+        "outlet": "주택폴리오",
+        "links": [
+          {
+            "text": "공고",
+            "url": "https://jootek.com/folio/contests/19482"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "설계공모 · 전남 영광",
+      "title": "영광 군서면 기초생활거점(어울림센터) 제안공모 — 지상 2층 600㎡",
+      "body": [
+        "한국농어촌공사 영광지사가 군서면 마읍리에 짓는 어울림센터 **연면적 600㎡**(지상 2층) 설계 제안공모를 냈다. 예정 공사비 **27.3억 원**, 설계비 **1.5억 원**. 참가등록 **12월 22일**(방문), 작품 접수 **2027년 1월 13일**, 심사 1월 20일 예정이다."
+      ],
+      "source": {
+        "outlet": "주택폴리오",
+        "links": [
+          {
+            "text": "공고",
+            "url": "https://jootek.com/folio/contests/19481"
+          }
+        ]
+      },
+      "src_date": "2026-12-09",
+      "topic": "설계공모"
+    }
+  ],
+  "briefs": [
+    {
+      "title": "LH, 내년부터 전 발주현장 생체인식 출역관리",
+      "body": "현재 약 100개 현장 구축·60여 곳 가동. 전자카드 사용률은 발급률 90.1%에 못 미치는 74.5%. 개정 건설근로자법은 2027년 1월 8일 시행.",
+      "source": {
+        "outlet": "대한경제",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111100033510926"
+          }
+        ]
+      },
+      "src_date": "2026-12-15",
+      "topic": "제도규제"
+    },
+    {
+      "title": "도시계획 갈등, AI로 쟁점 미리 살핀다 — 세운지구 프로토타입",
+      "body": "건축공간연구원이 AI 협상 시뮬레이션을 세운재정비촉진지구에 적용. 4개 시나리오 중 '조건부 협상안'이 5점 척도 평균 3.5로 최고.",
+      "source": {
+        "outlet": "건축공간연구원",
+        "links": [
+          {
+            "text": "보도자료",
+            "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7778&tag=&nPage=1"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "도시재생"
+    },
+    {
+      "title": "부천시·부천건축사회, 특정건축물 양성화 상담 협약",
+      "body": "특정건축물 정리 특별법이 12월 17일 시행(~2028년 6월 16일). 구청별 무료 상담이 17일부터 예약제로 열린다.",
+      "source": {
+        "outlet": "건축사뉴스",
+        "links": [
+          {
+            "text": "기사",
+            "url": "http://www.a-news.kr/news/articleView.html?idxno=14070"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "제도규제"
+    },
+    {
+      "title": "'룸을 만들자' 전시 — 런던 청년 노숙 1만7천 명의 방",
+      "body": "뉴 호라이즌 유스센터와 센트럴 세인트 마틴스가 종이 방 모형을 탑처럼 쌓은 전시(12/8~11). 2024~25년 런던 16~24세 노숙 경험 최소 17,000명.",
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/12/14/make-room-exhibition-new-horizon-youth-centre/"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "게리의 구겐하임 아부다비, 개관 한 주 돌아보기",
+      "body": "디진이 개관 주간 소식을 정리했다. 개관 자체는 12월 11일호에서 다뤘다.",
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "기사",
+            "url": "https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week/"
+          }
+        ]
+      },
+      "src_date": "2026-12-12",
+      "topic": "프로젝트"
+    }
+  ],
+  "counts": {
+    "total": 19,
+    "intl": 13,
+    "kr": 6
+  },
+  "cardnews": [
+    {
+      "slug": "fuuga-turku-music-centre",
+      "tag": "PROJECT",
+      "title": "구리 옷 입은 튀르쿠 음악센터 '푸우가'",
+      "ref": {
+        "section": "top"
+      },
+      "bg": 0,
+      "photo_query": "concert hall interior wood",
+      "slides": [
+        {
+          "heading": "튀르쿠 강변의\n구리 음악센터",
+          "body": "PES 아키텍츠의 '푸우가', 연면적 15,300㎡"
+        },
+        {
+          "heading": "SITE",
+          "body": "아우라강변, 시립극장·WAM 현대디자인박물관 옆. 극장의 붉은 벽돌에 맞춰 외관은 구리 패널로 마감했다."
+        },
+        {
+          "heading": "HALL",
+          "body": "1,342석 타원형 콘서트홀과 321석 다목적홀. 홀 내부는 연한 핀란드산 스프루스로 마감했다."
+        },
+        {
+          "heading": "FOYER",
+          "body": "물결치는 로비 벽에 갈색·테라코타·크림색 세라믹 바를 붙였다."
+        },
+        {
+          "heading": "ROOF",
+          "body": "옥상 레스토랑과 강을 향한 원형극장식 공공 테라스. 공연이 없는 시간에도 열려 있다."
+        }
+      ]
+    },
+    {
+      "slug": "public-bid-sanction",
+      "tag": "REGULATION",
+      "title": "공공입찰 '심사 포기' 제재, 7년 만에 부활",
+      "ref": {
+        "section": "side"
+      },
+      "bg": 1,
+      "photo_query": "construction site blueprint",
+      "slides": [
+        {
+          "heading": "입찰 포기하면\n최대 2개월 제한",
+          "body": "국가계약법 시행령 개정, 10일 이후 공고분부터"
+        },
+        {
+          "heading": "WHAT",
+          "body": "정당한 사유 없이 심사 서류를 내지 않거나 낙찰자 결정 전 포기하면 제재한다. 2019년 완화 이후 7년 만이다."
+        },
+        {
+          "heading": "SCOPE",
+          "body": "적격심사·종합심사낙찰제·턴키가 대상. 턴키는 상세설계 서류 미제출도 포함된다."
+        },
+        {
+          "heading": "THRESHOLD",
+          "body": "종심제 기준이 100억 원에서 300억 원 이상으로 올랐다. 100억~300억 원은 내년부터 적격심사로 전환된다."
+        },
+        {
+          "heading": "TIE-BREAK",
+          "body": "적격심사 동점이면 추첨 대신 인구감소지역·비수도권 업체를 우대한다."
+        }
+      ]
+    },
+    {
+      "slug": "auri-vacant-shop-to-housing",
+      "tag": "POLICY",
+      "title": "빈 상가를 집으로 — 용도전환 설계 기준",
+      "ref": {
+        "section": "korea",
+        "index": 1
+      },
+      "bg": 2,
+      "photo_query": "empty shopping arcade",
+      "slides": [
+        {
+          "heading": "빈 상가,\n집이 될 수 있을까",
+          "body": "건축공간연구원, 용도전환 설계 기준 연구 발표"
+        },
+        {
+          "heading": "VACANCY",
+          "body": "행복도시 상가 296개 동 18,829호 중 4,811호가 비었다. 공실률 26.0%."
+        },
+        {
+          "heading": "14 FIELDS",
+          "body": "입지·구조안전·거주성능·기반시설 4개 영역을 14개 설계 분야로 나눠, 현행 기준 준수 항목과 완화 가능 항목을 구분했다."
+        },
+        {
+          "heading": "PARKING",
+          "body": "상가 1개를 1가구로 바꾸면 166개 동 중 137개 동(82.5%)은 기존 대비 10% 이하 추가 주차로 충족된다."
+        },
+        {
+          "heading": "NEXT",
+          "body": "신축은 1~3등급 적응형 설계등급을 제안했다. 공실 많은 지역에서 시범사업으로 검증이 필요하다."
+        }
+      ]
+    }
+  ]
+}
