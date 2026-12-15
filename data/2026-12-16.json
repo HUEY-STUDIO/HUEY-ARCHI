@@ -1,0 +1,523 @@
+{
+ "vol": "VOL.01  NO.121",
+ "editor": "HUEY",
+ "outlets": [
+  "Dezeen",
+  "ArchDaily",
+  "Construction Dive",
+  "건축공간연구원",
+  "건축사신문",
+  "건축사뉴스",
+  "Jootek"
+ ],
+ "teasers": [
+  {
+   "title": "뉴욕 테라코타 타워 '더 74'",
+   "desc": "펠리 클라크, 128m 32층 아이보리 외피",
+   "label": "PROJECT"
+  },
+  {
+   "title": "건축 AI 산출물, 책임은 누가",
+   "desc": "실무자 216명 조사, 과신 우려 82.9%",
+   "label": "REGULATION"
+  },
+  {
+   "title": "국립도시건축박물관 사전 전시",
+   "desc": "국토발전전시관, 내년 1월 31일까지",
+   "label": "EXHIBITION"
+  },
+  {
+   "title": "마리나 타부숨, 우즈베키스탄관 큐레이터",
+   "desc": "2027 베니스 건축 비엔날레",
+   "label": "BIENNALE"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 초고층 주거",
+  "lede": "뉴욕 어퍼이스트사이드에 아이보리 테라코타 옷을 입은 32층 타워 '더 74'가 섰다",
+  "lede_em": "아이보리 테라코타",
+  "image": "https://static-2026.dezeen.com/uploads/2026/12/pelli-clarke-74-skyscraper-terracota-new-york_dezeen_2364_hero-1536x864.jpg",
+  "image_label": "DEZEEN",
+  "caption": "더 74 ⓒ Bridgit Beyer",
+  "body": [
+   "펠리 클라크 앤 파트너스가 설계한 주거 타워 '**더 74(The 74)**'가 맨해튼 어퍼이스트사이드에 완공됐다. 높이 **128m(420피트)**, **32층** 규모이며 개발사는 엘라드 그룹이다. 주출입구는 서드 애비뉴, 주민 출입구는 74번가, 타운하우스는 75번가에 나뉘어 있다.",
+   "외장은 **아이보리색 테라코타 패널** 레인스크린이다. 일부 패널에 홈을 파 입면 전체가 입체적인 면 분할로 읽히고, 창틀은 아르데코 디테일을 참조한 브론즈 계열로 마감했다. 기단부는 네바다산 패널형 사암이다.",
+   "후퇴한 상층부는 인접 건물 위로 **두 개의 캔틸레버**를 내밀며 확장된다. 설립자 시저 펠리의 아들 라파엘 펠리가 파트너로, 크레이그 코플랜드가 프로젝트 디자이너로 참여했다.",
+   "주거 인테리어는 라파엘 데 카르데나스가, 타운하우스 인테리어는 펠리 클라크가 맡았다. 아메니티 층과 뒤편 소규모 중정으로 이어지는 1층 공간도 갖췄다. 타운하우스는 지하 비상 피난로로만 본관과 연결된다."
+  ],
+  "source": {
+   "outlet": "Dezeen",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.dezeen.com/2026/12/15/pelli-clarke-partners-the-74-terracotta-skyscraper/"
+    }
+   ]
+  },
+  "src_date": "2026-12-15",
+  "topic": "프로젝트"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "",
+  "image_label": "건축공간연구원",
+  "title": "건축 AI 산출물, 검증·책임 기준이 먼저 — 건축공간연구원 실무자 216명 조사",
+  "body": [
+   "건축공간연구원(AURI)이 15일 기본연구보고서 「AI 기술 도입에 따른 건축분야 변화 분석 및 정책적 대응전략 연구」를 발간했다. 2026년 5~6월 건축 실무자 **216명**을 조사한 결과다."
+  ],
+  "facts": [
+   "활용: **66.7%** 가 주 1회 이상 AI 사용. 범용 생성형 AI **92.1%**, BIM 연동 도구 8.8%, 설계 특화 도구 4.6%",
+   "우려: AI 결과 과신 **82.9%**, 책임 소재 불명확 **80.1%**, 법적 효력 불확실 **78.2%**",
+   "도입 수준: 건축 생애주기 30개 세부 업무 중 **14개** 는 국내 도입이 실증 단계 이하",
+   "제안: 산출물 검증 절차·법적 효력, 주체별 검토·승인 책임, AI 활용 이력의 기록·보존 기준 마련",
+   "인허가 연계: 자동 검토를 쓰려면 법규·기술기준을 AI가 판독할 수 있는 형태로 정비해야 함"
+  ],
+  "body_after": [
+   "연구원은 법령 정비에 앞서 가이드라인과 시범사업으로 검증 절차를 시험하고, 교육도 도구 조작보다 산출물을 판별·검증하는 역량 중심으로 바꾸자고 제안했다. 구체적인 책임 범위와 검증 기준은 후속 실증과 관계기관 협의가 필요하다."
+  ],
+  "source": {
+   "outlet": "건축공간연구원",
+   "links": [
+    {
+     "text": "보도자료",
+     "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7782&tag=&nPage=1"
+    }
+   ]
+  },
+  "src_date": "2026-12-15",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "문화유산 · 두바이",
+   "title": "두바이 최고(最古) 건물 알 파히디 요새, '거의 보이지 않는' 복원으로 재개관",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/al-fahidi-fort-the-lovetriangle-architecture-renovations-dubai-museum_dezeen_2364_hero-1536x864.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "두바이에 현존하는 가장 오래된 건물 **알 파히디 요새(Al Fahidi Fort)** 가 복원을 마치고 2026년 11월 재개관했다. 약 **1787년** 방어 구조물로 지어져 **1971년** 박물관이 됐다. 독일 스튜디오 더 러브 트라이앵글의 와심 멜키가 총괄 건축가를 맡았고, 발주처는 두바이 문화예술청이다.",
+    "기존 산호석·석고 구조는 그대로 두고 신규 마감은 벽에 석회암, 바닥에 테라조를 썼다. 테라조에는 개조 전 박물관에서 회수한 유리 벽돌과 현장에서 떼어낸 산호석 벽돌을 갈아 넣었다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/15/dubai-oldest-standing-building-restoration/"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "재난유산"
+  },
+  {
+   "kicker": "상업 · 서울 합정",
+   "title": "기요 상업빌딩 — 곡선 도로 끝 삼거리 대지, 보는 방향마다 달라지는 건물",
+   "image": "https://images.adsttc.com/media/images/6b16/a84c/1c13/4b00/01b8/82e4/medium_jpg/Giyo_01_ChoAndPartners_YousubSong.jpg?1796647018",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "조앤파트너스(조현진·이철호)가 서울 합정역 3·4번 출구 인근에 연면적 **520㎡** 규모 '기요 상업빌딩'을 설계했다. 시공은 마당건설, 2023년 준공작이다.",
+    "대지는 굽은 도로와 삼거리가 만나는 끝자락이다. 진입 방향과 시선 위치에 따라 건물이 다르게 인식된다는 조건을 설계의 출발점으로 삼았다. 사진은 송유섭."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189897/giyo-commercial-building-cho-and-partners"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "프로젝트"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "제도 · 미국 뉴욕",
+   "title": "건축·디자인 단체, 뉴욕주에 'AI 투명성' 법안 4건 서명 요청",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/new-york-state-capitol-hero-1536x864.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "AIGA, 건축노동자연합(AWU), SAG-AFTRA 등이 참여한 'AI·창작노동 연합'이 캐시 호컬 뉴욕 주지사에게 AI 관련 법안 **4건** 서명을 요청했다. AI 노동정보법은 직원 **50명 초과** 기업이 AI로 인한 일자리 대체 보고서를 주 노동부에 내도록 한다. 건축은 올봄 연구에서 AI에 가장 자동화되기 쉬운 직종으로 꼽혔다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/15/ai-transparency-coalition-new-york/"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "산업 · 미국 군 시설",
+   "title": "데이터센터가 자본을 빨아들여도 군 시설 공사는 줄을 잇는다",
+   "image": "https://imgproxy.divecdn.com/zmlQxVsKq4XFMquChDi2cH-irwAaZu8e8IKgYyc5HAE/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jb2FzdF9ndWFyZF9rb2RpYWsuanBlZw==.webp",
+   "image_label": "CONSTRUCTION DIVE",
+   "body": [
+    "미 해안경비대는 'One Big Beautiful Bill'로 약 **250억 달러** 를 배정받았다. 화이팅터너가 사관학교 STEM동 **1.55억 달러**, 길베인이 코디악 상수도 **1.14억 달러** 를 수주했고, 플루어 자회사는 해군 원자력 **24억 달러**, 앤두릴은 해군 조선소 **66억 달러** 계약을 따냈다."
+   ],
+   "source": {
+    "outlet": "Construction Dive",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.constructiondive.com/news/contractors-parade-military-builds-coast-guard/877040/"
+     }
+    ]
+   },
+   "src_date": "2026-12-11",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "전시 · 베니스 2027",
+   "title": "마리나 타부숨, 2027 베니스 우즈베키스탄관 큐레이터 — 자아민 산악 보호구역",
+   "image": "https://images.adsttc.com/media/images/6b20/8b1e/79c5/e801/8ad1/ae1c/medium_jpg/marina-tabassum-uzbekistan-pavilion-at-the-2027-venice-architecture-biennale_7.jpg?1797294956",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "우즈베키스탄 예술문화개발재단이 2027 베니스 건축 비엔날레 국가관 큐레이터로 방글라데시 건축가 **마리나 타부숨**을 선정했다. 전시 '자아민-나마: 발자국을 남기지 말라'는 면적 **23,429ha** 의 자아민 국립공원을 다루며 관광·보호 관리·장소의 본질 3개 축으로 구성된다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190262/marina-tabassum-to-curate-uzbekistans-pavilion-on-the-mountain-landscape-of-zaamin-at-the-2027-venice-biennale"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "의료 · 모로코 라바트",
+   "title": "모하메드 6세 재단 대학병원(HUIM6) — 연면적 242,000㎡에 병원과 고등교육시설 6개",
+   "image": "https://images.adsttc.com/media/images/6b18/208b/1c13/4b00/01b8/8985/medium_jpg/1._AIA-YLA-PICTOGRAMME.jpg?1796743380",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "AIA 라이프 디자이너스(마푸드 베나세르)가 라바트에 대학병원과 고등교육시설 **6곳** 을 한 캠퍼스로 묶은 연면적 **242,000㎡** 복합단지를 2025년 완공했다. 의료·교육·연구 시너지를 높이면서 환자·직원·학생 동선을 분리했다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1189981/mohammed-vi-foundation-for-science-and-health-university-hospital-huim6-aia-life-designers"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "프로젝트"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "도시재생 · 인구감소",
+   "title": "인구감소 시대 주거지재생, '쇠퇴도'와 '잠재력'을 함께 본다",
+   "body": [
+    "도시재생종합정보체계 2024년 자료에 따르면 전국 **3,559개** 읍·면·동 중 약 **77%(2,731곳)** 가 도시재생활성화지역 지정요건을 충족한다. 연구원은 행정동별 쇠퇴도(8개 지표)와 잠재력(10개 지표), 블록별 노후도를 종합하는 진단체계를 전주·제천에 시범 적용했다.",
+    "재생 방향은 거점 중심 활성화, 공공지원 연계 정비, 선택적 정비·관리, 예방적 유지·관리 4가지로 나눴다. 진단 결과는 빈집정비계획 등의 기초자료로 쓰자고 제안했다."
+   ],
+   "source": {
+    "outlet": "건축공간연구원",
+    "links": [
+     {
+      "text": "보도자료",
+      "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7780&tag=&nPage=1"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "도시재생"
+  },
+  {
+   "kicker": "공공건축 · 지원센터",
+   "title": "공공건축지원센터 협력 토론회 — 사전검토 이행력·지자체 설계공모 지원 건의",
+   "body": [
+    "국토교통부와 건축공간연구원이 15일 서울에서 「2026 공공건축지원센터 협력 토론회」를 열었다. 공공건축지원센터는 2014년 국가센터 지정 후 지역센터로 확대됐다. 서울시 센터는 건축기획부터 설계공모까지 통합 운영, 설계공모 지침 표준화, **AI 기반 심사위원 추천·기술검토** 방안을 소개했다.",
+    "현장에서는 사전검토 의견의 이행력 확보, 전문인력이 부족한 지자체의 설계공모 실무 지원, 사업 단계별 자문 확대를 건의했다. 연구원은 현장 의견을 제도개선으로 잇겠다고 밝혔다."
+   ],
+   "source": {
+    "outlet": "건축공간연구원",
+    "links": [
+     {
+      "text": "보도자료",
+      "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7784&tag=&nPage=1"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "협회 · 특정건축물 양성화",
+   "title": "경북건축사회·국토정보공사, 특정건축물 양성화 수요 발굴 협력 논의",
+   "body": [
+    "경상북도건축사회가 9일 한국국토정보공사 대구·경북지역본부 지적사업처와 간담회를 열었다. 송동훈 회장과 정동국 부회장이 참석해 상호 협력체계 구축, **특정건축물 양성화 대상 수요를 미리 발굴하는 방안**, 양 기관의 사업 확대를 논의했다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21559"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "협회 · 건축교육 인증",
+   "title": "건축사협회 인증업무지원TF, 건축학 인증실사 내실화 — 실사위원 49명 선발",
+   "body": [
+    "대한건축사협회 인증업무지원TF(위원장 김지한)가 인증실사위원 **49명** 을 선발해 2026년 하반기 실사에 투입한다. 한국건축학교육인증원은 국내 **76개**, 인도네시아 **6개** 프로그램을 인증했고 캔버라어코드 정회원이다.",
+    "「건축사법」 개정에 따라 인증받은 건축학교육 프로그램 이수가 건축사자격시험 응시 요건이 된다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21550"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "설계공모 · 시흥",
+   "title": "신천청소년복합센터 건축 설계공모 — 연면적 3,030㎡, 공사비 120억 원",
+   "body": [
+    "경기도 시흥시가 신천동 764 일원(대지 1,870.6㎡)에 수련·교육연구시설을 짓는 일반설계공모를 냈다. 예정 공사비 **120억 원**, 설계비 약 **5.8억 원** 이다.",
+    "참가등록은 12월 22일, 작품접수는 **2027년 3월 15일** 이며 4월 12일 심사, 14일 당선작을 발표한다. 1차 투표제와 2차 채점제를 섞어 평가한다."
+   ],
+   "source": {
+    "outlet": "Jootek",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19484"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "설계공모 · 울산",
+   "title": "태화생활복합센터 건립 설계공모 — 지하1·지상5층, 공사비 161억 원",
+   "body": [
+    "조달청이 울산 중구청 수요로 중구 태화동 27-1 일원에 연면적 **3,645㎡** 공공업무·근린생활시설을 짓는 일반설계공모를 공고했다. 예정 공사비 **161억 원**, 설계비 **8.8억 원** 이다.",
+    "참가등록은 12월 21일 18시까지 나라장터에서 받고, 작품은 2027년 2월 2~3일 접수, **2월 17일** 투표제로 심사·발표한다."
+   ],
+   "source": {
+    "outlet": "Jootek",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19483"
+     }
+    ]
+   },
+   "src_date": "2026-12-14",
+   "topic": "설계공모"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "한국반도체마이스터고 생활관 리모델링 설계공모",
+   "body": "경북교육청, 경주시 사정동. 공사비 85.1억 원·설계비 3.4억 원 제안공모. 참가등록 12월 22일, 작품접수 2027년 1월 27일.",
+   "source": {
+    "outlet": "Jootek",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19485"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "설계공모"
+  },
+  {
+   "title": "성주호 별빛레저지구 상가·주차시설 제안공모",
+   "body": "성주군, 대지 13,396㎡·연면적 2,500㎡, 주차 234면. 공사비 68.9억 원. 제안서는 2027년 1월 13일 방문 접수.",
+   "source": {
+    "outlet": "Jootek",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19487"
+     }
+    ]
+   },
+   "src_date": "2026-12-14",
+   "topic": "설계공모"
+  },
+  {
+   "title": "헤더윅 '휴머나이즈', 풍자 크리스마스 광고 '밋밋한 블록' 공개",
+   "body": "설문 응답자 82%가 아이들은 밋밋한 건물이 아닌 흥미로운 건축 속에서 자라야 한다고 답했다. 영국 거리 경관 연구에 150만 파운드 투입.",
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/15/bland-bloc-advert-humanise-heatherwick/"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "헤더윅 스튜디오 '웨스트번드 오르빗', 폴 클레망스 사진으로",
+   "body": "상하이 황푸강변, 중국 전통 달다리(문 브리지) 곡선에서 착안. 리본형 계단·브리지가 중앙 전시공간을 감싸고 옥상정원은 공공공간으로 이어진다.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1092350/paul-clemence-captures-heatherwick-studios-west-bund-orbit-along-shanghais-huangpu-river"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "부산건축사회, '건축 실무 AI 활용법' 간담회",
+   "body": "부산건축사회관에서 이사회 임원진이 현업 건축사 2인의 AI 활용 사례를 공유했다. 사무소 업무 효율화와 시장 변화 대응이 목적.",
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21553"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "양산시지역건축사회, 건축 관계자 워크숍 개최",
+   "body": "양산시 건축·토목 관계자가 참석해 특강, 유공자 표창, 시장과의 대화를 진행했다. 지역인재 육성 장학금도 전달했다.",
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21561"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "프로젝트"
+  }
+ ],
+ "counts": {
+  "total": 20,
+  "intl": 9,
+  "kr": 11
+ },
+ "cardnews": [
+  {
+   "slug": "the-74-pelli-clarke",
+   "tag": "PROJECT",
+   "title": "뉴욕을 닮은 새 타워 '더 74'",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "new york upper east side skyscraper",
+   "slides": [
+    {
+     "heading": "아이보리 테라코타의\n32층 타워",
+     "body": "펠리 클라크가 어퍼이스트사이드에 세운 '더 74'"
+    },
+    {
+     "heading": "SCALE",
+     "body": "높이 128m(420피트), 32층. 개발사는 엘라드 그룹이다."
+    },
+    {
+     "heading": "FACADE",
+     "body": "아이보리 테라코타 레인스크린에 홈 파인 패널을 섞어 입면이 입체적으로 읽힌다."
+    },
+    {
+     "heading": "DETAIL",
+     "body": "창틀은 아르데코를 참조한 브론즈 계열, 기단부는 네바다산 사암이다."
+    },
+    {
+     "heading": "SETBACK",
+     "body": "후퇴한 상층부가 이웃 건물 위로 캔틸레버 두 개를 내민다."
+    }
+   ]
+  },
+  {
+   "slug": "auri-ai-architecture",
+   "tag": "POLICY",
+   "title": "건축 AI, 책임은 누가 지나",
+   "ref": {
+    "section": "side"
+   },
+   "bg": 1,
+   "photo_query": "architect laptop drawing office",
+   "slides": [
+    {
+     "heading": "건축 AI,\n책임은 누가?",
+     "body": "건축공간연구원 실무자 216명 조사"
+    },
+    {
+     "heading": "USAGE",
+     "body": "66.7%가 주 1회 이상 AI를 쓴다. 92.1%는 범용 생성형 AI다."
+    },
+    {
+     "heading": "WORRY",
+     "body": "결과 과신 82.9%, 책임 소재 불명확 80.1%, 법적 효력 불확실 78.2%."
+    },
+    {
+     "heading": "PROPOSAL",
+     "body": "산출물 검증 절차와 주체별 책임, AI 활용 이력 기록 기준을 마련하자는 제안이다."
+    },
+    {
+     "heading": "NEXT",
+     "body": "가이드라인과 시범사업으로 먼저 검증하고, 교육은 산출물 판별 역량 중심으로 바꾼다."
+    }
+   ]
+  },
+  {
+   "slug": "al-fahidi-fort-dubai",
+   "tag": "HERITAGE",
+   "title": "두바이 최고(最古) 건물의 복원",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 2,
+   "photo_query": "dubai heritage fort",
+   "slides": [
+    {
+     "heading": "거의 보이지 않는\n복원",
+     "body": "두바이 알 파히디 요새, 2026년 11월 재개관"
+    },
+    {
+     "heading": "HISTORY",
+     "body": "약 1787년 방어 구조물로 지어져 1971년 박물관이 됐다."
+    },
+    {
+     "heading": "KEEP",
+     "body": "산호석과 석고 구조는 그대로 보존했다."
+    },
+    {
+     "heading": "NEW",
+     "body": "신규 마감은 벽 석회암, 바닥 테라조. 개조 전 박물관의 유리 벽돌과 산호석을 테라조에 갈아 넣었다."
+    }
+   ]
+  }
+ ]
+}
