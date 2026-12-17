@@ -1,0 +1,498 @@
+{
+ "vol": "VOL.01  NO.123",
+ "editor": "HUEY",
+ "counts": {
+  "total": 18,
+  "intl": 13,
+  "kr": 5
+ },
+ "outlets": [
+  "Dezeen",
+  "ArchDaily",
+  "Construction Dive",
+  "경향신문",
+  "건축공간연구원",
+  "대한건설협회",
+  "건축사뉴스",
+  "Jootek"
+ ],
+ "teasers": [
+  {
+   "title": "마이애미 와도프 애스토리아 상량",
+   "desc": "높이 320m, 플로리다 최고층",
+   "label": "PROJECT"
+  },
+  {
+   "title": "특정건축물 양성화 신고 개시",
+   "desc": "12월 17일~2028년 6월 16일",
+   "label": "POLICY"
+  },
+  {
+   "title": "아릭 천, 자하하디드재단 사임",
+   "desc": "임기 1년 5개월 만에",
+   "label": "NEWS"
+  },
+  {
+   "title": "미국 건설 수주잔고 8.6개월",
+   "desc": "11월 +0.5개월, 신뢰는 하락",
+   "label": "INDUSTRY"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 초고층",
+  "lede": "마이애미 첫 초고층, 320m 와도프 애스토리아가 최고 높이에 올랐다",
+  "lede_em": "320m",
+  "image": "https://static-2026.dezeen.com/uploads/2026/12/waldorf-miami-topping-out_dezeen_2364_hero-1536x864.jpg",
+  "image_label": "DEZEEN",
+  "caption": "마이애미 다운타운에 상량한 와도프 애스토리아 호텔 & 레지던스 ⓒ Dezeen 게재 이미지",
+  "body": [
+   "미국 플로리다 마이애미 다운타운의 **와도프 애스토리아 호텔 & 레지던스**가 최종 높이 **1,049피트(320m)** 에 도달하며 상량했다. 마이애미 최초의 초고층(300m 이상)이자 플로리다에서 가장 높은 건물이다. 개발사는 맨해튼 남쪽에서 가장 높은 주거 타워라고 소개한다.",
+   "콘셉트 설계는 우루과이 건축가 **카를로스 오트**, 현지 설계는 **시거 수아레스 아키텍츠**가 맡았다. 어긋나게 쌓은 **9개의 유리 박스**가 들쭉날쭉한 스카이라인을 만들며, 이 중 7개는 이미 유리로 마감됐고 마지막 2개는 구조 공사를 마쳤다. 구조 엔지니어는 CHM Structural Engineering이다.",
+   "타워에는 힐튼이 운영하는 호텔과 **387세대**의 분양 주거가 들어선다. 개발사는 주거의 **90%** 가 팔렸다고 밝혔다. 개발은 PMG가 이끌며 그레이브룩, 모하리 호스피탈리티, S2 디벨롭먼트가 참여한다.",
+   "바로 옆 델라노 레지던스 마이애미는 985피트(300m)에 이를 예정이다. 시거 수아레스 측은 \"야심찬 비전과 혁신적 설계, 뛰어난 엔지니어링이 만났을 때 무엇이 가능한지 보여준다\"고 말했다."
+  ],
+  "source": {
+   "outlet": "Dezeen",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.dezeen.com/2026/12/17/waldorf-astoria-miami-supertall-tops-out/"
+    }
+   ]
+  },
+  "src_date": "2026-12-17",
+  "topic": "프로젝트"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "https://img.khan.co.kr/news/2026/12/01/news-p.v1.20261201.ffa966e2664247fc8141e0a41880102f_P1.png",
+  "image_label": "경향신문",
+  "title": "근생주택·방 쪼개기 신고하면 합법화 — 특정건축물 양성화, 12월 17일부터 접수",
+  "body": [
+   "「특정건축물 정리에 관한 특별조치법」 시행령 시행에 따라 **2026년 12월 17일부터 2028년 6월 16일까지** 약 1년 6개월간 시·군·구에서 신고를 받는다. 건축사가 작성한 설계도서와 현장조사서가 필수여서 설계 실무의 수요가 예상된다."
+  ],
+  "facts": [
+   "대상: **2023년 12월 31일**까지 사실상 완공된 주거용 건축물",
+   "규모: 단독 **165㎡** 이하(조례로 330㎡까지), 다가구 **660㎡** 이하, 다세대 가구당 전용 **85㎡** 이하",
+   "포함: 근생주택·방 쪼개기도 주차·피난·방화 기준 충족 시",
+   "절차: 신고(설계도서·현장조사서·권리서류) → **30일 내** 지방건축위원회 심의 → 사용승인"
+  ],
+  "body_after": [
+   "과태료는 이행강제금 5회분에서 이미 낸 금액을 뺀 만큼 부과되고, 5회 이상 냈다면 없다. 체납된 과태료·이행강제금이 남아 있으면 양성화가 불가능하다."
+  ],
+  "source": {
+   "outlet": "경향신문",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://khan.co.kr/article/202612011618021"
+    }
+   ]
+  },
+  "src_date": "2026-12-01",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "공공건축 · 중국 충칭",
+   "title": "HCCH, 충칭 공원에 발포 폴리스티렌으로 '지질학적' 지붕 파빌리온",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/hcch-roof-for-looking-out-pavilion-chongqing-china_dezeen_1704_col_hero-1536x864.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "상하이 기반 **HCCH**가 충칭 교외 주거단지 공원에 **200㎡** 규모 커뮤니티 파빌리온 '루프 포 루킹 아웃'을 완공했다. 다목적실과 공공화장실을 높이가 다른 **4세트의 겹친 지붕**이 덮고, 강변 계단 테라스를 내려다본다.",
+    "지붕 재료는 목재보다 싸고 가벼운 **EPS(발포 폴리스티렌) 타일**에 석재 질감 도료를 입혔다. 열선 절단으로 생긴 평행 홈을 일부러 남겨 암석 지층처럼 보이게 했다. EPS는 기후 차단 성능이 없어 각 볼륨 안쪽에 별도 지붕을 두었다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/16/hcch-roof-for-looking-out-pavilion-chongqing/"
+     }
+    ]
+   },
+   "src_date": "2026-12-16",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "종교·문화 · 캐나다 몬트리올",
+   "title": "르메이, 생조제프 대성당 방문자 환영 파빌리온 완공",
+   "image": "https://images.adsttc.com/media/images/6b23/ee7e/3da7/2700/0111/135a/medium_jpg/3.jpg",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "캐나다 몬트리올 마운트로열의 **생조제프 대성당** 순례객과 방문객을 맞는 환영 파빌리온을 건축사무소 **르메이(Lemay)** 가 설계했다. 연면적은 **5,770㎡**, 준공은 2025년이며 사진은 아드리앙 윌리엄스가 촬영했다.",
+    "갤러리 이미지에는 목재·유리·강재 마감과 난간 디테일이 담겼고, 대지 배치도·액소노메트릭 등 도면도 함께 공개됐다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190492/saint-josephs-oratory-of-mount-royal-welcome-pavilion-lemay"
+     }
+    ]
+   },
+   "src_date": "2026-12-17",
+   "topic": "프로젝트"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "기술 · AI",
+   "title": "AI 에이전트, 건축·건설을 '완전히 바꿀' 것 — 트림블 디멘션스 2026",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/SketchUp-3D-software_dezeen_01-1536x864.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "엔비디아 숀 영 이사는 시연에서 AI 에이전트가 제안요청서만으로 **BIM 모델과 기술 문서, 도시 맥락 렌더링**을 만들게 했다. 에이전트는 엑셀·라이노·SAP2000·FreeCAD를 오가며 구조 검토를 통과할 때까지 매스를 수정했지만, 결과물이 그대로 시공 가능하진 않다고 영 이사는 인정했다.",
+    "트림블은 대화형 인터페이스 '트림블 어시스트'와 스케치업용 Claude MCP 연동을 발표했다. 포퓰러스의 벤 노데는 \"겉보기엔 화려해도 들여다보면 슬롭\"이라며 가드레일을 강조했다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions/"
+     }
+    ]
+   },
+   "src_date": "2026-12-17",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "인물 · 재단",
+   "title": "아릭 천, 자하 하디드 재단 디렉터 사임",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/aric-chen-het-nieuwe-instituut-rotterdam_dezeen_2364_hero-1536x863.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "2025년 7월 취임한 아릭 천이 1년여 만에 자하 하디드 재단 디렉터에서 물러난다. 사임은 **12월 18일**부로 효력이 생기며, 초대 디렉터 **폴 그린헐시**가 후임 선임 때까지 임시로 돌아온다.",
+    "재임 중 자하 하디드의 옛 클러큰웰 사무실 개보수와 사망 10주기 2일 심포지엄을 진행했다. 천은 로테르담 헤트 니우어 인스티튜트 관장을 지냈다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/17/aric-chen-steps-down-zaha-hadid-foundation/"
+     }
+    ]
+   },
+   "src_date": "2026-12-17",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "설계공모 · 미국 필라델피아",
+   "title": "AIA 필라델피아 '포인트 액세스 블록' — 단일 계단 소형 공동주택 공모",
+   "image": "https://images.adsttc.com/media/images/6b23/e34f/3da7/2700/0111/1229/newsletter/PAB_POSTER_GRAPHIC_V5.jpg?1797514092",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "AIA 필라델피아 주택위원회가 개정된 피난 기준을 전제로, 대중교통 인근 소규모 필지에 **단일 계단**으로 접근하는 소형 공동주택을 제안받는다. 이중 향 세대, 맞통풍, 채광과 함께 필요한 법규 개정 방향도 제시해야 한다.",
+    "참가비는 팀당 학생·신진 **25~50달러**, 전문가 **100~150달러**. 마감일과 상금은 게시글에 명시되지 않았다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://www.archdaily.com/1190462/call-for-entries-point-access-block-a-single-stair-design-competition"
+     }
+    ]
+   },
+   "src_date": "2026-12-17",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "설계공모 · 이탈리아 토스카나",
+   "title": "Buildner '이탈리아 올리브 파빌리온' — 수베레토 올리브 압착장 공모",
+   "image": "https://images.adsttc.com/media/images/6b0f/f4f1/c1e6/c900/01d6/39b6/newsletter/1.1.jpg?1796207865",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "Buildner와 카사 마렘마가 토스카나 수베레토 위 가족 소유지에 올리브 생산·환대·공동체를 잇는 파빌리온을 구한다. 전통 압착장 '프란토이오'를 모티프로 하며, 지역 농가 올리브도 가공해 일정 몫의 기름을 자선단체에 기부한다.",
+    "등록 마감은 **2027년 6월 2일**. 상금·참가 자격은 게시글에 나와 있지 않다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://www.archdaily.com/1189618/italy-olive-pavilion"
+     }
+    ]
+   },
+   "src_date": "2026-12-02",
+   "topic": "설계공모"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "연구 · 공공건축",
+   "title": "기존 공공건축물, 설치 여부보다 '실제 이용 가능성'을 봐야 — 건축공간연구원",
+   "body": [
+    "건축공간연구원이 「기존 공공건축물의 유니버설디자인 적용방안 연구」를 발간했다. 정류장·주차장에서 출입구를 거쳐 목적 공간까지의 동선을 기준으로 **외부 이동·내부 이동·편의 공간·안전·공간 운영** 5개 영역을 진단하는 체계다.",
+    "안성시립보개도서관에 적용한 결과 물리 환경 **49개 지표** 중 적합 24, 부적합 15, 해당없음 10이었고, 이용자 평가는 안내·정보체계가 가장 낮았다. 진단 결과를 리모델링·시설관리계획과 연계할 것을 제안했다."
+   ],
+   "source": {
+    "outlet": "건축공간연구원",
+    "links": [
+     {
+      "text": "보도자료",
+      "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7795&tag=&nPage=1"
+     }
+    ]
+   },
+   "src_date": "2026-12-17",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "산업 · 건설협회",
+   "title": "건설협회장, 국토부 장관 업계간담회 참석 — 지역 인프라·적정 공사비·반도체 현장 인력 건의",
+   "body": [
+    "대한건설협회 한승구 회장이 **12월 15일** 서울 국토발전전시관에서 열린 국토교통부 장관 주재 업계 간담회에 참석했다. 전문건설·기계설비·해외건설 협회장과 학계 전문가도 함께했다.",
+    "협회는 ① 지역 인프라 투자 확대 ② 품질·안전을 위한 적정 공기·공사비 확보 ③ 반도체 건설현장 인력 부족 해소를 건의했고, 국토부는 즉시 가능한 과제는 신속히 정책에 반영하겠다고 답했다."
+   ],
+   "source": {
+    "outlet": "대한건설협회",
+    "links": [
+     {
+      "text": "보도자료",
+      "url": "https://www.cak.or.kr/lay1/bbs/S1T9C12/A/2/view.do?article_seq=163510&cpage=1&rows=10&condition=&keyword="
+     }
+    ]
+   },
+   "src_date": "2026-12-16",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "설계공모 · 인천 부평구",
+   "title": "산곡2동 행정복지센터 건립공사 설계공모 — 공사비 105억 원, 일반공모",
+   "body": [
+    "인천 부평구가 산곡동 124-118 일원(대지 **1,371㎡**)에 지하 1층·지상 4층 이하 공공업무시설을 짓는 일반 설계공모를 냈다. 예정 공사비 **105억 1,000만 원**, 설계비 **5억 8,035만 원**이다.",
+    "참가등록은 **12월 28~30일**(건축HUB), 공모안 접수 **2027년 3월 3일**, 작품심사 3월 17일, 결과 발표 3월 18일 예정이다. 투표제 심사(위원 7명)다."
+   ],
+   "source": {
+    "outlet": "Jootek",
+    "links": [
+     {
+      "text": "공고",
+      "url": "https://jootek.com/folio/contests/19491"
+     }
+    ]
+   },
+   "src_date": "2026-12-16",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "협회 · 여성건축사",
+   "title": "전국 여성건축사 워크숍, 원주서 개최 — 17개 시도 참여",
+   "body": [
+    "대한건축사협회 여성위원회 주관 '2026 여섯 번째 동행 전국여성건축사 워크숍'이 **11월 20일** 강원 원주에서 열렸다. 전국 17개 시도 건축사회 여성 건축사가 참여했고 경기도건축사회에서는 약 50명이 함께했다.",
+    "슬로건은 '가치 UP! 가치 ON!'이며, 시도별 사회봉사·위상 강화 활동을 공유했다."
+   ],
+   "source": {
+    "outlet": "건축사뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.a-news.kr/news/articleView.html?idxno=14084"
+     }
+    ]
+   },
+   "src_date": "2026-12-16",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "실무 · 건축행정",
+   "title": "포천지역건축사회·포천시, 건축행정 워크숍 — 'AI 동향과 미래 건축행정' 강연",
+   "body": [
+    "포천지역건축사회가 **12월 11일** 포천시청에서 건축직 공무원·건축사 등 **100여 명**이 모인 워크숍을 열었다. 대한건축사협회 강주석 사무처장이 '건축 분야 AI 동향과 미래 건축행정'을 1시간 20분간 강연했다.",
+    "건축법 해석 질의 사례, 개발행위허가 기준 완화 적용, 조례 인센티브 반영 방안 등을 토론했다."
+   ],
+   "source": {
+    "outlet": "건축사뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.a-news.kr/news/articleView.html?idxno=14079"
+     }
+    ]
+   },
+   "src_date": "2026-12-16",
+   "topic": "제도규제"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "디진 선정 2026 초고층 10선 — 오스틴 워터라인 312m 포함",
+   "body": "SOM 시카고 노스 타워(261m), 뭄바이 미네르바 타워(301m), KPF 오스틴 워터라인(312m) 등 10개 동을 꼽았다.",
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/16/top-skyscrapers-2026-review/"
+     }
+    ]
+   },
+   "src_date": "2026-12-16",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "인텔, 200억 달러 애리조나 팹 62 EPC에 벡텔 선정",
+   "body": "벡텔이 챈들러 오코틸로 캠퍼스 팹 62의 기계·전기·배관 공사를 맡는다. 건물 외피는 이미 완공됐다.",
+   "source": {
+    "outlet": "Construction Dive",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.constructiondive.com/news/intel-bechtel-arizona-semiconductor-fab/886249/"
+     }
+    ]
+   },
+   "src_date": "2026-12-17",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "미국 시공사 수주잔고 11월 8.6개월 — 신뢰는 하락",
+   "body": "ABC 조사에서 잔고는 한 달 새 0.5개월 늘었지만, 인력 감축을 예상한 업체가 약 15%로 2021년 10월 이후 최고였다.",
+   "source": {
+    "outlet": "Construction Dive",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.constructiondive.com/news/contractors-booked-more-work-november-confidence-slipped/886077/"
+     }
+    ]
+   },
+   "src_date": "2026-12-16",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "ABC 바수의 2027 전망 — 비주거 지출 +2.4%, 침체는 없다",
+   "body": "10월 비주거 건설지출은 전년 대비 2.4% 늘었으나 물가를 감안하면 뒷걸음이다. 창고·다세대는 둔화, 데이터센터 반발은 확산 중이다.",
+   "source": {
+    "outlet": "Construction Dive",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.constructiondive.com/news/5-takeaways-anirban-basu-2027-construction-forecast/886262/"
+     }
+    ]
+   },
+   "src_date": "2026-12-17",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "'준수한 AI 결과물'이 미흡한 이유 — AI 광고, 매출 잠재력 14% 낮아",
+   "body": "시러큐스대 연구에서 AI 광고는 사람 광고보다 매출 잠재력이 14%, 장기 브랜드 자산이 17% 낮게 평가됐다. 창작 분야 AI 활용의 한계를 짚은 칼럼.",
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "칼럼",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21572"
+     }
+    ]
+   },
+   "src_date": "2026-12-17",
+   "topic": "프로젝트"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "waldorf-astoria-miami",
+   "tag": "PROJECT",
+   "title": "마이애미 첫 초고층 320m 와도프 애스토리아",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "miami skyline skyscraper",
+   "slides": [
+    {
+     "heading": "마이애미 첫\n초고층, 320m",
+     "body": "와도프 애스토리아 호텔 & 레지던스가 최종 높이에 올랐다"
+    },
+    {
+     "heading": "HEIGHT",
+     "body": "최종 높이 1,049피트(320m). 마이애미 최초의 초고층이자 플로리다에서 가장 높은 건물이다."
+    },
+    {
+     "heading": "FORM",
+     "body": "어긋나게 쌓은 9개의 유리 박스가 들쭉날쭉한 실루엣을 만든다. 7개는 유리 마감, 마지막 2개는 구조 완료."
+    },
+    {
+     "heading": "PROGRAM",
+     "body": "힐튼이 운영하는 호텔과 387세대 분양 주거. 개발사는 주거의 90%가 팔렸다고 밝혔다."
+    },
+    {
+     "heading": "TEAM",
+     "body": "콘셉트 카를로스 오트, 현지 설계 시거 수아레스, 구조 CHM. 옆 델라노 레지던스는 300m 예정."
+    }
+   ]
+  },
+  {
+   "slug": "single-owner-legalization",
+   "tag": "POLICY",
+   "title": "근생주택·방 쪼개기, 신고하면 합법화",
+   "ref": {
+    "section": "side"
+   },
+   "bg": 1,
+   "photo_query": "apartment building korea residential",
+   "slides": [
+    {
+     "heading": "신고하면\n합법화된다",
+     "body": "특정건축물 양성화, 12월 17일부터 접수 시작"
+    },
+    {
+     "heading": "PERIOD",
+     "body": "2026년 12월 17일부터 2028년 6월 16일까지 약 1년 6개월간 시·군·구에서 신고를 받는다."
+    },
+    {
+     "heading": "TARGET",
+     "body": "2023년 12월 31일까지 사실상 완공된 주거용 건축물. 단독 165㎡, 다가구 660㎡, 다세대 가구당 85㎡ 이하."
+    },
+    {
+     "heading": "PROCESS",
+     "body": "건축사 설계도서·현장조사서 제출 후 30일 안에 지방건축위원회 심의, 통과하면 사용승인."
+    },
+    {
+     "heading": "PENALTY",
+     "body": "과태료는 이행강제금 5회분에서 기납부액을 뺀 만큼. 체납이 남아 있으면 양성화할 수 없다."
+    }
+   ]
+  },
+  {
+   "slug": "ai-agents-aec",
+   "tag": "TECH",
+   "title": "AI 에이전트, 건축을 바꿀까",
+   "ref": {
+    "section": "intl_grid",
+    "index": 0
+   },
+   "bg": 2,
+   "photo_query": "architect computer modeling",
+   "slides": [
+    {
+     "heading": "AI 에이전트가\n건물을 짓는다?",
+     "body": "트림블 디멘션스 2026이 보여준 가능성과 한계"
+    },
+    {
+     "heading": "DEMO",
+     "body": "제안요청서만으로 BIM 모델·기술 문서·도시 맥락 렌더링까지 자동 생성했다."
+    },
+    {
+     "heading": "TOOLS",
+     "body": "엑셀·라이노·SAP2000·FreeCAD를 오가며 구조 검토를 통과할 때까지 매스를 수정했다."
+    },
+    {
+     "heading": "LIMIT",
+     "body": "시연자 스스로 결과물이 그대로 시공 가능하진 않다고 인정했다. '슬롭' 우려도 나온다."
+    },
+    {
+     "heading": "NEXT",
+     "body": "트림블 어시스트와 스케치업 MCP 연동 발표. 반복 업무는 자동화, 설계는 사람의 몫."
+    }
+   ]
+  }
+ ]
+}
