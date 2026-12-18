@@ -1,0 +1,506 @@
+{
+ "vol": "VOL.01  NO.124",
+ "editor": "HUEY",
+ "counts": {
+  "total": 18,
+  "intl": 12,
+  "kr": 6
+ },
+ "outlets": [
+  "ArchDaily",
+  "designboom",
+  "Construction Dive",
+  "Bustler",
+  "건축사신문",
+  "건축사뉴스",
+  "대한건설협회"
+ ],
+ "teasers": [
+  {
+   "title": "MVRDV 대만 '선 록' 완공",
+   "desc": "태양광 패널 2,270장, 연 100만 kWh",
+   "label": "PROJECT"
+  },
+  {
+   "title": "OSHA 워크어라운드 규칙 무효",
+   "desc": "텍사스 연방판사, 제3자 동행 중단",
+   "label": "POLICY"
+  },
+  {
+   "title": "건축자재추천 제17차 심사",
+   "desc": "1월 8일까지 접수, 60개 선정",
+   "label": "NOTICE"
+  },
+  {
+   "title": "IE×Gensler 글로벌 챌린지",
+   "desc": "마감 2027년 2월 16일",
+   "label": "COMPETITION"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 에너지 인프라",
+  "lede": "MVRDV, 대만 해안에 태양광 패널 2,270장으로 감싼 '선 록'을 완공했다",
+  "lede_em": "2,270장",
+  "image": "https://images.adsttc.com/media/images/6b25/03d6/b201/a301/8a6b/f8b6/newsletter/mvrdv_12.jpg?1797587981",
+  "image_label": "ARCHDAILY",
+  "caption": "대만 장화 해안산업단지에 완공된 '선 록' ⓒ ArchDaily 게재 이미지",
+  "body": [
+   "MVRDV와 Y.C. Hsu 건축사사무소가 대만 장화 해안산업단지(Changhua Coastal Industrial Park)에 에너지 시설 **'선 록(Sun Rock)'** 을 완공했다. 발주처는 국영 전력회사 **Taipower** 로, 연면적 **12,900㎡** 에 사무실, 정비 작업장, 에너지 장비 창고가 들어간다.",
+   "건물 외부 거의 전 면은 **태양광 패널 2,270장** 으로 덮였다. 연간 약 **100만 kWh** 를 발전하며, 이 가운데 50만 kWh 가까이는 전력 계통으로 송전된다. 에너지를 소비하는 건물이 아니라 에너지를 수확하는 건물로 설계됐다는 설명이다.",
+   "산업단지 한복판의 유틸리티 시설을 외피 전체를 발전 면으로 쓰는 하나의 덩어리로 다룬 점이 눈에 띈다. 이 프로젝트는 **12월 17일** 완공 소식이 알려졌다."
+  ],
+  "source": [
+   {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190545/mvrdv-and-yc-hsu-architect-and-associates-complete-photovoltaic-building-for-clean-energy-harvesting-in-taiwan"
+     }
+    ]
+   },
+   {
+    "outlet": "designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/mvrdv-completes-solar-covered-sun-rock-changhua-taiwan/"
+     }
+    ]
+   }
+  ],
+  "src_date": "2026-12-18",
+  "topic": "프로젝트"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "https://imgproxy.divecdn.com/iFJjuAWXPG9WWrXP1flTZ44TFLLZhOu7RoWGlzmXnqM/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk5MzUxMDA2XzEuanBn.webp",
+  "image_label": "CONSTRUCTION DIVE",
+  "title": "텍사스 연방판사, OSHA '워크어라운드 규칙' 무효 판결",
+  "body": [
+   "미국 텍사스 연방지방법원의 크리스토퍼 울프 판사가 근로자가 선택한 제3자 대표의 OSHA 점검 동행을 허용한 규칙을 무효로 판결했다. 원고는 미 상공회의소, ABC, AGC다."
+  ],
+  "facts": [
+   "규칙: 2024년 5월 시행, 근로자 선택 제3자 대표의 점검 동행 허용",
+   "판결: 해당 규칙 무효",
+   "노동부: 12월 16일부터 제3자 동행 즉시 중단",
+   "현재: 사업주 동의가 있어야 비근로자 동행 가능"
+  ],
+  "body_after": [
+   "미국 건설 현장의 안전 점검 절차에 직접 영향을 주는 판결이다. 노동부는 21일간의 사법 유예 기간에도 불구하고 동행을 먼저 중단했다."
+  ],
+  "source": {
+   "outlet": "Construction Dive",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.constructiondive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886334/"
+    }
+   ]
+  },
+  "src_date": "2026-12-18",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "주거 · 용도전환",
+   "title": "스테파노 보에리, 브뤼셀 1980년대 사무소를 식물 3,000여 주의 '빌라 베르데'로 전환",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest-designboom-1800.jpg",
+   "image_label": "DESIGNBOOM",
+   "body": [
+    "스테파노 보에리 아키테티가 브뤼셀 생랑브레히트-보뤼베의 1980년대 사무소 건물을 **아파트 54세대**(48㎡ 스튜디오~110㎡ 3룸)로 바꾼다. 기존 구조체를 유지하고 나무 약 **80그루**, 관목 **549㎡** 이상, 파사드 다년생·덩굴식물 약 **3,327주** 를 심는다.",
+    "태양광·히트펌프·빗물 관개를 갖췄으며, 벨기에의 두 번째 보스코 베르티칼레다(첫 번째는 2021년 안트베르펜 Palazzo Verde). 시행은 Triple Living NV, 3개 동 중 1동이 지붕 레벨까지 올라갔다."
+   ],
+   "source": {
+    "outlet": "designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest/"
+     }
+    ]
+   },
+   "src_date": "2026-12-17",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "교통 · 공공공간",
+   "title": "EMBT, 나폴리 '첸트로 디레치오날레' 지하철역 — 목재 볼트의 공공광장",
+   "image": "https://images.adsttc.com/media/images/6b1a/db05/205a/8d20/e151/4678/newsletter/centro-direzionale-metro-station-embt-architects_5.jpg?1796922127",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "EMBT(베네데타 타뇰리아베)가 설계한 나폴리 첸트로 디레치오날레 역이 **연면적 10,000㎡** 규모로 2025년 준공됐다. 발주는 Metropolitana di Napoli, 구조는 MC2다.",
+    "**목재 볼트 지붕** 아래 공공광장이 업무지구와 도심을 연결하며, 예술과 고고학 유구를 통근 동선에 통합했다. 사진은 Roland Halbe."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190098/centro-direzionale-metro-station-embt-architects"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "프로젝트"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "연구 · 캠퍼스",
+   "title": "루벤 바이오사이언스 센터 — Proof of the Sum + SVR-ARCHITECTS",
+   "image": "https://images.adsttc.com/media/images/6b19/73cb/205a/8d67/b936/4ec0/newsletter/leuven-bioscience-centre-proof-of-the-sum-plus-svr-architects_4.jpg?1796830162",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "벨기에 루벤 헤베를레 아렌베르크 III 캠퍼스에 **30,500㎡** 규모로 2023년 준공. KU Leuven이 발주했고 VIB 포함 연구자 약 **500명** 이 입주한다. 유리·강철 외피."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190039/leuven-bioscience-centre-proof-of-the-sum-plus-svr-architects"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "주거",
+   "title": "ÔCO, 포르투갈 사카벵 공동주택 — 발코니를 '추가 방'으로",
+   "image": "https://images.adsttc.com/media/images/6b1f/ff95/6815/5500/01df/ed9b/newsletter/O_coEdifi_cioSacave_mLTA0103.jpg?1797259204",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "ÔCO가 포르투갈 사카벵에 **2,400㎡** 규모로 2026년 완공했다. 모든 세대에 식재된 '작업 가능한 발코니'를 **추가 방** 으로 설계했으며, 코로나19 시기에 구상됐다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190234/sacavem-building-oco"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "공모 · 학생·신진",
+   "title": "IE × Gensler 챌린지 '설계의 가치를 보여주고 포착하기' — 글로벌 공모",
+   "image": "https://archinect.gumlet.io/uploads/me/me2m7mpbmcnln7ts.png",
+   "image_label": "BUSTLER",
+   "body": [
+    "IE School of Architecture & Design과 Gensler가 학생·신진 실무자를 대상으로 연다. 3분 이내 영상 또는 **1,000~2,000단어** 제안서(다이어그램 3~5점), 영어 제출.",
+    "상은 IE대 MBArch **30% 장학금** 3명과 Gensler 면접 패스트트랙. 마감은 **2027년 2월 16일**, 발표는 2월 22일."
+   ],
+   "source": {
+    "outlet": "Bustler",
+    "links": [
+     {
+      "text": "공모",
+      "url": "https://bustler.net/competitions/10779/a-global-competition-for-students-and-emerging-professionals-by-gensler-and-ie-school-of-architecture-design"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "공모 · 페스티벌",
+   "title": "콘센트리코 2027–2028 국제 오픈콜 — 스페인 로그로뇨",
+   "body": [
+    "스페인 로그로뇨 건축·도시 페스티벌 콘센트리코가 2027–2028 시즌 오픈콜을 연다. 주제는 장소 조건에 대한 응답, 식량 생산과 일상의 관계, 교육 환경의 전환.",
+    "공공 프로그램 **2027년 6월 14~27일**, 본행사 **2028년 4월 27일~5월 2일**. 마감·상금은 원문 링크에 없어 공식 사이트 확인이 필요하다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190486/concentrico-2027-2028-international-open-calls"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "설계공모"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "제도 · 건축자재",
+   "title": "대한건축사협회, 제17차 건축자재추천 심사 개최 — 1월 8일까지 접수",
+   "body": [
+    "접수는 12월 16일~**2027년 1월 8일**, 방문·우편. 업체당 최대 2개 품목, 총 **60개** 건축자재를 선정하며 심사비는 무료, 추천서 유효기간은 3년이다.",
+    "1차 심사 1월 20~21일, 2차 심사 2월 11~12일(PT, 필요시 현장실사). 결과 공람 3월, 4월 이사회 승인 뒤 5월 초 추천서를 교부한다. 교부 후 15일 안에 건축자재정보센터에 정보를 등록해야 한다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21582"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "협회 · 단체",
+   "title": "한국건축단체연합, 대표회장 이·취임식 — 2027 대표회장 이정재",
+   "body": [
+    "12월 17일 건축사회관 대강당에서 이·취임식과 송년회가 열려 내외빈 80여 명이 참석했다. 2026 대표회장은 박상진(한국건축가협회장), 2027 대표회장은 이정재(대한건축학회장)다.",
+    "한국건축단체연합은 대한건축사협회·대한건축학회·한국건축가협회로 구성된다. 2026 UIA 바르셀로나 세계건축대회 참가와 UIA 회장 선거 지원, 제22회 건축의 날 기념식이 거론됐다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21581"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "협회 · 선거",
+   "title": "제35대 건축사협회장 후보 토론회 ② — '건축사 업역, 누가 어떻게 지킬 것인가'",
+   "body": [
+    "12월 17일 광주에서 호남권 제2차 토론회가 열렸다. 기호1 박성준은 법률구조단 신설·감리 체계 일원화·5인 이하 소규모 CM 제도를, 기호2 정명철은 **6개 정책목표·15개 정책과제·60개 실천전략**과 AI·BIM을, 기호3 김재록은 전문 변호사 전담 대응 창구를 내세웠다.",
+    "쟁점은 업역 침해 대응, 전 생애주기 업역 확대, 저작권 보호다. 다음 토론회는 12월 23일 대전 중부권이다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21583"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "정책 · 건축산업",
+   "title": "서울특별시건축사회, 중소·청년 건축사 육성 국회 토론회 — '건축산업 혁신 촉진법' 제정안 공개",
+   "body": [
+    "토론회는 11월 16일 국회의원회관에서 열렸다(기사 게재 12월 18일). 조장희 건축사가 **3단계·12대 정책과제**를 제시했다.",
+    "유광흠 건축공간연구원 선임연구위원은 건축 전 생애주기를 일괄 관리하는 **'건축산업 혁신 촉진법'** 제정안을 공개했다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21577"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "협회 · 동정",
+   "title": "경기도건축사회 양정식 회장, 3년 임기 소회 — 지정감리 운영권 확보는 숙제",
+   "body": [
+    "「경기도건축사회 60년사」를 발간했으나 허가권자 지정감리 운영권 확보는 풀지 못했다고 밝혔다. 회원 약 3,400명."
+   ],
+   "source": {
+    "outlet": "건축사뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.a-news.kr/news/articleView.html?idxno=14094"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "협회 · 동정",
+   "title": "광주지역건축사회 제12·13대 회장 이·취임식",
+   "body": [
+    "12월 15일 한윤상 회장이 이임하고 황범진 제13대 회장이 취임했다. 송년회가 함께 열렸다."
+   ],
+   "source": {
+    "outlet": "건축사뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.a-news.kr/news/articleView.html?idxno=14093"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "프로젝트"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "데이터센터 개발사들 NDA 폐기 — 도시들 투명성 요구",
+   "body": "아마존·구글·MS·오픈AI·오라클이 NDA 폐기를 발표했다. 텍사스 포트워스는 수도·전력 사용 데이터 비공개로 주민 반발이 일었다.",
+   "source": {
+    "outlet": "Construction Dive",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.constructiondive.com/news/no-more-ndas-cities-demand-transparency-data-center-backlash/886004/"
+     }
+    ]
+   },
+   "src_date": "2026-12-16",
+   "topic": "제도규제"
+  },
+  {
+   "title": "허드슨 터널 프로젝트 — 10번가 터널·A야드 패키지 2027 발주, 6개 팀 숏리스트",
+   "body": "Gateway Development Commission이 10개 시공 패키지 중 8번째를 2027년 발주한다. TBM은 북쪽 터널 약 700피트를 굴진했다.",
+   "source": {
+    "outlet": "Construction Dive",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.constructiondive.com/news/6-shortlisted-teams-2027-award-hudson-tunnel-project/886078/"
+     }
+    ]
+   },
+   "src_date": "2026-12-16",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "서울특별시건축사회 '2026 숏폼 영상 공모전' — 95건 출품",
+   "body": "건축사 역할 홍보를 위한 시민 참여형 공모로, 건축사 3건·시민 92건이 접수됐다.",
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21576"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "수상"
+  },
+  {
+   "title": "대구광역시건축사회, 「건축물의 설계계약서 및 해설서」 배포",
+   "body": "합리적 설계계약 체결과 분쟁 예방이 목적이다. 설계업무 범위와 계약 조건을 충분히 협의하도록 현장 의견을 반영했다.",
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21575"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "제도규제"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "mvrdv-sun-rock",
+   "tag": "PROJECT",
+   "title": "태양광 패널 2,270장으로 감싼 MVRDV '선 록'",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "solar panel building",
+   "slides": [
+    {
+     "heading": "건물 전체가\n발전소",
+     "body": "MVRDV, 대만 해안에 태양광 외피 '선 록' 완공"
+    },
+    {
+     "heading": "SITE",
+     "body": "대만 장화 해안산업단지. 발주는 국영 전력회사 Taipower, 연면적 12,900㎡."
+    },
+    {
+     "heading": "SKIN",
+     "body": "외부 거의 전 면을 태양광 패널 2,270장으로 덮었다."
+    },
+    {
+     "heading": "OUTPUT",
+     "body": "연간 약 100만 kWh를 발전하고 50만 kWh 가까이는 계통으로 보낸다."
+    },
+    {
+     "heading": "PROGRAM",
+     "body": "사무실, 정비 작업장, 에너지 장비 창고가 하나의 덩어리에 들어간다."
+    }
+   ]
+  },
+  {
+   "slug": "boeri-villa-verde",
+   "tag": "PROJECT",
+   "title": "브뤼셀 사무소가 식물 3,000주의 주거로",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 1,
+   "photo_query": "vertical forest building green facade",
+   "slides": [
+    {
+     "heading": "사무소가\n숲이 된다",
+     "body": "스테파노 보에리의 브뤼셀 '빌라 베르데'"
+    },
+    {
+     "heading": "REUSE",
+     "body": "1980년대 사무소의 기존 구조체를 유지해 아파트 54세대로 바꾼다."
+    },
+    {
+     "heading": "GREEN",
+     "body": "나무 약 80그루, 관목 549㎡, 파사드 식물 약 3,327주."
+    },
+    {
+     "heading": "ENERGY",
+     "body": "태양광, 히트펌프, 빗물 관개를 갖췄다."
+    },
+    {
+     "heading": "NEXT",
+     "body": "벨기에 두 번째 보스코 베르티칼레. 3개 동 중 1동이 지붕 레벨까지 올라갔다."
+    }
+   ]
+  },
+  {
+   "slug": "building-materials-17th",
+   "tag": "NOTICE",
+   "title": "제17차 건축자재추천 심사, 1월 8일까지",
+   "ref": {
+    "section": "korea",
+    "index": 0
+   },
+   "bg": 2,
+   "photo_query": "construction building materials",
+   "slides": [
+    {
+     "heading": "건축자재\n추천 접수",
+     "body": "대한건축사협회 제17차 심사, 2027년 1월 8일까지"
+    },
+    {
+     "heading": "APPLY",
+     "body": "방문·우편 접수. 업체당 최대 2개 품목, 심사비 무료."
+    },
+    {
+     "heading": "SCALE",
+     "body": "총 60개 건축자재를 선정하고 추천서 유효기간은 3년이다."
+    },
+    {
+     "heading": "SCHEDULE",
+     "body": "1차 1월 20~21일, 2차 2월 11~12일. 5월 초 추천서 교부 예정."
+    },
+    {
+     "heading": "AFTER",
+     "body": "교부 후 15일 안에 건축자재정보센터에 정보를 등록해야 한다."
+    }
+   ]
+  }
+ ]
+}
