@@ -1,0 +1,567 @@
+{
+  "vol": "VOL.01  NO.126",
+  "editor": "HUEY",
+  "outlets": [
+    "Architectural Review",
+    "ENR",
+    "designboom",
+    "ArchDaily",
+    "Bustler",
+    "ArchiBriefer",
+    "아유경제",
+    "한국건축가협회",
+    "디자인프레스"
+  ],
+  "teasers": [
+    {
+      "title": "AR House 2026, 더블린 정원 스튜디오",
+      "desc": "오도넬+투오미, 자택 뒤뜰의 작업실로 최우수",
+      "label": "AWARDS"
+    },
+    {
+      "title": "압구정3구역 65층 5,229가구",
+      "desc": "통합심의 조건부 의결, 한강변 경관 주문",
+      "label": "REDEVELOPMENT"
+    },
+    {
+      "title": "몰디브 벨라나공항 터미널",
+      "desc": "ENR 올해의 프로젝트, LEED 골드",
+      "label": "AIRPORT"
+    },
+    {
+      "title": "2027 서울도시건축비엔날레",
+      "desc": "전시 공모 사전 알림 신청 접수",
+      "label": "CALL"
+    }
+  ],
+  "top": {
+    "kicker": "TOP STORY · 주거 건축상",
+    "lede": "AR 하우스 2026 최우수에 더블린 '정원 스튜디오' — 오도넬+투오미가 자기 집 뒤뜰에 지은 작업실",
+    "lede_em": "더블린 '정원 스튜디오'",
+    "image": "https://cdn.ca.emap.com/wp-content/uploads/sites/12/2026/12/AR_HOUSE_2026_Garden-Studio_ODonnell-Tuomey_Credit_Aisling-McCoy_3-1-scaled-e1797242717776.webp",
+    "image_label": "ARCHITECTURAL REVIEW",
+    "caption": "AR 하우스 2026 최우수작, 더블린 정원 스튜디오 ⓒ Aisling McCoy",
+    "body": [
+      "건축 전문지 아키텍추럴 리뷰(AR)가 **12월 14일** 'AR 하우스 2026' 수상작을 발표했다. 최우수상은 **오도넬+투오미(O'Donnell + Tuomey)**가 더블린의 후기 조지안 양식 자택 뒤뜰에 지은 **정원 스튜디오**에 돌아갔다. 코로나19 시기 재택 근무 환경의 변화에 대응해 지은 작은 작업 공간이다.",
+      "심사위원단은 이 작품이 \"**숙련, 일관성, 정밀함**\"을 보여준다고 평했다. 심사에는 2021년 수상자인 오펠리 에랑 레스파뇰(노모스 공동대표), 아담 슈테흐(OKOLO 공동 설립자·큐레이터), 다카하루 데즈카(데즈카 아키텍츠 공동 설립자)가 참여했다.",
+      "우수상(Highly Commended)은 태국 매온의 **'매온 예술가의 집'**(에카르 아키텍츠)이 받았다. 설립자가 조각가인 아버지를 위해, 가족이 살던 옛집의 잔해를 재활용해 지은 집이자 작업실이다.",
+      "최종 후보에는 이탈리아 기솔라의 카사 BM(에란테 아르키테투레), 멕시코 발레데브라보의 카사 토론호스(PPAA), 호주 브리즈번의 버드우드 하우스(피터 베즐리), 런던 레드크로스 웨이(산체스 벤턴 아키텍츠)가 올랐다. 여섯 작품 모두 독립 비평가들이 현장을 방문한 뒤 심사했으며 AR 2026년 12월·2027년 1월호에 실렸다."
+    ],
+    "source": {
+      "outlet": "Architectural Review",
+      "links": [
+        {
+          "text": "AR House 2026 winners revealed",
+          "url": "https://www.architectural-review.com/awards/ar-house/ar-house-2026-winners-revealed"
+        }
+      ]
+    },
+    "src_date": "2026-12-14",
+    "topic": "수상"
+  },
+  "side": {
+    "label": "실무 직결 · 제도/규제",
+    "image": "https://www.enr.com/ext/resources/2026/12/17/BAAJA-Webinar.webp?t=1797653917",
+    "image_label": "ENR",
+    "title": "미국, 송전선 인허가 틀 바꾸는 신법 서명 — FERC 권한 확대, 주(州) 심의 막히면 연방 입지 승인",
+    "body": [
+      "미국에서 12월 3일 서명된 **'초당적 미국 경제적 부담 완화·일자리법(BAAJA)'**이 송전망 인허가와 계통연계 절차를 손질한다. 에너지·데이터센터 수요로 대형 인프라 설계가 늘어나는 만큼, 부지·계통연계 일정에 영향을 줄 제도 변화다."
+    ],
+    "facts": [
+      "권한: 연방에너지규제위(FERC)가 송전 계획·비용 분담·계통연계 절차 권한 확대",
+      "입지: 고압 송전선 사업자는 주 절차가 거부·지연되면 **연방 입지 승인** 신청 가능",
+      "연계: 통합 계통연계 계획으로 접속 지점·필요 보강·비용을 조기 공개, 발전·저장 부지별 **MW당 고정 요금** 공시",
+      "일정: **2027.6.1** 지역·권역 간 송전계획 규칙, **2028.6.3** 통합 연계 규칙, **2028.12.3** 지역 운영기관 제출"
+    ],
+    "body_after": [
+      "우드맥킨지는 PJM·SPP·MISO 지역에서 계획된 **350억 달러** 이상의 송전 투자가 개발 위험 감소 효과를 볼 수 있다고 추산했다. 다만 비용 분담 문제는 여전히 풀리지 않았다."
+    ],
+    "source": {
+      "outlet": "ENR",
+      "links": [
+        {
+          "text": "New Federal Project Permit Law Could Reshape Who Builds US Transmission",
+          "url": "https://www.enr.com/articles/64560-new-federal-project-permit-law-could-reshape-who-builds-us-transmission"
+        }
+      ]
+    },
+    "src_date": "2026-12-18",
+    "topic": "제도규제"
+  },
+  "intl_feature": [
+    {
+      "kicker": "AIRPORT · ENR 올해의 프로젝트",
+      "title": "몰디브 산호섬 위에 선 LEED 골드 터미널 — 벨라나국제공항 확장, ENR 글로벌 최우수 프로젝트",
+      "image": "https://www.enr.com/ext/resources/Issues/National_Issues/2026/14-Dec/Airport---Credit-MACL_ENRready.webp",
+      "image_label": "ENR",
+      "body": [
+        "ENR 2026 글로벌 베스트 프로젝트 공항·항만 부문 올해의 프로젝트에 몰디브 훌룰레섬의 **벨라나국제공항(VIA) 확장**이 선정됐다. 발주는 몰디브공항공사(MACL), 시공은 중국항만공정(CHEC)과 사우디 빈라딘그룹(EPC), 설계는 1PAX 아키텍츠, 컨설팅은 서바나 주롱이 맡았다.",
+        "터미널은 길이 **520m**, 폭 **86m**, 광폭기용 탑승교 12기, 연 **800만 명** 수용 규모다. 파도 모양 UHPC 차양 격자와 이슬람 문양 프릿 유리가 입면을 이룬다. LEED 골드를 받은 몰디브 최초의 대형 교통 건축이며 에너지 사용은 비슷한 터미널보다 약 **25%** 낮다.",
+        "팬데믹·우크라이나 전쟁·홍해 물류 위기와 **9개월** 공사 중단, **16개월** 기성 미지급 속에서도 활주로 옆 현장에서 공항 운영을 멈추지 않고 일정과 예산 안에 끝냈다. 준공과 함께 운영·유지관리용 디지털 트윈도 인도됐다."
+      ],
+      "source": {
+        "outlet": "ENR",
+        "links": [
+          {
+            "text": "Project of the Year: Velana International Airport (VIA) Expansion",
+            "url": "https://www.enr.com/articles/64485-project-of-the-year-velana-international-airport-via-expansion"
+          }
+        ]
+      },
+      "src_date": "2026-12-11",
+      "topic": "수상"
+    },
+    {
+      "kicker": "TRANSIT · 시카고",
+      "title": "좁은 부지에서 크게 짓는 법 — 시카고 레드·퍼플선 현대화 1단계 마무리, 레드선 연장 본격화",
+      "image": "https://www.enr.com/ext/resources/2026/12/16/ctatracks.webp?t=1797516035",
+      "image_label": "ENR",
+      "body": [
+        "시카고교통공사(CTA)의 레드·퍼플선 현대화 1단계(**21억 달러**)가 마무리 단계에 들어섰고, 약 **57억 달러** 규모 레드선 연장 사업이 속도를 내고 있다. 1단계는 월시·플루어 합작 설계·시공으로, 스탠텍이 설계를 이끌었다.",
+        "약 **1마일**의 고가 선로를 프리캐스트 세그먼트 **1,555개**로 다시 지었고, 로런스·아가일·버윈·브린마 4개 역을 접근성 기준에 맞춰 재건했다. 벨몬트역 북쪽에는 약 **1,800피트** 우회 고가 교차 구조도 놓았다.",
+        "레드선 연장은 월시·뱅시 합작이 **29억 달러** 시공 계약을 맡아 4월에 착수했으며 2030년 완공 예정이다. 하루 4만 통행을 소화할 전망이다."
+      ],
+      "source": {
+        "outlet": "ENR",
+        "links": [
+          {
+            "text": "Chicago Transit Authority Builds Big in Tight Spaces for Red-Purple Line Modernization",
+            "url": "https://www.enr.com/articles/64552-chicago-transit-authority-builds-big-in-tight-spaces-for-red-purple-line-modernization"
+          }
+        ]
+      },
+      "src_date": "2026-12-16",
+      "topic": "프로젝트"
+    }
+  ],
+  "intl_grid": [
+    {
+      "kicker": "EDUCATION · 케이프타운",
+      "title": "아이들이 그린 도서관 — 더 마크의 '드림 라이브러리'",
+      "image": "https://www.designboom.com/wp-content/uploads/2026/12/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school-designboom-1800.jpg",
+      "image_label": "DESIGNBOOM",
+      "body": [
+        "케이프타운 솔트리버의 드라이든 스트리트 초등학교에 **70㎡** 도서관이 들어섰다. 학생들과 **4개월**간 공동 설계를 거쳐 숙제 형식의 그림과 제안을 건물의 기능·독서 공간·공유 마당에 반영했다.",
+        "벽돌 타워와 콘크리트 캐노피, 곡면 유리 입면, 유리블록 벽, 노란 천창으로 구성된다."
+      ],
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "The MAAK builds library in Cape Town",
+            "url": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school/"
+          }
+        ]
+      },
+      "src_date": "2026-12-16",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "HOUSING · 교토",
+      "title": "곡선 목재 벽과 천 커튼으로 나눈 교토 '스기 하우스'",
+      "image": "https://www.designboom.com/wp-content/uploads/2026/12/kyoto-sugi-house-ujizono-architects-pitched-roof-timber-partition-residence-designboom-1800-1.jpg",
+      "image_label": "DESIGNBOOM",
+      "body": [
+        "우지조노 아키텍츠가 건축면적 **48.08㎡**, 연면적 **94.87㎡**의 경사지붕 주택을 삼나무 널로 감쌌다. 바닥 높이 차, 층간 개구부, 중앙의 곡선 목재 벽이 칸막이 대신 생활 영역을 나눈다.",
+        "문 대신 천 커튼을 쓰고, 높은 고측창으로 빛은 들이되 이웃의 시선은 막았다."
+      ],
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "Ujizono architects uses curved timber partition and fabric curtains to zone Kyoto residence",
+            "url": "https://www.designboom.com/architecture/ujizono-architects-curved-timber-partition-fabric-curtains-kyoto-residence-sugi-house/"
+          }
+        ]
+      },
+      "src_date": "2026-12-16",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "CAFÉ · 청두",
+      "title": "거울 마감 스테인리스와 곡면 유리 — LZA의 '루너 커피'",
+      "image": "https://www.designboom.com/wp-content/uploads/2026/12/luner-coffee-lza-curved-glazing-mirrors-steel-interior-lake-china-designboom-1800-1.jpg",
+      "image_label": "DESIGNBOOM",
+      "body": [
+        "청두 루센레이크 생태도시의 섬에 있는 **208㎡** 카페다. LZA는 연속 곡면 유리와 하늘이 열린 중정으로 내부와 호숫가 숲의 경계를 줄였다.",
+        "구조 기둥과 곡선 카운터에 거울 연마·무광·타공 스테인리스를 쓰고 철사에 매단 원형 거울을 더했다."
+      ],
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "Mirror-polished stainless steel and curved glazing merge Chengdu café by LZA",
+            "url": "https://www.designboom.com/architecture/mirror-polished-stainless-steel-curved-glazing-chengdu-cafe-lza-lakeside-foliage-luner-coffee/"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "PUBLIC SPACE · 브르노",
+      "title": "붉고 흰 커튼이 나눈 16개의 열린 방 — 브르노 크리스마스 마켓",
+      "image": "https://www.designboom.com/wp-content/uploads/2026/12/peer-collective-katerina-seda-brno-christmas-festival-bad-habits-designboom-1800-1.jpg",
+      "image_label": "DESIGNBOOM",
+      "body": [
+        "페어 컬렉티브가 브르노 로멘스케 광장 **2,202㎡**에 철골·목재 가판과 붉은·흰 커튼으로 **16개**의 열린 방을 만들었다. 12월 1~31일 열리는 알코올 프리 마켓이다.",
+        "흰 커튼은 밤에 영사막이 되고, 단차 없는 동선을 갖췄다."
+      ],
+      "source": {
+        "outlet": "designboom",
+        "links": [
+          {
+            "text": "Red-and-white curtains frame steel-and-timber stalls for Christmas market in Brno",
+            "url": "https://www.designboom.com/architecture/red-white-curtains-steel-timber-stalls-open-air-rooms-christmas-market-brno-peer-collective-katerina-seda/"
+          }
+        ]
+      },
+      "src_date": "2026-12-17",
+      "topic": "도시재생"
+    }
+  ],
+  "korea": [
+    {
+      "kicker": "재건축 · 서울 강남",
+      "title": "압구정3구역, 통합심의 조건부 의결 — 지상 65층 5,229가구, 한강변 경관 주문",
+      "body": [
+        "서울시는 **12월 17일** 제25차 정비사업 통합심의위원회에서 압구정3구역(강남구 압구정동 369-1 일대)의 건축·경관·교육·교통·소방·재해·환경·공원 **8개 분야** 심의안을 조건부 의결했다.",
+        "계획은 지하 7층~지상 **65층**, 총 **5,229가구**(공공주택 608가구 포함)로 기존 3,934가구보다 1,295가구 늘어난다. 한강변 경관을 고려하라는 조건이 붙었고, 이제 사업시행인가 등 후속 절차를 밟을 수 있다."
+      ],
+      "source": {
+        "outlet": "아유경제",
+        "links": [
+          {
+            "text": "압구정3구역 재건축, 이달 통합 심의 통과",
+            "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100353"
+          }
+        ]
+      },
+      "src_date": "2026-12-18",
+      "topic": "도시재생"
+    },
+    {
+      "kicker": "재건축 · 서울 양천",
+      "title": "목동8·10단지, 통합심의 통과 — 6,095가구, 목동 14개 단지 중 8곳째",
+      "body": [
+        "양천구 신정동 목동8단지는 최고 **49층**, 15개 동 **1,847가구**, 10단지는 최고 38층, **4,248가구**로 합쳐 **6,095가구**를 공급한다. 용적률은 각각 299.88%, 299.96%다.",
+        "12월 17일 통합심의위가 건축·경관·교육·교통·재해·환경·공원 7개 분야를 조건부 의결했다. 목동 재건축 14개 단지 중 통합심의를 통과한 곳은 8곳이 됐다."
+      ],
+      "source": {
+        "outlet": "아유경제",
+        "links": [
+          {
+            "text": "목동8·10단지 재건축, 이달 통합 심의 통과",
+            "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100356"
+          }
+        ]
+      },
+      "src_date": "2026-12-18",
+      "topic": "도시재생"
+    },
+    {
+      "kicker": "재개발 · 서울 동대문",
+      "title": "신이문역세권 재개발, 지상 43층 1,179가구 — 공원 인지성 보완 조건",
+      "body": [
+        "동대문구 이문동 168-1 일대(**3만 9,915㎡**)에 지하 4층~지상 **43층**, 7개 동 **1,179가구**가 들어선다. 장기전세 240가구와 재개발 의무임대 106가구를 포함하며 건폐율 33.33%, 용적률 449.01%다.",
+        "12월 17일 통합심의위가 7개 분야를 조건부 의결하면서 공원의 인지성을 높이도록 보완을 요청했다."
+      ],
+      "source": {
+        "outlet": "아유경제",
+        "links": [
+          {
+            "text": "신이문역세권 재개발, 지상 43층 공동주택 1179가구 단지 조성",
+            "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100357"
+          }
+        ]
+      },
+      "src_date": "2026-12-18",
+      "topic": "도시재생"
+    },
+    {
+      "kicker": "공공재건축 · 광진",
+      "title": "LH 공공재건축 첫 사업시행인가 — 중곡아파트 348가구, 신청 78일 만에",
+      "body": [
+        "광진구 중곡동 중곡아파트(1976년 준공)가 LH 공공재건축 중 처음으로 사업시행인가를 받았다. 지하 3층~지상 **25층**, 5개 동 **348가구**(분양 320·공공임대 28)이며 용적률 296.9%다.",
+        "2026년 9월 신청 후 **78일** 만인 12월 16일 인가됐다. 용도지역을 제3종일반주거로 올려 용적률 상한을 250%에서 300%로 높인 것이 사업성 개선의 핵심이다. 2028년 착공이 목표다."
+      ],
+      "source": {
+        "outlet": "아유경제",
+        "links": [
+          {
+            "text": "LH, 중곡아파트 공공재건축 첫 사업시행인가",
+            "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100361"
+          }
+        ]
+      },
+      "src_date": "2026-12-18",
+      "topic": "도시재생"
+    },
+    {
+      "kicker": "주거 · 마을정비형 공공주택",
+      "title": "LH, 영천·정선 등 5곳 마을정비형 공공주택 404가구 착공 — 지자체가 사업비 36% 부담",
+      "body": [
+        "정선여량 40, 정선임계 70, 장수 130, 영천 104, 함양안의 60가구 등 **5곳 404가구**가 12월 착공했다. 총사업비는 약 **1,426억 원**이며, 공사비 상승과 소규모 부지 사업성 문제로 지자체가 **520억 원**(약 36%)을 지원한다.",
+        "올해 설계에는 같은 층 욕실 배관을 적용하고 바닥 슬래브를 **250mm**로 두껍게 해 층간소음을 줄였다."
+      ],
+      "source": {
+        "outlet": "아유경제",
+        "links": [
+          {
+            "text": "LH, 영천ㆍ정선 등 5곳에 마을정비형 공공주택 404가구 착공",
+            "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100360"
+          }
+        ]
+      },
+      "src_date": "2026-12-18",
+      "topic": "도시재생"
+    },
+    {
+      "kicker": "공모 · 전시",
+      "title": "2027 제6회 서울도시건축비엔날레 전시 공모, 사전 알림 신청 시작",
+      "body": [
+        "한국건축가협회가 **12월 14일** 2027 제6회 서울도시건축비엔날레 전시 공모의 사전 알림 신청을 안내했다. 주제와 일정 등 세부 내용은 공고 포스터 이미지와 신청 양식 링크로 제공되며, 신청하면 공모 개시 소식을 받을 수 있다."
+      ],
+      "source": {
+        "outlet": "한국건축가협회",
+        "links": [
+          {
+            "text": "2027 제6회 서울도시건축비엔날레 전시 공모 사전 알림 신청 안내",
+            "url": "https://www.kia.or.kr/news/notice.php?ptype=view&idx=20905"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "지역 · 제주",
+      "title": "2026 제주건축대전 '소멸의 경계' — 12월 21~30일, 시상식·전시 개막",
+      "image": "https://www.kia.or.kr/admin/data/webedit/2612/20261218150554_thvnbolb.jpg",
+      "image_label": "한국건축가협회",
+      "body": [
+        "한국건축가협회 제주건축가회와 제주건축대전위원회가 주최하는 행사로, 주제는 **잠재적 소멸에 대응하는 건축적 제안**이다. **12월 21일** 14:30 초청강연, 16:00 시상식·전시 오프닝이 제주도 소통협력센터에서 열린다.",
+        "일반공모전과 회원전, 아카이브 전시, 청소년건축학교 작품전, 제주다운건축상 등이 12월 30일까지 이어진다."
+      ],
+      "source": {
+        "outlet": "한국건축가협회",
+        "links": [
+          {
+            "text": "2026 제주건축대전_소멸의 경계",
+            "url": "https://www.kia.or.kr/news/notice.php?ptype=view&idx=20907"
+          }
+        ]
+      },
+      "src_date": "2026-12-18",
+      "topic": "수상"
+    },
+    {
+      "kicker": "트렌드 · 2027",
+      "title": "2027년 건축 트렌드 키워드 5 — 적응적 재사용·순환 건축·기후 적응",
+      "body": [
+        "디자인프레스가 꼽은 키워드는 **적응적 재사용, 순환 건축, 기후 적응형 건축, 감각적 건축, 공간의 가변성과 사용자 주도 설계**다. AI 이미지가 퍼질수록 질감·빛·소리 같은 신체적 경험이 중요해진다고 짚었다."
+      ],
+      "source": {
+        "outlet": "디자인프레스",
+        "links": [
+          {
+            "text": "2027년 건축 트렌드를 읽는 키워드 5",
+            "url": "https://design.co.kr/article/185286/"
+          }
+        ]
+      },
+      "src_date": "2026-12-18",
+      "topic": "프로젝트"
+    }
+  ],
+  "briefs": [
+    {
+      "title": "설계공모 · 코펜하겐 '스몰 뮤지엄 파빌리온'",
+      "body": "건축면적 **150㎡** 이하 소형 박물관. 전 세계 건축가·학생 참가 가능, 등록 2027.1.20, 접수 **2027.1.30**. 참가비 $29~69.",
+      "source": {
+        "outlet": "Bustler",
+        "links": [
+          {
+            "text": "Small Museum Pavilion, Copenhagen",
+            "url": "https://bustler.net/competitions/latest/10672/small-museum-pavilion-copenhagen-denmark-architecture-competition"
+          }
+        ]
+      },
+      "src_date": "2026-12-20",
+      "topic": "설계공모"
+    },
+    {
+      "title": "AR 하우스 우수상 — 태국 매온 '예술가의 집'",
+      "body": "에카르 아키텍츠 설립자가 조각가 아버지를 위해 옛집의 잔해로 지은 집·작업실.",
+      "source": {
+        "outlet": "Architectural Review",
+        "links": [
+          {
+            "text": "Artist's house in Mae On, Thailand by Ekar Architects",
+            "url": "https://www.architectural-review.com/buildings/artists-house-in-mae-on-thailand-by-ekar-architects"
+          }
+        ]
+      },
+      "src_date": "2026-12-14",
+      "topic": "수상"
+    },
+    {
+      "title": "ArchDaily — 폭염·홍수·가뭄·산불에 대응한 2026 프로젝트 16선",
+      "body": "인도 스플릿스케이프 레지던스, 뉴올리언스 골드링 월든버그 리버프런트 파크 등 기후 위협별로 분류.",
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "A Year of Climate Extremes: Designing for Resilience in 2026",
+            "url": "https://www.archdaily.com/1190258/a-year-of-climate-extremes-designing-for-resilience-in-2026"
+          }
+        ]
+      },
+      "src_date": "2026-12-20",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "미 I-64 낙석으로 고속도로 폐쇄 — 버지니아 DOT 재개통 추진",
+      "body": "버지니아 교통국이 낙석으로 막힌 주요 고속도로의 재개통을 서두르고 있다.",
+      "source": {
+        "outlet": "ENR",
+        "links": [
+          {
+            "text": "Virginia DOT Works to Reopen I-64 After Rockslide Closes Key Highway",
+            "url": "https://www.enr.com/articles/64562-virginia-dot-works-to-reopen-i-64-after-rockslide-closes-key-highway"
+          }
+        ]
+      },
+      "topic": "재난유산"
+    },
+    {
+      "title": "미 교통부, 3D 항공 지도 데이터셋 공개 — 디지털 트윈 활용",
+      "body": "MIT 링컨연구소의 공개 3D 항공 지도 데이터셋으로 교통 디지털 트윈 구축을 지원한다.",
+      "source": {
+        "outlet": "ENR",
+        "links": [
+          {
+            "text": "USDOT Releases Massive 3D Mapping Dataset",
+            "url": "https://www.enr.com/articles/64570-us-dot-releases-massive-3d-mapping-dataset-to-advance-transportation-digital-twins"
+          }
+        ]
+      },
+      "topic": "프로젝트"
+    },
+    {
+      "title": "남부 캘리포니아 5억 2,400만 달러 프리웨이 플라이오버 착공",
+      "body": "통행료 차로 연결로 사업이며 야생동물 이동통로가 포함된다.",
+      "source": {
+        "outlet": "ENR",
+        "links": [
+          {
+            "text": "Work Starts on $524M Southern California Freeway Flyover",
+            "url": "https://www.enr.com/articles/64569-work-starts-on-524m-southern-california-freeway-flyover"
+          }
+        ]
+      },
+      "topic": "프로젝트"
+    }
+  ],
+  "cardnews": [
+    {
+      "slug": "ar-house-2026-dublin",
+      "tag": "AWARDS",
+      "title": "AR 하우스 2026, 더블린 정원 스튜디오",
+      "ref": {
+        "section": "top"
+      },
+      "bg": 0,
+      "photo_query": "dublin georgian house garden",
+      "slides": [
+        {
+          "heading": "뒤뜰에 지은\n작업실",
+          "body": "AR 하우스 2026 최우수상, 오도넬+투오미의 정원 스튜디오"
+        },
+        {
+          "heading": "WHAT",
+          "body": "더블린 후기 조지안 양식 자택 뒤뜰에 지은 작은 작업 공간. 코로나19 시기의 재택 근무 변화에서 출발했다."
+        },
+        {
+          "heading": "JURY",
+          "body": "심사위원단은 \"숙련, 일관성, 정밀함\"을 꼽았다. 데즈카 다카하루 등 3인이 심사했다."
+        },
+        {
+          "heading": "RUNNER-UP",
+          "body": "우수상은 태국 매온의 예술가의 집. 옛집의 잔해로 조각가 아버지의 집·작업실을 지었다."
+        },
+        {
+          "heading": "SHORTLIST",
+          "body": "이탈리아·멕시코·호주·영국의 4개 주택이 최종 후보에 올랐고, 모두 비평가가 현장을 찾았다."
+        }
+      ]
+    },
+    {
+      "slug": "velana-airport-enr",
+      "tag": "AIRPORT",
+      "title": "산호섬 위의 LEED 골드 터미널",
+      "ref": {
+        "section": "intl_feature",
+        "index": 0
+      },
+      "bg": 1,
+      "photo_query": "maldives airport seaplane",
+      "slides": [
+        {
+          "heading": "산호섬 위의\n공항",
+          "body": "몰디브 벨라나공항 확장, ENR 올해의 프로젝트"
+        },
+        {
+          "heading": "SCALE",
+          "body": "터미널 길이 520m, 폭 86m. 탑승교 12기, 연 800만 명을 처리한다."
+        },
+        {
+          "heading": "FACADE",
+          "body": "파도 모양 UHPC 차양 격자와 이슬람 문양 프릿 유리. 일사 취득을 약 28% 줄였다."
+        },
+        {
+          "heading": "GREEN",
+          "body": "몰디브 최초의 대형 교통 건축 LEED 골드. 에너지 사용은 비슷한 터미널보다 약 25% 낮다."
+        },
+        {
+          "heading": "CHALLENGE",
+          "body": "9개월 중단과 16개월 기성 미지급 속에서도 활주로 옆에서 공항 운영을 멈추지 않았다."
+        }
+      ]
+    },
+    {
+      "slug": "apgujeong3-65f",
+      "tag": "REDEVELOPMENT",
+      "title": "압구정3구역, 65층 5,229가구",
+      "ref": {
+        "section": "korea",
+        "index": 0
+      },
+      "bg": 2,
+      "photo_query": "seoul han river apartments",
+      "slides": [
+        {
+          "heading": "한강변\n65층",
+          "body": "압구정3구역 재건축, 통합심의 조건부 의결"
+        },
+        {
+          "heading": "REVIEW",
+          "body": "12월 17일 제25차 통합심의위가 건축·경관·교통 등 8개 분야를 한꺼번에 심의했다."
+        },
+        {
+          "heading": "SCALE",
+          "body": "지하 7층~지상 65층, 5,229가구. 기존보다 1,295가구 늘고 공공주택은 608가구다."
+        },
+        {
+          "heading": "CONDITION",
+          "body": "한강변 경관을 고려하라는 조건이 붙었다. 이제 사업시행인가 등 후속 절차로 넘어간다."
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "total": 22,
+    "intl": 14,
+    "kr": 8
+  }
+}
