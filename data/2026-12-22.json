@@ -1,0 +1,648 @@
+{
+  "vol": "VOL.01  NO.127",
+  "editor": "HUEY",
+  "counts": {
+    "total": 24,
+    "intl": 11,
+    "kr": 13
+  },
+  "outlets": [
+    "서울경제",
+    "정책브리핑",
+    "기계설비신문",
+    "대한전문건설신문",
+    "이투데이",
+    "대한경제",
+    "주택폴리오",
+    "건축공간연구원",
+    "Architectural Record",
+    "Dezeen",
+    "ArchDaily",
+    "ENR",
+    "Construction Dive",
+    "Bustler",
+    "Buildner",
+    "pv magazine"
+  ],
+  "teasers": [
+    {
+      "title": "제물포역 도심복합 첫 착공",
+      "desc": "2021년 제도 도입 후 처음, 3,497가구",
+      "label": "HOUSING"
+    },
+    {
+      "title": "춤토르의 바이엘러 3동",
+      "desc": "10년 만에 완성한 재단 확장",
+      "label": "MUSEUM"
+    },
+    {
+      "title": "댄 록힐, 토파즈 메달",
+      "desc": "설계·시공 교육 Studio 804",
+      "label": "AWARDS"
+    },
+    {
+      "title": "인제 체육관 설계공모",
+      "desc": "설계비 7억2,400만 원, 28일까지 등록",
+      "label": "CALL"
+    }
+  ],
+  "cardnews": [
+    {
+      "slug": "gtx-samseong-column-retrofit",
+      "tag": "SAFETY",
+      "title": "GTX 삼성역 기둥 80본, 철거 없이 보강",
+      "ref": {
+        "section": "top"
+      },
+      "bg": 0,
+      "photo_query": "reinforced concrete column rebar construction",
+      "slides": [
+        {
+          "heading": "GTX 삼성역\n기둥 80본 보강",
+          "body": "철거 대신 강판과 모르타르를 덧댄다"
+        },
+        {
+          "heading": "범위",
+          "body": "3차원 구조해석에서 강도 미달은 8본이었지만, 불확실성을 감안해 지하 5층 기둥 80본 전체를 보강한다."
+        },
+        {
+          "heading": "원인",
+          "body": "1:80 도면에서 철근 2본이 한 점으로 표현됐고 다발철근 표기는 불충분했다. 시공상세도는 없었고 검측은 형식에 그쳤다."
+        },
+        {
+          "heading": "일정",
+          "body": "2027년 1월 시험시공, 4월 보강 완료. 상반기 중 열차 무정차 통과가 목표다."
+        },
+        {
+          "heading": "추가 조치",
+          "body": "기둥 59본은 피복두께가 부족해 내화도료·뿜칠을 적용한다. 안전 위험요인 223건도 시정한다."
+        }
+      ]
+    },
+    {
+      "slug": "gseed-2027-overhaul",
+      "tag": "REGULATION",
+      "title": "녹색건축 인증기준, 하나로 합친다",
+      "ref": {
+        "section": "side"
+      },
+      "bg": 1,
+      "photo_query": "green building facade plants architecture",
+      "slides": [
+        {
+          "heading": "녹색건축 인증\n전면 개편",
+          "body": "2027년 7월 1일 시행"
+        },
+        {
+          "heading": "통합",
+          "body": "용도별 7개 별표가 별표 1 하나로 합쳐진다. 신축·기존·리모델링을 평가한다."
+        },
+        {
+          "heading": "폐지",
+          "body": "필수항목 의무가 사라지고, 복합건축물의 바닥면적 가중평균도 없어진다."
+        },
+        {
+          "heading": "탄소",
+          "body": "내재 환경영향 평가 8점, 친환경 자재 8점, 저탄소 자재 3점, 시공현장 탄소저감 1점이 배정됐다."
+        },
+        {
+          "heading": "경과 규정",
+          "body": "2027년 12월 31일까지 건축허가 등을 신청하면, 유리한 경우 종전 규정을 요청할 수 있다."
+        }
+      ]
+    },
+    {
+      "slug": "zumthor-beyeler-trio",
+      "tag": "PROJECT",
+      "title": "춤토르가 바이엘러 재단에 더한 3동",
+      "ref": {
+        "section": "intl_feature",
+        "index": 0
+      },
+      "bg": 2,
+      "photo_query": "minimalist concrete museum gallery",
+      "slides": [
+        {
+          "heading": "춤토르의\n새 건물 3동",
+          "body": "스위스 바이엘러 재단, 10년 만의 확장"
+        },
+        {
+          "heading": "WHERE",
+          "body": "바젤 인근 리엔. 렌초 피아노가 1997년에 지은 본관을 확장했다."
+        },
+        {
+          "heading": "WHAT",
+          "body": "층고 높은 갤러리 3개를 둔 뮤지엄, 4층 사무동, 단층 강당이 들어섰다."
+        },
+        {
+          "heading": "SITE",
+          "body": "1823년 조성된 인접 영국식 정원을 사들였고, 100년 된 은행나무가 배치를 좌우했다."
+        }
+      ]
+    }
+  ],
+  "top": {
+    "kicker": "TOP STORY · 구조안전",
+    "lede": "GTX 삼성역 철근 누락, 기둥 80본 철거 없이 보강한다 — 무정차 통과는 내년 상반기 목표",
+    "lede_em": "기둥 80본 철거 없이 보강",
+    "image": "https://wimg.sedaily.com/news/cms/2026/12/21/ams.001.photo.202605211547208431725895_P1.jpg",
+    "image_label": "서울경제",
+    "caption": "GTX 삼성역 철근 누락 관련 자료사진 ⓒ 서울경제",
+    "body": [
+      "국토교통부와 행정안전부 등이 **12월 21일** GTX 삼성역 구간 철근 누락에 대한 정부합동점검 결과와 보강 방안을 공개했다. 점검단 **40명**이 **5월 21일부터 11월 20일까지** 조사했다. 결론은 지하 5층 **기둥 80본 전체**를 철거하지 않고 보강하는 것이다.",
+      "3차원 구조해석에서 강도가 모자란 것으로 나온 기둥은 **8본**이었지만, 불확실성을 감안해 보강 대상을 전체로 넓혔다. 공법은 기둥에 강판을 덧대고 고강도 모르타르를 결합하는 **'단면증대 합성보강'**이다. **2027년 1월** 시험시공을 거쳐 **4월** 보강을 마치고, **상반기** 중 열차의 무정차 통과를 시작하는 것이 목표다.",
+      "원인은 설계·시공·감리 전 과정의 절차 미이행으로 지목됐다. **1:80** 도면에서 철근 2본이 한 점으로 표현됐고 다발철근(**2-bundle**) 표기는 충분하지 않았으며, 시공상세도(Shop Drawing)는 작성되지 않았고 검측은 형식에 그쳤다.",
+      "점검에서는 1~4공구 **기둥 59본**의 피복두께 부족도 확인돼 내화도료나 뿜칠을 적용한다. 안전 위험요인 **223건**은 시정하고, 법령 위반에는 영업정지·벌점 처분을 요청한다. 설계 도서의 표기 방식과 시공상세도 작성 의무가 현장에서 실제로 지켜지는지가 과제로 남았다."
+    ],
+    "source": [
+      {
+        "outlet": "서울경제",
+        "links": [
+          {
+            "text": "GTX 삼성역 보강 방안 발표",
+            "url": "https://m.sedaily.com/article/20129262"
+          }
+        ]
+      },
+      {
+        "outlet": "정책브리핑",
+        "links": [
+          {
+            "text": "국토부 보도자료",
+            "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794754"
+          }
+        ]
+      }
+    ],
+    "src_date": "2026-12-21",
+    "topic": "제도규제"
+  },
+  "side": {
+    "label": "실무 직결 · 제도/규제",
+    "title": "녹색건축 인증기준 전면 개편 — 7개 용도별 기준을 하나로, 필수항목은 폐지",
+    "body": [
+      "국토교통부와 기후에너지환경부가 **12월 18일** 녹색건축(G-SEED) 인증 기준 일부개정안을 고시했다. 시행일은 **2027년 7월 1일**이다."
+    ],
+    "facts": [
+      "체계: 용도별 **7개 별표**를 별표 1 하나로 통합(신축·기존·리모델링 평가)",
+      "폐지: **필수항목** 의무, 복합건축물 바닥면적 가중평균",
+      "배점: 내재 환경영향 평가 **8점**, 친환경 자재 **8점**, 리모델링 에너지 성능개선 **10점**",
+      "신축 등급: 최우수 **80**·우수 **70**·우량 **60**·일반 **50점**",
+      "경과: **2027년 12월 31일**까지 건축허가 등 신청 시 유리하면 종전 규정 요청 가능"
+    ],
+    "body_after": [
+      "평가 분야는 탄소중립·자원활용, 생활공간·건강, 생태공간·그린인프라, 친환경 계획·관리의 **4개**다. 저탄소 자재(**3점**)와 시공현장 탄소저감(**1점**)도 평가에 들어가, 설계 초기의 자재 선정이 점수에 직접 반영된다."
+    ],
+    "source": [
+      {
+        "outlet": "기계설비신문",
+        "links": [
+          {
+            "text": "녹색건축 인증기준 개정",
+            "url": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53366"
+          }
+        ]
+      },
+      {
+        "outlet": "대한전문건설신문",
+        "links": [
+          {
+            "text": "등급 기준",
+            "url": "https://www.koscaj.com/news/articleView.html?idxno=328131"
+          }
+        ]
+      }
+    ],
+    "src_date": "2026-12-21",
+    "topic": "제도규제"
+  },
+  "intl_feature": [
+    {
+      "kicker": "문화시설 · 스위스",
+      "title": "페터 춤토르, 바이엘러 재단에 새 건물 3동 — 10년 만에 완성한 확장",
+      "image": "https://www.architecturalrecord.com/ext/resources/news/2026/%2ADecember/Foundation-Beyeler/05_Fondation-Beyeler_Ensemble_3255_Iwan-Baan.jpg",
+      "image_label": "ARCHITECTURAL RECORD",
+      "body": [
+        "스위스 바젤 인근 리엔의 바이엘러 재단이 **렌초 피아노**의 **1997년** 본관 곁에 **페터 춤토르**의 신축 3동을 더했다. 구상에서 올해 **9월** 개관까지 약 **10년**이 걸렸고, 아키텍추럴 레코드가 12월 18일 리뷰를 실었다. 춤토르는 SANAA, 에두아르두 소투 드 모라 등과 경쟁해 설계를 맡았다.",
+        "약 **1만6,000ft²**의 비스 뮤지엄에는 층고 높은 갤러리 **3개**가 들어섰고, **4층** 사무동과 단층 강당이 함께 지어졌다. **1823년** 조성된 인접 영국식 정원을 사들였으며, 수령 **100년**의 은행나무가 건물 배치를 좌우했다."
+      ],
+      "source": {
+        "outlet": "Architectural Record",
+        "links": [
+          {
+            "text": "Zumthor trio at Beyeler",
+            "url": "https://www.architecturalrecord.com/articles/18594-peter-zumthor-completes-a-trio-of-new-buildings-at-switzerlands-beyeler-foundation"
+          }
+        ]
+      },
+      "src_date": "2026-12-18",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "스포츠 · 사우디아라비아",
+      "title": "파퓰러스, 사우디 월드컵 첫 신축 경기장 — 4만7,000석 '아람코 스타디움'",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup-hero_dezeen_2364_col_0-1536x864.jpg",
+      "image_label": "DEZEEN",
+      "body": [
+        "파퓰러스가 설계한 알코바르의 **4만7,000석** 아람코 스타디움이 공개됐다. **2034년** 월드컵을 위한 첫 신축 경기장으로, 파도와 소용돌이를 모티프로 **16개** 외피 구획이 나선형으로 겹친다.",
+        "알카드시아의 홈구장으로 **12월 11일** 관중을 제한한 첫 경기를 치렀고 **1월** 공식 개장한다. 전체 개발면적은 **80만㎡**다. 한편 **2025년 3월** 공사 중 파키스탄인 작업반장이 숨지면서 이주노동자 처우 문제가 보도된 바 있다."
+      ],
+      "source": {
+        "outlet": "Dezeen",
+        "links": [
+          {
+            "text": "Aramco Stadium",
+            "url": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "프로젝트"
+    }
+  ],
+  "intl_grid": [
+    {
+      "kicker": "박물관 · 인도",
+      "title": "SJK 아키텍츠의 자이나교 유산 박물관",
+      "image": "https://www.architecturalrecord.com/ext/resources/news/2026/%2ADecember/Jain%20Heritage%20Museum/SJK-Architects_Samrat-Samprati-Museum-of-Jain-Heritage_Photography-by-Niveditaa-Gupta_02.jpg",
+      "image_label": "ARCHITECTURAL RECORD",
+      "body": [
+        "뭄바이의 SJK 아키텍츠가 아마다바드 인근 코바에 **3층**, 연면적 **9만5,000ft²**의 박물관을 완성했다. 약 **60마일** 떨어진 채석장의 백색 대리석을 CNC로 가공했고, **2에이커** 대지의 기존 수목 **21그루**와 함께 배치했다."
+      ],
+      "source": {
+        "outlet": "Architectural Record",
+        "links": [
+          {
+            "text": "Museum of Jain Heritage",
+            "url": "https://www.architecturalrecord.com/articles/18600-an-ancient-faith-finds-a-new-form-in-sjk-architects-museum-of-jain-heritage"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "교육 · 우간다",
+      "title": "보첼리 재단의 우간다 학교 1단계",
+      "image": "https://images.adsttc.com/media/images/6b28/e7e9/5068/a63b/4bff/2d37/large_jpg/alvisi-kirimoto-and-perkins-and-will-design-first-phase-of-abf-african-soup-school-in-uganda_3.jpg",
+      "image_label": "ARCHDAILY",
+      "body": [
+        "알비시 키리모토와 퍼킨스앤윌이 우간다 동부 나무툼바에 학교를 설계했다. 대지 **2,500㎡** 중 1단계는 **850㎡**로 **2027년 4월** 준공 예정이며, 원형 지붕의 공공공간과 응급 클리닉을 갖춘다. 인력의 절반 이상은 인근 마을에서 온다."
+      ],
+      "source": {
+        "outlet": "ArchDaily",
+        "links": [
+          {
+            "text": "ABF African SOUP School",
+            "url": "https://www.archdaily.com/1190616/alvisi-kirimoto-and-perkins-and-will-design-first-phase-of-abf-african-soup-school-in-uganda"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "목구조 · 미국",
+      "title": "애틀랜타 교외, 이중곡면 글루램 야외음악당",
+      "image": "https://www.architecturalrecord.com/ext/resources/news/2026/%2ANovember/Bandshell/AssemblyBandshell_011_ScottChester.jpg",
+      "image_label": "ARCHITECTURAL RECORD",
+      "body": [
+        "스미스 달리아 아키텍츠와 스트럭처크래프트가 도라빌의 옛 GM 조립공장 부지에 야외음악당을 지었다. **6조각**의 이중곡면 글루램 링빔을 프리캐스트 콘크리트 앵커 **2개**가 받치고, 합판 2겹 위에 스테인리스 싱글을 얹었다."
+      ],
+      "source": {
+        "outlet": "Architectural Record",
+        "links": [
+          {
+            "text": "The Assembly Bandshell",
+            "url": "https://www.architecturalrecord.com/articles/18565-the-assembly-bandshell-in-suburban-atlanta-pushes-the-limits-of-timber-engineering"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "인프라 사고 · 뉴욕",
+      "title": "브루클린 대형 싱크홀 — 주민 대피·지하철 중단",
+      "image": "https://www.enr.com/ext/resources/2026/WEB_Brooklyn-Sinkhole.webp?t=1797861640",
+      "image_label": "ENR",
+      "body": [
+        "선셋파크 4번가와 49번가 부근에서 **1890년** 매설된 **20인치** 상수관이 파열돼 대형 싱크홀이 생겼다. **4개** 건물의 약 **30명**이 대피하고 약 10개 건물이 단수됐으며, MTA는 진동 영향을 막기 위해 일대 지하철 운행을 멈췄다."
+      ],
+      "source": {
+        "outlet": "ENR",
+        "links": [
+          {
+            "text": "Brooklyn sinkhole",
+            "url": "https://www.enr.com/articles/64573-massive-brooklyn-sinkhole-forces-building-evacuations-transit-delays"
+          }
+        ]
+      },
+      "src_date": "2026-12-18",
+      "topic": "재난유산"
+    }
+  ],
+  "korea": [
+    {
+      "kicker": "주택정책",
+      "title": "1기 신도시, 내년 9만9,000가구까지 특별정비구역 지정 가능",
+      "image": "https://img.etoday.co.kr/pto_db/2026/11/20261101110521_2410279_1000_750.jpg",
+      "image_label": "이투데이",
+      "body": [
+        "국토부가 **12월 21일** 주택수급협의체에서 **2027년** 지정 가능 물량을 **9만9,017가구**로 확정했다. 기본계획의 **2만2,486가구**보다 **7만6,531가구** 많다.",
+        "일산 **3만1,012**, 중동 **2만3,568**, 분당 **1만5,420**, 산본 **1만5,255**, 평촌 **1만3,762가구**로, 이주 여력 등을 감안해 산정했다."
+      ],
+      "source": [
+        {
+          "outlet": "이투데이",
+          "links": [
+            {
+              "text": "특별정비구역 지정 물량",
+              "url": "https://www.etoday.co.kr/news/view/2663254"
+            }
+          ]
+        },
+        {
+          "outlet": "대한전문건설신문",
+          "links": [
+            {
+              "text": "신도시별 물량",
+              "url": "https://www.koscaj.com/news/articleView.html?idxno=328136"
+            }
+          ]
+        }
+      ],
+      "src_date": "2026-12-21",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "도심복합 · 인천",
+      "title": "도심 공공주택 복합사업 첫 착공 — 제물포역 3,497가구",
+      "image": "https://img.etoday.co.kr/pto_db/2026/12/20261218173904_2435995_904_572.png",
+      "image_label": "이투데이",
+      "body": [
+        "**2021년** 제도 도입 이후 처음으로 도심 공공주택 복합사업이 착공했다. 미추홀구 도화동 약 **9만9,000㎡**에 **3,497가구**와 상업·편의시설을 짓는다.",
+        "DL이앤씨·현대건설 컨소시엄이 참여하며 **2031년 말** 준공, **2032년** 입주가 목표다. 설계·시공 통합공모로 사업기간을 **5개월 이상** 줄였다."
+      ],
+      "source": {
+        "outlet": "이투데이",
+        "links": [
+          {
+            "text": "제물포역 첫 착공",
+            "url": "https://www.etoday.co.kr/news/view/2662873"
+          }
+        ]
+      },
+      "src_date": "2026-12-20",
+      "topic": "도시재생"
+    },
+    {
+      "kicker": "당선작 · 서울",
+      "title": "용산전자상가 400대 공영주차장, 'IN BETWEEN' 당선",
+      "image": "https://image.dnews.co.kr/photo/photo/2026/12/20/202612201104389040048-2-714696.png",
+      "image_label": "대한경제",
+      "body": [
+        "용산전자상가 특별계획구역8의 기부채납 공영주차장 설계에서 탈건축사사무소의 **'IN BETWEEN: 기계의 질서에서 사람의 공간으로'**가 당선됐다. **64개 팀**이 참여해 2단계 심사를 거쳤다.",
+        "총사업비 약 **630억 원**, 연면적 **2만847㎡**로 회전형 경사로를 따라 10개 층 주차공간을 구성한다. **2027년** 착공해 **2031년** 준공이 목표다."
+      ],
+      "source": [
+        {
+          "outlet": "대한전문건설신문",
+          "links": [
+            {
+              "text": "당선작 발표",
+              "url": "https://www.koscaj.com/news/articleView.html?idxno=328127"
+            }
+          ]
+        },
+        {
+          "outlet": "대한경제",
+          "links": [
+            {
+              "text": "당선작 이미지",
+              "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201104389040048"
+            }
+          ]
+        }
+      ],
+      "src_date": "2026-12-20",
+      "topic": "수상"
+    },
+    {
+      "kicker": "도시설계",
+      "title": "LH, 3기 신도시에 '도시조명계획' 절차 신설",
+      "body": [
+        "LH가 야간경관계획의 일부였던 조명을 독립된 **도시조명계획** 절차로 분리했다. 남양주왕숙1·2, 하남교산 등 수도권 3기 신도시 **6개 지구**가 대상이다.",
+        "보행자 중심의 조도 기준을 두고 수변·녹지는 시간대별로 밝기를 조절하며, 개발계획 단계의 기준을 설계·공사까지 일관되게 적용한다."
+      ],
+      "source": {
+        "outlet": "대한전문건설신문",
+        "links": [
+          {
+            "text": "도시조명계획 신설",
+            "url": "https://www.koscaj.com/news/articleView.html?idxno=328123"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "프로젝트"
+    },
+    {
+      "kicker": "모듈러",
+      "title": "\"모듈러주택 확대하려면 금융부터\" — 건산연, 담보·대출 개선 제언",
+      "body": [
+        "한국건설산업연구원은 설치 전 모듈이 담보로 인정받기 어렵다고 짚었다. 인용된 미국 NREL 조사에서 착공 **4개월**까지의 누적 투입비는 모듈러 **62.6%**, 현장시공 **8.5%**였다.",
+        "정부는 **2027~2030년** 모듈러 공공주택 발주를 **2만 가구**로 늘릴 계획이다. 보고서는 담보 범위 확대와 전용 대출보증, 감정평가 기준 마련을 제안했다."
+      ],
+      "source": {
+        "outlet": "대한전문건설신문",
+        "links": [
+          {
+            "text": "모듈러 금융 제언",
+            "url": "https://www.koscaj.com/news/articleView.html?idxno=328101"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "제도규제"
+    },
+    {
+      "kicker": "설계공모 · 경북 청도",
+      "title": "화양동락원 건립 제안공모 — 한옥풍 마을 거점 791㎡",
+      "image": "https://assets.jootek.com/storage/design-public-contest/representative-images/19493/12111/5c282867322830981aaba5b54ba1519796e6c143f64555750d3b8c5ee833a8e6.jpg",
+      "image_label": "주택폴리오",
+      "body": [
+        "청도군이 화양읍 서상리에 지상 1층 2개 동, 연면적 **791㎡**의 마을 거점을 짓는다. 문화재보호구역·역사문화환경보존지역이며 공사비 **46.7억 원**, 설계비 **3억5,600만 원**이다.",
+        "참가등록은 **12월 28일 14시**, 작품접수는 **2027년 1월 18일**, 결과 발표는 **2월 1일**이다."
+      ],
+      "source": {
+        "outlet": "주택폴리오",
+        "links": [
+          {
+            "text": "화양동락원 제안공모",
+            "url": "https://jootek.com/folio/contests/19493"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "설계공모"
+    },
+    {
+      "kicker": "설계공모 · 강원 인제",
+      "title": "인제 하늘내린 체육관 일반설계공모 — 설계비 7억2,400만 원",
+      "image": "https://assets.jootek.com/storage/design-public-contest/representative-images/19494/12130/ebf3f6c02cfbe8718557cf06ff6035e4abc4f1429600c0284f1ea9f5bd1d98f4.jpg",
+      "image_label": "주택폴리오",
+      "body": [
+        "인제읍 남북리에 지상 2층, 연면적 **3,237㎡**의 체육관을 짓는 공모다. 공사비 **151.9억 원**, 관람석 **500석**, 체육관 유효높이 **12.5m 이상**이며 제로에너지 **4등급**과 녹색건축·BF 인증을 받아야 한다.",
+        "참가등록은 **12월 28일**까지, 작품접수는 **2027년 2월 10일**, 결과 발표는 **2월 22일**이다."
+      ],
+      "source": {
+        "outlet": "주택폴리오",
+        "links": [
+          {
+            "text": "하늘내린 체육관 설계공모",
+            "url": "https://jootek.com/folio/contests/19494"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "설계공모"
+    }
+  ],
+  "briefs": [
+    {
+      "title": "부산항 북항 크루즈터미널 증축 설계공모",
+      "body": "수평 증축 **1,270㎡**, 설계비 **1.7억 원**. 참가등록은 **12월 23일** 하루, 작품접수는 **2027년 1월 12일**.",
+      "source": {
+        "outlet": "주택폴리오",
+        "links": [
+          {
+            "text": "크루즈터미널 증축 공모",
+            "url": "https://jootek.com/folio/contests/19492"
+          }
+        ]
+      },
+      "src_date": "2026-12-18",
+      "topic": "설계공모"
+    },
+    {
+      "title": "벨라노 옛 방적공장 박물관 국제공모",
+      "body": "이탈리아 코모호의 옛 공장을 문화공간으로. 등록 **2027년 4월 15일**, 제출 **5월 24일**, 1등 **2만5,000유로**.",
+      "source": {
+        "outlet": "Buildner",
+        "links": [
+          {
+            "text": "Cotton Mill Museum",
+            "url": "https://architecturecompetitions.com/cottonmill/"
+          }
+        ]
+      },
+      "topic": "설계공모"
+    },
+    {
+      "title": "EU, 건물에너지성능지침 미전환 10개국에 경고",
+      "body": "독일·이탈리아 등 **10개국**이 개정 지침(EPBD)의 국내법 전환을 마치지 않았다. **2개월** 내 미조치 시 사법재판소 회부가 가능하다.",
+      "source": {
+        "outlet": "pv magazine",
+        "links": [
+          {
+            "text": "EPBD transposition",
+            "url": "https://www.pv-magazine.com/2026/12/17/eu-warns-member-states-over-transposing-building-energy-rules/"
+          }
+        ]
+      },
+      "src_date": "2026-12-17",
+      "topic": "제도규제"
+    },
+    {
+      "title": "미 교통보조금 규칙 변경 — 54억 달러 사업 재신청",
+      "body": "우수평가 미선정 사업의 자동 이월이 삭제돼 **230여 건**이 다시 신청해야 한다. 접수 마감은 **2027년 2월 28일**.",
+      "source": {
+        "outlet": "ENR",
+        "links": [
+          {
+            "text": "BUILD grant reapply",
+            "url": "https://www.enr.com/articles/64578-54b-in-transportation-projects-must-reapply-under-new-federal-grant-rules"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "제도규제"
+    },
+    {
+      "title": "미국 착공액 11월까지 19.1% 늘었지만 면적은 0.9% 감소",
+      "body": "Dodge 집계다. 비용 상승이 금액을 키웠고, 상업 부문은 데이터센터에 힘입어 **47%** 늘었다.",
+      "source": {
+        "outlet": "Construction Dive",
+        "links": [
+          {
+            "text": "Construction starts",
+            "url": "https://www.constructiondive.com/news/rising-costs-inflated-value-construction-starts-november/886476/"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "프로젝트"
+    },
+    {
+      "title": "댄 록힐, 2027 토파즈 메달 수상",
+      "body": "캔자스대 교수로 설계·시공 프로그램 **Studio 804**를 이끌며 LEED 플래티넘 **15건**을 지었다.",
+      "source": {
+        "outlet": "Bustler",
+        "links": [
+          {
+            "text": "Topaz Medallion",
+            "url": "https://bustler.net/news/11255/dan-rockhill-wins-2027-topaz-medallion-for-contributions-to-academia-and-practice"
+          }
+        ]
+      },
+      "src_date": "2026-12-18",
+      "topic": "수상"
+    },
+    {
+      "title": "대구시, 팔공산·비슬산 '3층 이하' 고도지구 폐지",
+      "body": "**27개 마을 1.8㎢**의 고도 제한을 **12월 21일** 풀었다. 제1종일반주거지역 기준인 **4층 이하**가 적용된다.",
+      "source": {
+        "outlet": "대한전문건설신문",
+        "links": [
+          {
+            "text": "고도지구 폐지",
+            "url": "https://www.koscaj.com/news/articleView.html?idxno=328144"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "제도규제"
+    },
+    {
+      "title": "경기도, 대형 건설사 26곳과 지역건설 상생협약",
+      "body": "지역업체의 공동도급·하도급을 늘리고 지역 자재·장비 사용과 고용을 확대하기로 했다.",
+      "source": {
+        "outlet": "대한전문건설신문",
+        "links": [
+          {
+            "text": "상생협약",
+            "url": "https://www.koscaj.com/news/articleView.html?idxno=328130"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "제도규제"
+    },
+    {
+      "title": "민속마을 임의건축물 2,823칸 — 정비 과제 제안",
+      "body": "건축공간연구원 조사에서 민속마을 **8곳** 지정건축물 칸수 대비 약 **36%** 규모로, 상당수가 화장실·욕실이었다.",
+      "source": {
+        "outlet": "건축공간연구원",
+        "links": [
+          {
+            "text": "auri brief 318호",
+            "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7797"
+          }
+        ]
+      },
+      "src_date": "2026-12-21",
+      "topic": "재난유산"
+    }
+  ]
+}
