@@ -1,0 +1,625 @@
+{
+ "vol": "VOL.01  NO.128",
+ "editor": "HUEY",
+ "counts": {
+  "total": 25,
+  "intl": 12,
+  "kr": 13
+ },
+ "outlets": [
+  "대한전문건설신문",
+  "건축사신문",
+  "건축공간연구원",
+  "서울신문",
+  "아유경제",
+  "이투데이",
+  "ArchDaily",
+  "Dezeen",
+  "Trains",
+  "RIBA",
+  "KQED",
+  "Architects' Journal",
+  "Bustler",
+  "ENR"
+ ],
+ "teasers": [
+  {
+   "title": "인조석 가공 금지",
+   "desc": "캘리포니아, 미국 첫 결정",
+   "label": "REGULATION"
+  },
+  {
+   "title": "광역교통 149조",
+   "desc": "환승센터 9곳 신설 계획",
+   "label": "INFRA"
+  },
+  {
+   "title": "목포 적산가옥 말소",
+   "desc": "무단 공사가 지운 등록문화유산",
+   "label": "HERITAGE"
+  },
+  {
+   "title": "역 조명 국제공모",
+   "desc": "당선 2만5000파운드, 2월 마감",
+   "label": "COMPETITION"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 도시구조",
+  "lede": "철길을 땅속으로 — 전국 12개 구간 122.4㎞, 첫 철도 지하화 종합계획이 고시된다",
+  "lede_em": "전국 12개 구간 122.4㎞",
+  "image": "https://cdn.koscaj.com/news/photo/202612/328151_76234_425.jpg",
+  "image_label": "대한전문건설신문",
+  "caption": "철도 지하화 통합개발 대상 12개 구간 위치도 ⓒ 국토교통부(대한전문건설신문 게재)",
+  "body": [
+   "국토교통부가 **12월 23일 「제1차 철도 지하화 통합개발 종합계획」**을 고시한다. 2024년 제정된 특별법에 따른 첫 법정계획으로, 지상철도를 지하로 옮기고 상부와 주변 부지를 업무·상업·주거·공공시설로 개발하는 내용이다. 대상은 **12개 구간, 총연장 122.4㎞**이며 개발 구역은 여의도의 2.7배인 **792만㎡**다.",
+   "새로 담긴 9개 사업 가운데 가장 큰 것은 **서울역~금천구청역** 34.7㎞(18개 역)로 사업비 추정액이 **17조2000억원**이다. 서빙고~도봉산 32.9㎞에는 11조9000억원, 온수~인천 22.8㎞에는 10조8000억원이 책정됐다. 12곳 중 7곳이 수도권이며, 안양 석수~명학과 파주 운정역은 2년 안에 재무성을 개선해야 하는 조건부 반영이다.",
+   "지난해 선도사업으로 뽑힌 **부산역~부산진역, 대전조차장, 안산 초지~중앙역**은 기본계획을 수립 중이며 내년 공공기관 예비타당성 조사에 들어갈 계획이다. 부산시는 선로 위에 **인공지반(데크)**을 얹어 원도심과 북항을 잇는 구상을 냈고, 대전과 평택 서정리역도 데크화 방식을 택했다.",
+   "부지개발 기본계획 수립과 개발사업의 주체는 **각 지방정부**다. 철길이 갈라놓았던 도시 양쪽을 어떤 가로·공원·건물로 다시 잇느냐가 앞으로의 설계 과제가 된다. 신규 9개 사업은 계획 보완과 사전타당성 조사를 거쳐야 기본계획 단계로 넘어간다."
+  ],
+  "source": {
+   "outlet": "대한전문건설신문",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.koscaj.com/news/articleView.html?idxno=328151"
+    }
+   ]
+  },
+  "src_date": "2026-12-22",
+  "topic": "도시재생"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "https://cdn.koscaj.com/news/photo/202612/328154_76239_4429.jpg",
+  "image_label": "대한전문건설신문",
+  "title": "최저주거기준 15년 만에 개정 추진 — 1인 가구 14㎡에서 19㎡로",
+  "body": [
+   "정부가 12월 22일 「2027년 경제정책방향」 주거 분야 대책에서 **최저주거기준** 개정 방침을 밝혔다. 소형주택 평면을 짜는 설계 실무에 직접 닿는 변화다."
+  ],
+  "facts": [
+   "면적: 1인 가구 최소주거면적 **14㎡ → 19㎡**",
+   "설비: 온수·단열 등 필수설비 기준 추가",
+   "냉방: 냉방설비를 설치·운용할 수 있는 환경 조성 기준 추가",
+   "대출: 도시형생활주택·오피스텔 건설자금 한도 총사업비의 **최대 70%**(2030년까지)"
+  ],
+  "body_after": [
+   "신진 건축가와 연계해 노후 공적임대·민간주택의 품질과 디자인을 개선하는 가칭 **'새봄하우스 사업'**도 추진한다. 공실 지식산업센터 등 비주거시설의 주거 전환은 LH를 통해 **연 2000호** 시범사업을 벌이며 건축규제도 합리화한다."
+  ],
+  "source": {
+   "outlet": "대한전문건설신문",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.koscaj.com/news/articleView.html?idxno=328154"
+    }
+   ]
+  },
+  "src_date": "2026-12-22",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "URBAN · 가로 재편",
+   "title": "맨해튼 5번가 20개 블록 다시 그린다 — 보도 넓히고 자전거길·가로수",
+   "body": [
+    "뉴욕시가 필드 오퍼레이션스의 **5번가** 최신 설계안을 공개했다. 브라이언트 파크와 센트럴 파크를 잇는 **40~60번가 20개 블록**이 대상이다. 보행자가 통행의 3분의 2를 넘는 거리에서 양쪽 보도를 15피트에서 **약 22피트**로 넓힌다.",
+    "일반 차로를 줄이는 대신 남행 보호 자전거도로를 새로 내고 버스 전용차로 2개(하루 승객 약 12만1000명)를 둔다. 가로수 수백 그루와 좌석도 더한다. 설계는 **2028년 여름**, 공사는 **2032년 여름** 완료가 목표다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190692/new-york-city-unveils-updated-design-for-manhattans-fifth-avenue-by-field-operations"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "도시재생",
+   "image": "https://images.adsttc.com/media/images/6b2a/58ca/70ad/ec0c/afdc/9c2a/large_jpg/new-york-city-unveils-updated-design-for-manhattans-fifth-avenue-by-field-operations_6.jpg",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "INFRA · 뉴욕",
+   "title": "펜역 재건축, 7년간 선로 차단 불가피 — 환경평가 초안 공개",
+   "body": [
+    "미국 연방철도청(FRA)이 뉴욕 **펜역** 재건축의 환경평가 초안을 내놨다. 약 7년짜리 사업으로 2027년 착공, 2035년 새 역 개통이 목표다. 8번가 쪽에 새 트레인홀을 세우고 현재의 2개 층 콩코스를 **단일 층**으로 바꾼다.",
+    "시공 중에는 21개 선로 가운데 2개씩, 한 번에 **최장 8개월**간 막아야 해 앰트랙·NJ 트랜싯·LIRR 운행 조정이 불가피하다. 선로 8~12개를 늘리는 확장안은 제외됐고 사업비와 재원은 다루지 않았다. 의견 수렴은 2027년 1월 22일까지다."
+   ],
+   "source": {
+    "outlet": "Trains",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.trains.com/pro/passenger/penn-station-reconstruction-will-lead-to-years-of-operating-disruptions-fra-says/"
+     }
+    ]
+   },
+   "src_date": "2026-12-21",
+   "topic": "프로젝트",
+   "image": "https://www.trains.com/wp-content/uploads/2026/06/TRN_Penn_Station_night.jpeg",
+   "image_label": "TRAINS"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "CIVIC · 프랑스",
+   "title": "길 하나가 가른 석회암 컨벤션센터 — 3XN의 님 '콩그레 센터'",
+   "body": [
+    "3XN이 프랑스 님에 **1만㎡** 규모 컨벤션센터를 완성했다. 6m 폭의 길을 사이에 두고 건물을 두 덩어리로 나눴고, 그 길은 보행로가 됐다. 콘크리트·철골 혼합 구조에 **하중을 받는 석회암 파사드**를 둘렀다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/"
+     }
+    ]
+   },
+   "src_date": "2026-12-19",
+   "topic": "프로젝트",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_sq-1024x1024.jpg",
+   "image_label": "DEZEEN"
+  },
+  {
+   "kicker": "REUSE · 그리스",
+   "title": "산토리니의 버려진 토마토 공장, 와이너리가 되다",
+   "body": [
+    "카프시말리스 아키텍츠가 블리하다의 20세기 토마토 가공공장을 **680㎡** 와이너리 겸 문화공간으로 바꿨다. 산업 굴뚝을 남기고 화산석으로 석벽을 복원했으며, **12~15㎝ 건나이트**로 보강해 옥상 테라스를 얹었다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911/"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "도시재생",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/kapsimalis-factory-conversion-winery_dezeen_2364_sq-1024x1024.jpg",
+   "image_label": "DEZEEN"
+  },
+  {
+   "kicker": "TIMBER · 미국",
+   "title": "땅에 네 점만 닿는 '트리하우스' — 아이오와 리버 캠프",
+   "body": [
+    "숀 아키텍츠가 강가 파빌리온과 트리하우스 2동을 **14.6m** 케이블 다리로 이었다. 강재 기둥과 더글러스퍼 글루램으로 받쳐 동마다 네 지점만 땅에 닿게 했고 절토·성토는 하지 않았다. 파빌리온은 **500년 빈도 홍수선** 위에 띄웠다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/22/schorn-architects-treehouses-river-camp-iowa/"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "프로젝트",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/schorn-river-camp-iowa_dezeen_2364_sq-1024x1024.jpg",
+   "image_label": "DEZEEN"
+  },
+  {
+   "kicker": "COMPETITION · 영국",
+   "title": "역에서 좌석까지 밤길을 밝힌다 — 영국 네트워크 레일 조명 공모",
+   "body": [
+    "네트워크 레일이 RIBA 등과 중소 철도역 **조명 아이디어**를 국제 공모한다. 건축·예술·디자인·엔지니어링 실무자와 학생이 참여할 수 있고 **2027년 2월 24일** 마감이다. 결선 5팀에 각 7,500파운드, 당선팀에 **2만5000파운드**를 준다.",
+    "초기 지식재산권·저작인격권 포기 조건은 반발이 일자 수정됐다. 당선팀과의 후속 협업은 '우선 의향' 수준이니 조건을 확인하고 지원해야 한다."
+   ],
+   "source": {
+    "outlet": "RIBA",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.riba.org/explore/competitions/network-rail-challenges-designers-to-rethink-the-journey-after-dark/"
+     }
+    ]
+   },
+   "src_date": "2026-12-21",
+   "topic": "설계공모",
+   "image": "https://www.riba.org/media/0arpnlpc/dana-footbridge.png",
+   "image_label": "RIBA"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "정책 · 건설산업",
+   "title": "2027 경제정책방향 — 공사비 현실화, 하도급대금 지급기한 단축",
+   "body": [
+    "정부가 시장단가 주요 관리공종을 569개에서 **700개 이상**으로 늘리고, 장기계속공사에서 국가 책임으로 생긴 공백기간의 간접비 지급을 추진한다.",
+    "내년 1월부터 일정 규모 이상 민간공사에 **발주자 직접지급제**를 도입하고, 4월부터 산업안전보건관리비 계상 의무를 건설업 원청까지 적용한다. 법정 60일인 하도급대금 지급기한 단축도 추진한다."
+   ],
+   "source": {
+    "outlet": "대한전문건설신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.koscaj.com/news/articleView.html?idxno=328162"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "제도규제",
+   "image": "https://cdn.koscaj.com/news/photo/202612/328162_76240_1441.jpg",
+   "image_label": "대한전문건설신문"
+  },
+  {
+   "kicker": "실무 · AI",
+   "title": "건축 실무자 3명 중 2명 주 1회 이상 AI 사용 — 설계 특화 AI는 4.6%",
+   "body": [
+    "건축공간연구원이 실무자 216명을 조사한 결과 **66.7%**가 주 1회 이상 AI를 썼다. 92.1%가 범용 생성형 AI였고 법규·인허가 자동검토는 19.4%에 그쳤지만 활용 희망은 **73.1%**였다.",
+    "연구진은 AI가 낸 정보를 확인·정정하는 시간이 현행 **업무대가**에는 반영되지 않는다고 짚었다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21584"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "프로젝트",
+   "image": "https://cdn.ancnews.kr/news/photo/202612/21584_24549_4056.jpg",
+   "image_label": "건축사신문"
+  },
+  {
+   "kicker": "업계 · 업무대가",
+   "title": "설계변경 대가·비상주감리 개선안 — 건축연구원 최종보고회",
+   "body": [
+    "대한건축사협회 건축연구원이 **설계변경 추가업무**의 대가 산정·지급 절차, 비상주감리 현장방문 시기 명확화와 대가기준 상향안을 공유했다.",
+    "설계도서 품질은 기본·중급·상급으로 나눠 확인 범위를 정했고 **건축법 전부개정안**도 제시했다. 보고서는 내년 2월 공개한다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21585"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "제도규제",
+   "image": "https://cdn.ancnews.kr/news/photo/202612/21585_24551_3848.jpg",
+   "image_label": "건축사신문"
+  },
+  {
+   "kicker": "녹색건축 · 연구",
+   "title": "\"기존 건축물은 에너지 사용량 아닌 온실가스 배출량으로 관리\" — auri 총량제 제안",
+   "body": [
+    "건축공간연구원이 2013년 근거를 두고도 시행하지 못한 에너지 소비 총량제를 **배출량 기준 총량제**로 바꾸자고 제안했다. 2024년 건축물 배출량은 약 **1억4743만 톤CO₂eq**로 추정된다.",
+    "대형 비주거부터 시작해 중소형 상업시설과 공동주택으로 넓히는 단계 적용안이다."
+   ],
+   "source": {
+    "outlet": "건축공간연구원",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7808"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "문화유산 · 목포",
+   "title": "무단 공사로 뜯긴 목포 일본식 상가주택, 국가등록문화유산 말소",
+   "body": [
+    "국가유산청이 '**목포 번화로 일본식 상가주택-1**'의 등록을 말소했다. 1935년 지은 건물로 2018년 등록됐는데, 8월 신고 없이 1층 앞부분을 철거하면서 나무 기둥·내벽·계단까지 훼손됐다.",
+    "외관 4분의 1 이상을 바꾸려면 **30일 전 신고**해야 한다."
+   ],
+   "source": {
+    "outlet": "서울신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://m.news.nate.com/view/20261223n01711"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "재난유산",
+   "image": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/no/2026/12/23/SSC_20261222225911_V.jpg",
+   "image_label": "서울신문"
+  },
+  {
+   "kicker": "인프라 · 교통",
+   "title": "광역교통에 149조 — 용산·평택 등 9곳 환승센터",
+   "body": [
+    "제5차 대도시권 광역교통시행계획이 확정됐다. 총사업비 **149조1000억원**(국비 55조4000억원)에 광역철도 65개 등 178개 사업을 담았다.",
+    "2030년 평균 광역 출퇴근을 89분에서 **80분**으로 줄이는 것이 목표다. 국비의 74.7%는 수도권 몫이다."
+   ],
+   "source": {
+    "outlet": "대한전문건설신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.koscaj.com/news/articleView.html?idxno=328171"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "도시재생",
+   "image": "https://cdn.koscaj.com/news/photo/202612/328171_76250_2052.jpg",
+   "image_label": "대한전문건설신문"
+  },
+  {
+   "kicker": "주거 · 정비사업",
+   "title": "송파미성 재건축 통합심의 통과 — 29층 768가구",
+   "body": [
+    "1985년 준공한 **378가구**가 10개 동 **768가구**(공공임대 115가구)로 바뀐다. 용적률은 299.97%다.",
+    "서울시는 오금로변 주동을 나눠 배치하고 가로 상가를 두도록 했으며, 개방감을 더 확보하라고 주문했다."
+   ],
+   "source": {
+    "outlet": "아유경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100395"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "주거 · 공공주택",
+   "title": "금천 시흥동에 양육친화주택 200가구 — 어린이집·키즈카페 복합",
+   "body": [
+    "남부여성발전센터 부지 1만5067㎡에 지하 3층·지상 15층 '**금천아이사랑홈**'이 들어선다. 59㎡ 109가구, 77㎡ 7가구, 84㎡ 84가구다.",
+    "최장 **20년** 거주할 수 있고 육아종합지원센터를 함께 둔다."
+   ],
+   "source": {
+    "outlet": "아유경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100397"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "프로젝트",
+   "image": "https://cdn.areyou.co.kr/news/photo/202612/100397_90553_236.jpg",
+   "image_label": "아유경제"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "캘리포니아, 미국 첫 인조석 가공 금지 결정",
+   "body": "결정질 실리카 1% 이상 인조석의 제조·가공·설치를 단계적으로 금지한다. 규폐증 피해가 배경이며 주 행정법 심사가 남았다.",
+   "source": {
+    "outlet": "KQED",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.kqed.org/news/12114663/california-regulators-approve-nations-first-engineered-stone-ban-amid-silicosis-deaths"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "제도규제"
+  },
+  {
+   "title": "윔블던 확장안, 항소법원에서도 승소",
+   "body": "2억 파운드 규모 올잉글랜드클럽 확장 허가에 대한 시민단체의 항소를 판사 3명이 기각했다. 설계는 앨리스 앤 모리슨.",
+   "source": {
+    "outlet": "Architects' Journal",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architectsjournal.co.uk/news/allies-and-morrisons-wimbledon-plans-secure-court-of-appeal-win"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "제도규제"
+  },
+  {
+   "title": "스페인 산불감시탑을 전망대로 — '오레아' 설계공모",
+   "body": "공사비 최대 6만8000유로, 당선자에게 1만 유로 설계·감리 계약을 준다. 2027년 3월 19일 마감, 스페인 등록 건축사만 응모할 수 있다.",
+   "source": {
+    "outlet": "Bustler",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://bustler.net/competitions/10793/orea-lookout-tower-architecture-competition"
+     }
+    ]
+   },
+   "src_date": "2026-12-17",
+   "topic": "설계공모"
+  },
+  {
+   "title": "안암1구역 24층 430가구로 — 20년 표류 끝 심의",
+   "body": "고려대 인근 1만5124㎡의 층수를 15층에서 24층으로, 상한 용적률을 250%로 올렸다. 공공건축가도 선임했다.",
+   "source": {
+    "outlet": "아유경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100389"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "도시재생"
+  },
+  {
+   "title": "지역에서 만든 전기, 아파트·산단에 직접 공급",
+   "body": "8개 시도 14곳이 분산특구로 지정됐다. 전남광주 서구 117가구 등에는 태양광·ESS·히트펌프를 연계한다.",
+   "source": {
+    "outlet": "이투데이",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.etoday.co.kr/news/view/2664205"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "제도규제"
+  },
+  {
+   "title": "여야 국토위 간사, '국가인프라기본법안' 공동발의",
+   "body": "대통령 소속 국가인프라위원회와 5년 기본계획을 담았다. 30년 넘은 주요 시설물은 2024년 21.2%에서 2044년 75.3%로 늘 전망이다.",
+   "source": {
+    "outlet": "대한전문건설신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.koscaj.com/news/articleView.html?idxno=328163"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "제도규제"
+  },
+  {
+   "title": "미 상원, 수자원개발법 통과시키고 회기 종료",
+   "body": "신규 타당성 조사 170건 이상과 착공 준비 사업 20건 이상을 담은 WRDA 2026이 대통령에게 넘어갔다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64586-senate-ends-2026-session-in-a-sprint-passing-water-resources-and-farm-bills"
+     }
+    ]
+   },
+   "src_date": "2026-12-21",
+   "topic": "제도규제"
+  },
+  {
+   "title": "JFK 공항 얽힌 도로망 재정비 완료",
+   "body": "도로 8마일 이상과 교량 8개를 새로 놓았다. 190억 달러 규모 공항 재개발의 일부다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64596-roadway-project-at-nycs-jfk-airport-untangles-a-former-spaghetti-bowl"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "요르단 해수담수화 사업비 66억 달러로 증가",
+   "body": "운송비와 금융비용 상승으로 7억5900만 달러 늘었다. 418㎞ 관로로 연 3억㎥를 보내며 2030년 완공이 목표다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64591-jordan-desalination-project-price-rises-on-shipping-financing-costs-to-66b"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "프로젝트"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "rail-undergrounding-12",
+   "tag": "POLICY",
+   "title": "철길을 지하로 — 전국 12개 구간 122.4㎞",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "railway tracks aerial city",
+   "slides": [
+    {
+     "heading": "철길이 사라진\n자리에 무엇을",
+     "body": "첫 철도 지하화 통합개발 종합계획"
+    },
+    {
+     "heading": "SCALE",
+     "body": "전국 12개 구간, 총연장 122.4㎞. 개발 구역은 792만㎡로 여의도의 2.7배다. 이 가운데 7곳이 수도권이다."
+    },
+    {
+     "heading": "SEOUL",
+     "body": "서울역~금천구청 34.7㎞에 17조2000억원, 서빙고~도봉산 32.9㎞에 11조9000억원이 책정됐다.",
+     "photo_query": "seoul city aerial skyline"
+    },
+    {
+     "heading": "DECK",
+     "body": "부산역~부산진역은 선로 위에 인공지반을 만들어 원도심과 북항을 잇는 구상이다.",
+     "photo_query": "busan port city"
+    },
+    {
+     "heading": "NEXT",
+     "body": "부지개발 기본계획은 지방정부가 세운다. 선도 3곳은 내년 예비타당성 조사에 착수할 계획이다.",
+     "photo_query": "city development construction aerial"
+    }
+   ]
+  },
+  {
+   "slug": "minimum-housing-standard",
+   "tag": "HOUSING",
+   "title": "최저주거기준, 1인 가구 19㎡로",
+   "ref": {
+    "section": "side"
+   },
+   "bg": 1,
+   "photo_query": "small studio apartment interior",
+   "slides": [
+    {
+     "heading": "14㎡에서\n19㎡로",
+     "body": "15년 만에 손보는 최저주거기준"
+    },
+    {
+     "heading": "SIZE",
+     "body": "1인 가구의 최소주거면적을 14㎡에서 19㎡로 높이는 개정을 추진한다."
+    },
+    {
+     "heading": "COMFORT",
+     "body": "온수·단열 같은 필수설비와 냉방설비를 설치·운용할 수 있는 환경 기준이 더해진다."
+    },
+    {
+     "heading": "DESIGN",
+     "body": "신진 건축가와 연계해 노후 주택의 품질과 디자인을 고치는 가칭 '새봄하우스 사업'도 추진한다."
+    }
+   ]
+  },
+  {
+   "slug": "fifth-avenue-redesign",
+   "tag": "URBAN",
+   "title": "맨해튼 5번가, 보행자의 거리로",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 2,
+   "photo_query": "fifth avenue new york",
+   "slides": [
+    {
+     "heading": "5번가를\n다시 그리다",
+     "body": "필드 오퍼레이션스의 20개 블록 개편안"
+    },
+    {
+     "heading": "WALK",
+     "body": "40번가에서 60번가까지, 양쪽 보도를 15피트에서 약 22피트로 넓힌다. 통행의 3분의 2 이상이 보행자다."
+    },
+    {
+     "heading": "MOVE",
+     "body": "일반 차로를 줄이고 보호 자전거도로를 새로 낸다. 버스 전용차로 2개는 하루 약 12만1000명을 나른다."
+    },
+    {
+     "heading": "TIMELINE",
+     "body": "가로수 수백 그루와 좌석을 더한다. 설계는 2028년 여름, 공사는 2032년 여름 완료가 목표다."
+    }
+   ]
+  }
+ ]
+}
