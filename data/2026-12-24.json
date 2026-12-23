@@ -1,0 +1,633 @@
+{
+ "vol": "VOL.01  NO.129",
+ "editor": "HUEY",
+ "teasers": [
+  {
+   "title": "공공기관 174곳 이전",
+   "desc": "2027년 하반기부터 착수",
+   "label": "POLICY"
+  },
+  {
+   "title": "바르셀로나 새 오페라 거점",
+   "desc": "스뇌헤타 컨소시엄 당선",
+   "label": "WINNER"
+  },
+  {
+   "title": "흙다짐 집, 올해의 주택",
+   "desc": "RIBA 2026 수상작 발표",
+   "label": "AWARDS"
+  },
+  {
+   "title": "49층 물류 복합개발",
+   "desc": "동부화물터미널 심의 통과",
+   "label": "SEOUL"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 균형발전",
+  "lede": "수도권 공공기관 174곳, 2027년 하반기부터 지방으로",
+  "lede_em": "174곳",
+  "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135253127.1.jpg",
+  "image_label": "동아일보",
+  "caption": "지방 이전 대상에 오른 서울 중구 한국은행 본점 ⓒ 뉴시스",
+  "body": [
+   "정부가 23일 **제2차 공공기관 지방이전 계획**을 발표했다. 수도권 340개 기관을 검토해 **174곳**을 옮기기로 확정했으며, 2005년 1차 이전 계획 이후 20여 년 만의 대규모 이전이다. 이전은 **2027년 하반기**에 시작한다.",
+   "청사를 새로 짓는 데 시간이 걸리는 만큼, 건물을 빌려 먼저 옮기는 **임차 이전**을 우선 활용한다. 이전 기관은 12개 혁신도시와 세종을 중심으로 배치된다. **세종 27곳**, 대전 19곳, 강원 18곳이 많고 충북과 전남광주에는 각각 16곳이 간다.",
+   "한국은행은 금융위원회 이전과 연계해 **세종**으로 가되, 시기와 범위는 한국은행과 협의해 정한다. 반면 **산업은행·수출입은행·기업은행·금융감독원**은 서울에 남는다. 수도권 잔류 기준은 1차 때의 13개에서 6개로 줄었다.",
+   "정부는 종사자 약 **3만5000명**, 가족과 연관 인구까지 약 **7만5000명**이 분산될 것으로 내다봤다. 최대 350만 원의 이주비, 2년간 월 20만 원의 이주수당, 특화형 임대주택 공급도 내놨다. 임차 청사의 개보수와 혁신도시 청사 신축 물량이 설계·건설 시장의 관전 지점이다."
+  ],
+  "source": [
+   {
+    "outlet": "동아일보",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.donga.com/news/Politics/article/all/20261223/135252942/1"
+     }
+    ]
+   },
+   {
+    "outlet": "아시아경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://view.asiae.co.kr/article/2026122310225347530"
+     }
+    ]
+   }
+  ],
+  "src_date": "2026-12-23",
+  "topic": "제도규제"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "https://img1.newsis.com/2026/12/23/NISI20261223_0021578184_web.jpg",
+  "image_label": "뉴시스",
+  "title": "공공건설 상생협약 — 발주 전 적정 공기·공사비 반영",
+  "body": [
+   "더불어민주당이 23일 국회에서 **공공건설 상생협력 및 모범거래 협약식**을 열었다. 국토교통부·공정거래위원회·조달청·LH·한국도로공사와 **7개 주요 건설사**, 노동계가 참여했다."
+  ],
+  "facts": [
+   "발주 전 **적정 공사기간·공사비·안전관리비** 반영",
+   "대금은 특별한 사유가 없으면 **30일 이내 현금** 지급",
+   "**표준하도급계약서** 사용 의무화, 부당특약 근절",
+   "**전자적 대금지급시스템** 도입"
+  ],
+  "body_after": [
+   "법령이 아닌 협약 단계로, 민주당은 정부와 함께 이행 상황을 점검하고 필요한 입법·제도 개선을 추진할 방침이다. 공공 발주 설계에서도 공기와 공사비를 어떻게 산정해 반영할지가 실무 과제가 된다."
+  ],
+  "source": [
+   {
+    "outlet": "뉴시스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.newsis.com/view/NISX20261223_0003921160"
+     }
+    ]
+   },
+   {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261223085400001"
+     }
+    ]
+   }
+  ],
+  "src_date": "2026-12-23",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "바르셀로나 · 국제공모",
+   "title": "항구에 번지는 '빛의 물결' — 스뇌헤타, 리세우 새 거점 설계",
+   "image": "https://images.adsttc.com/media/images/6b2b/353f/70ad/ec54/dd7e/f8a1/large_jpg/snohetta-and-batlleiroig_4.jpg?1797993829",
+   "image_label": "ARCHDAILY",
+   "body": [
+    "**스뇌헤타**와 **Batlleiroig**의 'Ona de Llum(빛의 물결)'이 바르셀로나 포트 벨의 **리세우 마르** 설계안으로 뽑혔다. 1847년 문을 연 리세우 대극장과 바르셀로나 항만청의 프로젝트로, **55개** 국제 제안 가운데 초청 5개 팀이 익명으로 겨뤘다.",
+    "전체 개발면적 **4만6000㎡** 중 문화시설은 **10~15%**에 그치고 대부분을 공공공간으로 내준다. 새 오페라 국제센터와 어린이 공연장, 무용 프로그램이 들어선다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190751/snohetta-and-batlleiroig-to-design-liceu-mar-opera-venue-and-public-space-on-barcelonas-waterfront"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "수상"
+  },
+  {
+   "kicker": "중국 · 문화시설",
+   "title": "거대한 '버섯 기둥' 4개에 올린 쑤저우 과학기술관",
+   "image": "https://www.architecturalrecord.com/ext/resources/news/2026/%2ADecember/Suzhou-Science-Museum/1_B9-DJI_0099-1--%28C%29ChaoZhang.jpg?height=635&t=1798053342&width=1200",
+   "image_label": "ARCHITECTURAL RECORD",
+   "body": [
+    "**퍼킨스앤윌**이 설계한 **쑤저우 과학기술관**은 시산(사자산) 기슭 호숫가에 약 **6만3000㎡** 건물을 4개의 거대한 버섯형 기둥으로 띄웠다. 2017년 설계공모 당선안이다.",
+    "옛 놀이공원 터에 조성한 문화 캠퍼스의 마지막 조각이다. 식재 지붕 산책로와 태양광을 얹은 캔틸레버를 두었고, 쑤저우 비단을 떠올리게 하는 직조 패턴의 알루미늄 외피를 입혔다."
+   ],
+   "source": {
+    "outlet": "Architectural Record",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architecturalrecord.com/articles/18616-perkin-and-wills-suzhou-science-and-technology-museum-melds-nature-with-futuristic-architecture"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "영국 · RIBA",
+   "title": "현장에서 파낸 흙으로 지은 집, '올해의 주택'",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/rammed-earth-house-tuckey-design-studio-architecture-residential-riba-house-of-the-year_dezeen_2364_sq-1024x1024.jpg",
+   "image_label": "DEZEEN",
+   "body": [
+    "**Tuckey Design Studio**의 윌트셔 **흙다짐 주택**이 RIBA 2026 올해의 주택에 뽑혔다. 옛 벽돌공장 터에서 파낸 점토에 철거 폐기물 골재를 섞어 **시멘트 없이** 벽을 다졌다. 면적 810㎡, 침실 5개 규모다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "수상"
+  },
+  {
+   "kicker": "뉴욕 · 가로 재편",
+   "title": "8번가 다시 그린다 — TYLin·WXY 설계팀 선정",
+   "image": "https://www.enr.com/ext/resources/2026/WEB-Eighth-Ave-.jpeg?height=635&t=1797962268&width=1200",
+   "image_label": "ENR",
+   "body": [
+    "가먼트디스트릭트연합이 **펜역과 버스터미널**을 잇는 8번가 **9개 블록**의 마스터플랜을 맡겼다. 계약액 29만8000달러, 기한은 1년이다. 하루 약 **7만 명**이 걷는 구간의 보행 환경과 녹지, 교통 흐름을 손본다."
+   ],
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64597-design-team-selected-for-nycs-eighth-avenue-redesign"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "도시재생"
+  },
+  {
+   "kicker": "독일 · 증축",
+   "title": "헤닝 라센, 25년 만에 뷔르트 미술관 증축",
+   "image": "https://www.architecturalrecord.com/ext/resources/news/2026/%2ADecember/Kunstalle-Wurth/Kunsthalle-Wurth_Henning-Larsen_by-Rasmus-Hjortshj_2026-%2861%29.jpg?height=635&t=1797979837&width=1200",
+   "image_label": "ARCHITECTURAL RECORD",
+   "body": [
+    "슈베비슈할의 **쿤스트할레 뷔르트**가 3년 공사 끝에 10월 증축을 마쳤다. 2001년 원 건물을 설계한 **헤닝 라센**이 뾰족지붕이 모인 두 동을 더하고 지역 석회암을 입혔다. 전시면적은 약 600㎡ 늘었다."
+   ],
+   "source": {
+    "outlet": "Architectural Record",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architecturalrecord.com/articles/18612-henning-larsen-returns-to-germanys-kunsthalle-wurth-for-a-generous-expansion"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "라트비아 · 공모",
+   "title": "리가 도심에 짓는 자연 설치작품 — 전 세계 무료 공모",
+   "image": "https://www.non-a.com/wp-content/uploads/2026/11/RDI_Website_01_text-scaled.jpg",
+   "image_label": "NON-A",
+   "body": [
+    "**Non-a**가 리가 신 성 게르트루드 교회 인근에 실제로 지을 설치작품을 공모한다. 참가비 없이 4인 이하 팀이 지원하며, 1등 상금 **7,500유로**, 시공 예산 **3만 유로**다. 등록은 **2027년 3월 16일**, 작품 제출은 4월 16일까지다."
+   ],
+   "source": {
+    "outlet": "Bustler",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://bustler.net/competitions/10801/riga-design-installation"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "설계공모"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "철도 · 설계공모",
+   "title": "남부내륙철도 운전보안시설 4건 24동 설계공모",
+   "body": [
+    "국가철도공단이 남부내륙철도 **운전보안시설** 설계공모를 진행한다. 감천·합천·진주·고성변전소 권역 **4건 24동**이 대상이며, **2027년 2월 23일** 공모작을 접수해 3월 10일 심사한다. 23일 오송역 설명회에는 26개사가 참석했다."
+   ],
+   "source": {
+    "outlet": "국토일보",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ikld.kr/news/articleView.html?idxno=346378"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "새만금 · 데이터센터",
+   "title": "현대차 새만금 AI 데이터센터 건축허가 — 내년 3월 착공",
+   "image": "https://image.zdnet.co.kr/2026/12/23/1346a309eb25bd7bd00aa98ac23aacf2.jpg",
+   "image_label": "ZDNET KOREA",
+   "body": [
+    "총 **10조 원** 규모의 현대차 AI 데이터센터가 건축허가를 받았다. 새만금 국가산단 7공구 **14만503㎡** 대지에 연면적 **10만6661㎡**, 지상 2층으로 짓는다. 산단 입주절차를 병행해 기간을 6개월에서 3개월로 줄였다."
+   ],
+   "source": {
+    "outlet": "ZDNet Korea",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://zdnet.co.kr/view/?no=20261223175453"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "서울 · 복합개발",
+   "title": "동부화물터미널에 49층 620세대 — 건축심의 통과",
+   "image": "https://img9.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223055200004_02_i_P4.jpg",
+   "image_label": "연합뉴스",
+   "body": [
+    "서울 동대문구 장안동 **동부화물터미널** 복합개발이 제23차 건축위원회를 통과했다. 지하 5층~지상 **49층** 3개 동에 **620세대**(임대 76세대)를 짓고, 도서관·체육시설과 지하 물류시설을 함께 담는다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261223055200004"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "강원 · 공공건축",
+   "title": "양양 커뮤니티복합센터, 크레파스건축 당선",
+   "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223058900062_01_i_P4.jpg",
+   "image_label": "연합뉴스",
+   "body": [
+    "양양군 **'의기양양 커뮤니티복합센터'** 설계공모에서 **크레파스건축사사무소**(대표 최민기)가 당선됐다. 현산공원과 이어지는 마당·마루를 둔 지하 1층·지상 3층, 연면적 약 3950㎡ 시설로 총사업비는 **255억 원**이다. 2028년 3월 착공한다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261223058900062"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "수상"
+  },
+  {
+   "kicker": "경주 · 도서관",
+   "title": "첨성대 닮은 '별담터' — 경주 복합문화도서관 설계 완료",
+   "image": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/23/202612231025352909_0.jpg",
+   "image_label": "노컷뉴스",
+   "body": [
+    "경주시가 황성공원 **복합문화도서관** 설계를 마치고 2027년 3월 착공한다. 총사업비 **787억 원**, 연면적 **1만628㎡**로 기존 시립도서관의 3배 규모다. 개관 목표는 2028년 말이다."
+   ],
+   "source": {
+    "outlet": "노컷뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.nocutnews.co.kr/news/6625979"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "주거정책",
+   "title": "내년 주거에 35조 — 신진 건축가 참여 '새봄하우스'",
+   "body": [
+    "정부가 2027년 주거 지원에 **35조 원**을 투입해 251만 가구를 돕고 **공적주택 21만8000호**를 공급한다. 신진 건축가와 연계해 노후 공적임대·민간주택의 품질과 디자인을 높이는 가칭 **'새봄하우스'**도 추진한다."
+   ],
+   "source": {
+    "outlet": "국제뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790389"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "건설경기",
+   "title": "3분기 건설계약 77.1조, 28.4%↑ — 공공 건축은 11%↓",
+   "image": "https://img1.newsis.com/2026/12/23/NISI20261223_0002328807_web.jpg",
+   "image_label": "뉴시스",
+   "body": [
+    "3분기 건설공사 계약액이 전년 동기 60.1조 원에서 **77.1조 원**으로 늘었다. 민간이 **64.8조 원**(37.8%↑)으로 끌어올린 반면 공공은 12.3조 원(5.6%↓)에 그쳤다. **공공 건축**은 5.5조 원으로 11.0% 줄었다."
+   ],
+   "source": {
+    "outlet": "뉴시스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.newsis.com/view/NISX20261223_0003921774"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "상권 · 연구",
+   "title": "상권 활성화, '장소특성' 진단부터 — auri",
+   "body": [
+    "건축공간연구원이 상권 정책에 **'분석-진단-활용'** 절차를 제안했다. 올해 4월 기준 기본계획을 세운 시·도는 17곳 중 **9곳**, 동네상권발전소 사업지 32곳 중 후속 사업까지 이어진 곳은 **5곳**에 그쳤다."
+   ],
+   "source": {
+    "outlet": "건축공간연구원",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7816&tag=&nPage=1"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "도시재생"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "청주시 건축조례 개정, 일조권 기준 완화",
+   "body": "24일 시행. 상업지역 대지 **300㎡ 이하** 조경의무를 면제하고, 가설건축물에 농촌체류형 쉼터를 추가했다.",
+   "source": {
+    "outlet": "충청매일",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119691"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "제도규제"
+  },
+  {
+   "title": "서울 민간공사장 영상기록 비용 지원 근거 마련",
+   "body": "조례 개정안이 시의회 본회의를 통과했다. 현장당 실비의 50%, 최대 **300만 원** 지원을 검토한다.",
+   "source": {
+    "outlet": "뉴스핌",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.newspim.com/news/view/20261223001046"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "제도규제"
+  },
+  {
+   "title": "빈 공공임대, 소득·자산 기준 없이 무주택자에게",
+   "body": "**3개월** 넘게 빈 공공임대의 입주 문턱을 낮추는 지침 개정안을 1월 4일까지 행정예고한다.",
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21588"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "제도규제"
+  },
+  {
+   "title": "영국, 빈 상가 재생에 1억2500만 파운드",
+   "body": "60개 지자체가 장기 공실 극장·백화점 등을 문화·보건시설, 주거로 바꾼다. 기금은 2030년 3월까지 운영한다.",
+   "source": {
+    "outlet": "GOV.UK",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.gov.uk/government/news/scourge-of-boarded-up-shops-to-be-tackled-under-125-million-fund"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "도시재생"
+  },
+  {
+   "title": "연방 예산 번복에 흔들린 미국 인프라",
+   "body": "자금 동결·취소·복원이 반복됐다. **160억 달러** 허드슨 터널은 2월 자금이 바닥나 공사가 멈춘 바 있다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64590-the-cost-of-federal-infrastructure-funding-reversals-in-2026"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "제도규제"
+  },
+  {
+   "title": "텍사스 공사 중 창고 붕괴, 3명 사망",
+   "body": "러레이도 북쪽 약 3700㎡ 창고가 무너져 3명이 숨지고 2명이 병원으로 옮겨졌다. 원인은 확인되지 않았다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64622-three-dead-two-injured-in-warehouse-collapse-near-texas-border"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "재난유산"
+  },
+  {
+   "title": "2027년 세계 공사비 2~6% 오른다",
+   "body": "Currie & Brown 전망. 영국 4.3%, 프랑스 3~3.5%, 독일 2~3%이며 독일 데이터센터는 4~6%다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64612-uneven-demand-shapes-global-construction-costs-in-2027"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "아프리카의 '빠진 일상 공간' 설계공모",
+   "body": "아프리카 학생·신진 대상, 50㎡ 이하 공간을 제안한다. 등록은 2027년 2월 28일, 제출은 4월 30일까지다.",
+   "source": {
+    "outlet": "Bustler",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://bustler.net/competitions/10800/call-for-entries-the-missing-place-competition"
+     }
+    ]
+   },
+   "src_date": "2026-12-21",
+   "topic": "설계공모"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "public-agencies-relocation-174",
+   "tag": "POLICY",
+   "title": "공공기관 174곳, 지방으로 간다",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "Seoul cityscape",
+   "slides": [
+    {
+     "heading": "공공기관 174곳\n지방으로 간다",
+     "body": "20여 년 만의 대이동, 2027년 하반기 착수"
+    },
+    {
+     "heading": "SCALE",
+     "body": "수도권 340개 기관을 검토해 174곳을 확정했다. 옮기는 종사자는 약 3만5000명, 가족과 연관 인구까지는 약 7만5000명으로 추산된다.",
+     "photo_query": "Seoul downtown buildings"
+    },
+    {
+     "heading": "WHERE",
+     "body": "12개 혁신도시와 세종이 중심이다. 세종 27곳, 대전 19곳, 강원 18곳, 충북과 전남광주가 각 16곳이다.",
+     "photo_query": "Korea city aerial view"
+    },
+    {
+     "heading": "FINANCE",
+     "body": "한국은행은 금융위 이전과 연계해 세종으로 간다. 산업은행·수출입은행·기업은행·금감원은 서울에 남는다.",
+     "photo_query": "Korean won banknotes"
+    },
+    {
+     "heading": "BUILDING",
+     "body": "청사 신축에는 시간이 걸린다. 그래서 건물을 빌려 먼저 옮기는 임차 이전을 우선 활용한다.",
+     "photo_query": "empty office desks"
+    }
+   ]
+  },
+  {
+   "slug": "liceu-mar-snohetta",
+   "tag": "COMPETITION",
+   "title": "바르셀로나 항구의 '빛의 물결'",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 1,
+   "commons_photos": [
+    "File:Aerial view of Barceloneta Beach and Port Vell in Barcelona, Spain (51226238126).jpg"
+   ],
+   "photo_query": "Barcelona harbor waterfront",
+   "slides": [
+    {
+     "heading": "항구로 나가는\n오페라하우스",
+     "body": "스뇌헤타·Batlleiroig, 리세우 마르 당선"
+    },
+    {
+     "heading": "WINNER",
+     "body": "55개 국제 제안 가운데 5개 팀이 초청됐고, 익명 심사 끝에 'Ona de Llum(빛의 물결)'이 뽑혔다."
+    },
+    {
+     "heading": "PUBLIC",
+     "body": "개발면적 4만6000㎡ 중 문화시설은 10~15%뿐이다. 나머지 대부분은 시민의 공공공간이 된다."
+    },
+    {
+     "heading": "PROGRAM",
+     "body": "새 오페라 국제센터, 어린이를 위한 Petit Liceu, 무용 프로그램이 항구에 자리 잡는다.",
+     "photo_query": "opera house auditorium"
+    }
+   ]
+  },
+  {
+   "slug": "riba-rammed-earth-house",
+   "tag": "AWARDS",
+   "title": "흙으로 지은 올해의 주택",
+   "ref": {
+    "section": "intl_grid",
+    "index": 0
+   },
+   "bg": 2,
+   "photo_query": "rammed earth wall",
+   "slides": [
+    {
+     "heading": "현장의 흙으로\n지은 집",
+     "body": "RIBA 올해의 주택 2026"
+    },
+    {
+     "heading": "MATERIAL",
+     "body": "옛 벽돌공장 터에서 파낸 점토에 철거 폐기물 골재를 섞었다. 벽에는 시멘트를 쓰지 않았다."
+    },
+    {
+     "heading": "HOUSE",
+     "body": "은퇴한 부부를 위한 810㎡, 침실 5개의 집이다. 두 날개동은 영국 농가의 배치를 닮았다.",
+     "photo_query": "English countryside farmhouse"
+    },
+    {
+     "heading": "JURY",
+     "body": "Tuckey Design Studio의 이 집은 최종 후보 6곳 가운데 선정됐고, 채널4 'Grand Designs'를 통해 발표됐다.",
+     "photo_query": "clay soil texture"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "total": 24,
+  "intl": 11,
+  "kr": 13
+ },
+ "outlets": [
+  "동아일보",
+  "아시아경제",
+  "뉴시스",
+  "연합뉴스",
+  "국토일보",
+  "ZDNet Korea",
+  "노컷뉴스",
+  "국제뉴스",
+  "건축공간연구원",
+  "충청매일",
+  "뉴스핌",
+  "건축사신문",
+  "ArchDaily",
+  "Dezeen",
+  "Architectural Record",
+  "ENR",
+  "Bustler",
+  "GOV.UK"
+ ]
+}
