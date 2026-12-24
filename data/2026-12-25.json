@@ -1,0 +1,593 @@
+{
+ "vol": "VOL.01  NO.130",
+ "editor": "HUEY",
+ "teasers": [
+  {
+   "title": "철도박물관, 1,000억 들여 새로 짓는다",
+   "desc": "연면적 2,857㎡에서 1만6,450㎡로",
+   "label": "PROJECT"
+  },
+  {
+   "title": "지하철 차량기지 위의 학교",
+   "desc": "항저우, 인공 지반에 올린 2만8,380㎡",
+   "label": "SCHOOL"
+  },
+  {
+   "title": "이주노동자의 집, 모듈러 대상",
+   "desc": "107팀 신청, 12개 작품 수상",
+   "label": "AWARDS"
+  },
+  {
+   "title": "레코 호숫가 1㎞ 국제공모",
+   "desc": "작품 접수는 2027년 5월 14일까지",
+   "label": "COMPETITION"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 서울 동북권",
+  "lede": "창동역 일대 30년 택지지구, 고밀복합으로 다시 짠다",
+  "lede_em": "고밀복합으로 다시 짠다",
+  "image": "https://cdn.areyou.co.kr/news/photo/202612/100424_90603_3138.jpg",
+  "image_label": "AU경제",
+  "caption": "창동역 상업지역 복합 개발 개념도 ⓒ 서울시",
+  "body": [
+   "서울시가 12월 23일 제22차 도시·건축공동위원회에서 **'창동역 일대 택지개발지구 지구단위계획구역 결정(안)'**을 수정 가결했다. 대상지는 지하철 1·4호선 창동역 일대로, **1985~1992년** 조성된 택지개발 사업지다. 조성 30년이 넘으면서 주변 공동주택 단지의 재건축 시기가 차례로 돌아오고 있다.",
+   "핵심은 **복합정비** 개념이다. 주거 정비에 머물지 않고 일자리·주거·문화를 묶은 고밀복합개발을 추진하며, 비주거시설에는 판매·업무시설과 **'서울아레나'**에 연계한 공연·전시장 등이 들어설 수 있게 했다. 창동역 일대의 자동차정류장, 공영주차장, 소규모 필지 밀집지역, 이마트 부지는 각각 **특별계획구역**으로 지정한다.",
+   "2027년 6월 개관 예정인 서울아레나의 방문 수요에 맞춘 장치도 담겼다. 창동역 동·서측 상업가로구역 **11만8,000㎡**를 관광숙박특화구역으로 묶어, 3성급 이상 관광호텔 등 조건을 갖추면 용적률과 최고 높이를 **최대 1.3배**까지 완화한다. 보행자전용도로와 건축물 전면공지의 옥외 영업도 허용한다.",
+   "지상 철로인 경원선이 동서 보행을 끊어 온 문제는 과제로 지적돼 왔다. 계획은 중랑천과 초안산을 잇는 **보행·녹지 네트워크**를 만들고, 식재와 차양, 소규모 쉼터로 **'그늘 보행권'**을 확보하도록 했다. 실제 높이와 배치는 구역별 세부개발계획 단계에서 구체화된다."
+  ],
+  "source": {
+   "outlet": "아유경제",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100424"
+    }
+   ]
+  },
+  "src_date": "2026-12-24",
+  "topic": "도시재생"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "title": "국가계약 손질 — 선금 통합계좌 제도화, 현장설명 땐 검토 기간 보장",
+  "body": [
+   "재정경제부가 12월 22일 조달정책심의위원회에서 국가계약제도 개선방안을 확정했다. 올해 접수한 민원·유권해석 **600여 건**을 분석해 마련했다."
+  ],
+  "facts": [
+   "선금: 추정가격 **5,000만 원 이하** 소액계약 등 업체별 통합계좌 허용, **2027년 1월 1일** 시행",
+   "공동도급: 주계약자 관리방식에서 **대표자가 같은 법인** 간 공동수급체 금지",
+   "공고: 현장설명이 있으면 설명일 전일부터 계산해 **5일 전**까지 공고",
+   "신기술: 발주기관이 **입찰공고 전** 기술사용협약 체결",
+   "보증금: 집행정지 업체 계약 시 **10% → 20%** 상향을 모든 계약으로 확대"
+  ],
+  "body_after": [
+   "선금 외 법령·계약예규 개정은 **2027년 상반기** 중 마무리할 계획이다. 공공 발주 설계·시공 참여 사무소는 적용 시점을 확인해 둘 필요가 있다."
+  ],
+  "source": {
+   "outlet": "대한전문건설신문",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.koscaj.com/news/articleView.html?idxno=328187"
+    }
+   ]
+  },
+  "src_date": "2026-12-23",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "해외 · 교육시설",
+   "title": "지하철 차량기지 위에 뜬 학교 — 항저우 '무한의 섬'",
+   "body": [
+    "중국 항저우의 싱만윈주(Xingman Yunzhu) 학교 복합시설은 땅 대신 **지하철 차량기지 위 인공 지반**을 운동장 삼았다. **GLA**가 설계했고 올해 완공됐으며 면적은 **2만8,380㎡**다.",
+    "설계자는 학교를 건물이기 전에 '나무 아래 모여 배우는 장소'로 본 **루이스 칸**의 말에서 출발해, 고밀 도시에서 사라진 지면을 들어 올린 플랫폼으로 다시 해석했다. 역세권 입체복합을 고민하는 국내 학교 계획에도 참고가 된다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190762/infinite-island-school-complex-hangzhou-gla"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6b2b/6c23/3184/a500/0113/a44e/large_jpg/DSC00099-Edit.jpg?1798007868",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "해외 · 공원",
+   "title": "고속도로 옆 빈 땅이 도시의 관문으로 — 포르투갈 곤도마르 공원",
+   "body": [
+    "포르투 외곽 곤도마르에서 고속도로와 도심 사이에 방치됐던 약 **7에이커(2.8㏊)** 부지가 공원이 됐다. **파울루 메를리니 아키텍츠**와 조경사무소 P4가 설계공모를 거쳐 만든 것으로, 인공호수와 야외원형극장, 버섯 모양 콘크리트 파빌리온 2동에 나무 **800그루**를 심었다.",
+    "주 동선은 주민이 빈 땅을 가로질러 다니며 낸 흙길을 그대로 살렸다. 여러 저류지로 도시 침수를 완화하며, 서측에는 포르투와 잇는 경전철역이 **2027~2028년** 문을 열 예정이다."
+   ],
+   "source": {
+    "outlet": "Architectural Record",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architecturalrecord.com/articles/18590-in-northern-portugal-an-expanse-of-disused-land-is-transformed-into-a-green-urban-gateway"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "도시재생",
+   "image": "https://www.architecturalrecord.com/ext/resources/Issues/2026/12-December/2612-Landscape-F.jpg?height=635&t=1798128154&width=1200",
+   "image_label": "ARCHITECTURAL RECORD"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "순환 건축",
+   "title": "재활용 자재로 지은 델프트 학생 조정클럽",
+   "body": [
+    "**de Architekten Cie.**가 네덜란드 델프트의 조정클럽 '라하(Laga)' 새 회관을 설계했다. 회수 자재와 노출 목구조를 과감한 형태에 결합해 **순환성**을 건축의 중심에 뒀다. 면적 **2,250㎡**."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-cie"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6b22/b5af/6815/5500/01df/fcea/large_jpg/__de_Architekten_Cie_Laga_Fotograaf_Ernst_van_Raaphorst_2026_03.jpg?1797436897",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "증축",
+   "title": "자기가 설계한 미술관을 10년 만에 넓히다",
+   "body": [
+    "미국 피닉스의 **스튜디오 마**가 2015년 자신들이 설계한 스코츠데일 서부미술관에 약 **1,100㎡** 증축동을 더했다. 내후성 강판 외피와 입면 언어를 이어받고, 층 높이와 개구부를 맞춰 기존 관과 매끄럽게 연결했다."
+   ],
+   "source": {
+    "outlet": "Architectural Record",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architecturalrecord.com/articles/18618-studio-ma-completes-harmoniously-rugged-addition-at-scottsdales-museum-of-the-west"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트",
+   "image": "https://www.architecturalrecord.com/ext/resources/news/2026/%2ADecember/Western-Spirit-Museum/Western-Spirit-Museum-lead.jpeg?height=635&t=1798053343&width=1200",
+   "image_label": "ARCHITECTURAL RECORD"
+  },
+  {
+   "kicker": "스포츠 시설",
+   "title": "파퓰러스, 그리스 PAOK 새 경기장 디자인 전면 수정",
+   "body": [
+    "테살로니키의 **3만5,000석** 경기장 계획이 흑백 지그재그 외관 대신 수평 띠와 반복 수직 요소의 **흰 파사드**로 바뀌었다. 정문 위에는 클럽 상징인 비잔틴 쌍두독수리를 조형 요소로 넣었다."
+   ],
+   "source": {
+    "outlet": "Architects' Journal",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architectsjournal.co.uk/news/populous-reveals-major-redesign-of-proposed-greek-football-stadium"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "프로젝트",
+   "image": "https://cdn.rt.emap.com/wp-content/uploads/sites/4/2026/12/21145932/PAOK-Stadium-Hero-scaled-highlight-1024x682.webp",
+   "image_label": "ARCHITECTS' JOURNAL"
+  },
+  {
+   "kicker": "국제 설계공모",
+   "title": "이탈리아 레코 호숫가 1㎞ 다시 그리기",
+   "body": [
+    "테라비바가 레코 남쪽 약 **1㎞** 수변을 여가와 일상의 장소로 바꾸는 마스터플랜 공모를 열었다. 작품 접수는 **2027년 5월 14일**까지, 상금은 최대 **2만7,000유로**다. 학생·전문가 모두 참여할 수 있다."
+   ],
+   "source": {
+    "outlet": "Competitions.archi",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://competitions.archi/competition/the-public-lakefront/"
+     }
+    ]
+   },
+   "src_date": "2026-12-15",
+   "topic": "설계공모",
+   "image": "https://competitions.archi/wp-content/uploads/2026/12/1080-x-1080-1-750x750.jpg",
+   "image_label": "COMPETITIONS.ARCHI"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "지구단위계획",
+   "title": "청량리 전통시장 일대 첫 지구단위계획 — 최고 110m",
+   "body": [
+    "서울시가 9개 전통시장이 모인 동대문구 제기동 **21만3,306㎡**를 지구단위계획구역으로 새로 지정한다. 높이는 역세권·간선부 **110m**, 전통시장구역 간선부 60m·이면부 40m 이하로 차등 적용하고 시장 옥상 활용도 유도한다."
+   ],
+   "source": {
+    "outlet": "아유경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100425"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "도시재생",
+   "image": "https://cdn.areyou.co.kr/news/photo/202612/100425_90604_4539.jpg",
+   "image_label": "AU경제"
+  },
+  {
+   "kicker": "박물관",
+   "title": "의왕 철도박물관, 2030년 6배 가까운 규모로",
+   "body": [
+    "코레일이 **1,000억 원**을 들여 1988년 개관한 철도박물관을 철거하고 새로 짓는다. 연면적은 2,857㎡에서 **1만6,450㎡**로 늘며, 2027년 4월 1일 휴관해 2030년 상반기 재개관이 목표다."
+   ],
+   "source": {
+    "outlet": "국토일보",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ikld.kr/news/articleView.html?idxno=346425"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "프로젝트",
+   "image": "http://www.ikld.kr/news/photo/202612/346425_193773_957.png",
+   "image_label": "국토일보"
+  },
+  {
+   "kicker": "공공청사",
+   "title": "노후 청사 '예방적 유지관리' 법제화 논의",
+   "body": [
+    "행정안전부와 auri가 **12월 28일** 국회에서 정책토론회를 연다. 8월 발의된 **청사관리법안**은 5년 단위 기본계획, 청사관리지원센터, 정보체계(G-FMS), 우수 청사 인증제를 담고 있다. 노후 청사의 성능개선과 용도전환까지 논의 범위다."
+   ],
+   "source": {
+    "outlet": "국토일보",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ikld.kr/news/articleView.html?idxno=346407"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "학생 공모전",
+   "title": "모듈러 공모전 대상 '새로운 이웃의 집'",
+   "body": [
+    "대한건축사협회 대학(원)생 모듈러건축 공모전에서 홍익대 박정빈 학생이 농촌 **이주노동자 주거**를 비닐하우스 바탕의 유닛 조합으로 풀어 대상을 받았다. **107팀**이 신청해 35점을 냈고 12점이 수상했다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21586"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "수상",
+   "image": "https://cdn.ancnews.kr/news/photo/202612/21586_24552_337.jpg",
+   "image_label": "건축사신문"
+  },
+  {
+   "kicker": "전시",
+   "title": "개관 앞둔 국립도시건축박물관, 서울에서 먼저 본다",
+   "body": [
+    "국토교통부가 **2027년 1월 31일**까지 서울 국토발전전시관에서 사전홍보전을 연다. 올해 8월 준공한 박물관의 전시 주제 '**삶을 짓다: 한국 도시건축**'과 주요 소장품을 소개하며, 1월 15일과 22일에는 공감토크를 진행한다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21578"
+     }
+    ]
+   },
+   "src_date": "2026-12-18",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "공공재개발",
+   "title": "시흥4구역, 최고 30층 2,530가구",
+   "body": [
+    "서울 금천구 시흥4동 **9만9,536㎡** 노후 저층 주거지가 공공재개발된다. 용도지역을 제2종일반주거지역으로 상향하고 용적률 **259.99%**를 적용한다. 대상지 과반이 구릉지다."
+   ],
+   "source": {
+    "outlet": "아유경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100403"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "도시재생",
+   "image": "https://cdn.areyou.co.kr/news/photo/202612/100403_90561_140.jpg",
+   "image_label": "AU경제"
+  },
+  {
+   "kicker": "인력",
+   "title": "50세 이상 250만 명, 2030년까지 일터 떠난다",
+   "body": [
+    "산업연구원은 지난해 50세 이상 근로자 1,223만 명이 2030년 973만 명으로 줄 것으로 내다봤다. 감소 규모는 **전문직별공사업이 23만2,000명**으로 가장 커, 건설 현장의 숙련 승계가 과제로 떠올랐다."
+   ],
+   "source": {
+    "outlet": "대한전문건설신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.koscaj.com/news/articleView.html?idxno=328190"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "지구단위계획",
+   "title": "잠실 방이동, 비주거 의무비율 폐지",
+   "body": [
+    "서울시가 잠실광역중심 1지구 지구단위계획 변경안을 수정 가결했다. 송파구 방이동 일대에 **상업·업무시설**을 도입하면 용적률을 완화하고 **비주거 용도 의무비율은 폐지**한다. 늘어나는 주거용 오피스텔과 타워형 주차장에 대응하려는 것이다."
+   ],
+   "source": {
+    "outlet": "아유경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100417"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "도시재생"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "양재택지, R&D 거점 인센티브",
+   "body": "양재IC 인근 108만3,914㎡ 지구단위계획을 손질했다. 권장업종·임대형 기숙사 도입 시 용적률을 완화하고 최대개발규모를 폐지한다.",
+   "source": {
+    "outlet": "아유경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100418"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "제도규제"
+  },
+  {
+   "title": "런던 캠든 하이스트리트 보행화 설계팀 모집",
+   "body": "런던의 대표 상점가 캠든 하이스트리트를 보행화할 설계팀을 찾는다. 세부 조건은 원문에서 확인해야 한다.",
+   "source": {
+    "outlet": "Architects' Journal",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architectsjournal.co.uk/competitions/camden-high-street-pedestrianisation-design-team-sought"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "설계공모"
+  },
+  {
+   "title": "2026 벽돌건축상 발표",
+   "body": "45개 프로젝트가 수상했고 9개가 부문 최우수에 올랐다. 수상작 소재지에는 한국도 포함됐다.",
+   "source": {
+    "outlet": "Bustler",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://bustler.net/news/11258/meet-the-2026-brick-in-architecture-award-winners"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "수상"
+  },
+  {
+   "title": "RSHP, 세전이익 10배로 반등",
+   "body": "2025년 세전이익이 20만3,000파운드에서 207만 파운드로 늘었다. 매출은 37.3% 증가한 3,655만 파운드다.",
+   "source": {
+    "outlet": "Architects' Journal",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architectsjournal.co.uk/news/rshp-exceeds-expectations-and-reverses-profit-slump"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "미국 건설 경기전망 '51', 신중론 확산",
+   "body": "ENR 신뢰지수가 1p 내린 51을 기록했다. 1년~1년 반 뒤 시장이 나아진다는 응답은 43.8%에서 36.1%로 줄었다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64610-confidence-index-construction-execs-wait-for-project-dam-to-break-in-assessing-2027-markets"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "멕시코, 고속철 2,400㎞ 투자",
+   "body": "4년간 약 380억 달러를 들여 철도를 신설·개량한다. 멕시코시티~케레타로 구간은 2027년 하반기 운행이 목표다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64604-2026-global-review-mexico-ramps-up-high-speed-rail-work"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "ETH 취리히에 목재·콘크리트 교육연구동",
+   "body": "3억6,000만 달러 규모로 20층 타워를 포함한다. 화석연료 없는 에너지 시스템을 적용하며 2028년 착공, 2032년 준공 예정이다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64603-2026-global-review-green-research-facility-will-rise-in-zurich"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "AI로 찾은 해안 침식 '위험지점'",
+   "body": "노스캐롤라이나 해안 분석에서 침식 구간의 10%가 전체 토지 손실의 절반 가까이를 차지했다. 자연형 호안 복원 우선순위에 활용한다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64607-north-carolina-coastal-restoration-projects-deploy-ai-assistance-to-track-erosion"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "재난유산"
+  }
+ ],
+ "counts": {
+  "total": 24,
+  "intl": 13,
+  "kr": 11
+ },
+ "outlets": [
+  "아유경제",
+  "대한전문건설신문",
+  "국토일보",
+  "건축사신문",
+  "ArchDaily",
+  "Architectural Record",
+  "Architects' Journal",
+  "ENR",
+  "Bustler",
+  "Competitions.archi"
+ ],
+ "cardnews": [
+  {
+   "slug": "changdong-station-district-plan",
+   "tag": "URBAN",
+   "title": "창동역 일대, 고밀복합으로 다시 짠다",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "korea apartment buildings",
+   "slides": [
+    {
+     "heading": "창동역 일대\n다시 짠다",
+     "body": "30년 택지지구를 위한 새 지구단위계획"
+    },
+    {
+     "heading": "WHAT",
+     "body": "서울시가 12월 23일 창동역 일대 지구단위계획안을 수정 가결했다. 대상은 1985~1992년 조성된 택지개발지구다."
+    },
+    {
+     "heading": "MIXED USE",
+     "body": "일자리·주거·문화를 묶는 고밀복합개발을 추진한다. 공영주차장과 마트 부지 등은 특별계획구역이 된다."
+    },
+    {
+     "heading": "1.3×",
+     "body": "서울아레나를 고려한 관광숙박특화구역 11만8,000㎡. 조건을 갖춘 호텔은 용적률과 높이를 최대 1.3배까지 완화받는다."
+    },
+    {
+     "heading": "WALK",
+     "body": "중랑천과 초안산을 잇는 보행·녹지 네트워크를 만들고, 나무와 차양으로 '그늘 보행권'을 확보한다."
+    }
+   ]
+  },
+  {
+   "slug": "hangzhou-school-over-depot",
+   "tag": "SCHOOL",
+   "title": "지하철 차량기지 위의 학교",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 1,
+   "photo_query": "school building architecture",
+   "slides": [
+    {
+     "heading": "차량기지 위에\n학교를 올리다",
+     "body": "항저우 '무한의 섬' 학교 복합시설"
+    },
+    {
+     "heading": "GROUND",
+     "body": "땅이 귀한 고밀 도시에서, 지하철 차량기지 위 높은 플랫폼이 학교의 새로운 지면이 됐다."
+    },
+    {
+     "heading": "SCALE",
+     "body": "GLA 설계, 2026년 완공. 면적은 2만8,380㎡다."
+    },
+    {
+     "heading": "IDEA",
+     "body": "'나무 아래 모여 배우는 곳'이라는 루이스 칸의 학교관을 도시 속에서 다시 해석했다."
+    }
+   ]
+  },
+  {
+   "slug": "national-contract-rules-2027",
+   "tag": "POLICY",
+   "title": "2027년 달라지는 국가계약",
+   "ref": {
+    "section": "side"
+   },
+   "bg": 2,
+   "photo_query": "signing contract documents desk",
+   "slides": [
+    {
+     "heading": "국가계약\n이렇게 바뀐다",
+     "body": "선금·공고·공동도급 개선방안"
+    },
+    {
+     "heading": "선금",
+     "body": "5,000만 원 이하 소액계약 등은 업체별 통합 선금계좌를 쓸 수 있다. 2027년 1월 1일부터다."
+    },
+    {
+     "heading": "공고 기간",
+     "body": "현장설명이 있으면 설명일 전일부터 계산해 5일 전까지 공고해야 한다. 검토 시간을 보장하려는 조치다."
+    },
+    {
+     "heading": "공동도급",
+     "body": "주계약자 관리방식에서 대표자가 같은 법인끼리는 공동수급체를 꾸릴 수 없다."
+    },
+    {
+     "heading": "WHEN",
+     "body": "선금 외 법령·예규 개정은 2027년 상반기 중 마무리할 계획이다."
+    }
+   ]
+  }
+ ]
+}
