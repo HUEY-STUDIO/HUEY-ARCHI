@@ -1,0 +1,631 @@
+{
+ "vol": "VOL.01  NO.131",
+ "editor": "HUEY",
+ "counts": {
+  "total": 25,
+  "intl": 11,
+  "kr": 14
+ },
+ "outlets": [
+  "아유경제",
+  "대한전문건설신문",
+  "서울아파트신문",
+  "뉴스핌",
+  "건축사뉴스",
+  "국토일보",
+  "건축공간연구원",
+  "플랜바이",
+  "Archinect",
+  "ArchDaily",
+  "Architectural Record",
+  "Architects' Journal",
+  "ENR",
+  "Competitions.archi"
+ ],
+ "teasers": [
+  {
+   "title": "청년안심주택, 다시 움직인다",
+   "desc": "자양동 151세대, 2025년 이후 첫 신규 승인",
+   "label": "HOUSING"
+  },
+  {
+   "title": "92년 만에 되살아난 삼척 관아",
+   "desc": "1934년 헐린 동헌 권역 5개 동 복원",
+   "label": "HERITAGE"
+  },
+  {
+   "title": "신도시 혁신 아이디어 공모",
+   "desc": "대상 2억 원, 접수는 1월 22일까지",
+   "label": "COMPETITION"
+  },
+  {
+   "title": "미국 설계 경기, 끝내 바닥권",
+   "desc": "11월 건축청구지수 46.7",
+   "label": "MARKET"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 역세권 복합개발",
+  "lede": "왕십리역 앞에 39층 주상복합 — 4~6층은 아이들의 놀이·교육 공간으로",
+  "lede_em": "4~6층은 아이들의 놀이·교육 공간으로",
+  "image": "https://cdn.areyou.co.kr/news/photo/202612/100427_90608_5328.jpg",
+  "image_label": "아유경제",
+  "caption": "왕십리역C 역세권 활성화사업 조감도 ⓒ 서울시",
+  "body": [
+   "지하철 2·5호선과 수인분당선, 경의중앙선이 만나는 왕십리역 인근에 **지상 39층** 주상복합이 들어선다. 서울시는 12월 23일 제22차 도시·건축공동위원회에서 **'왕십리역C(행당동 295 일대) 역세권 활성화사업'** 특별계획구역 지정과 세부개발계획 결정안을 수정 가결했다. 왕십리역 일대에서는 A·B 구역에서도 같은 사업이 추진되고 있다.",
+   "용도지역을 제3종일반주거지역·준주거지역에서 **일반상업지역**으로 올리고, 연면적 약 **5만5,712㎡**, 지하 6층~지상 39층(높이 약 140m) 건물에 공동주택 **251가구**와 업무·근린생활시설을 담는다. 이 가운데 **48가구**는 공공주택이다.",
+   "눈에 띄는 것은 공공기여의 내용이다. 지상 4~6층에 약 **3,105㎡**의 복합교육문화시설을 만들어 공공키즈카페와 초등학생용 문화예술·디지털 체험공간, 동아리 활동 공간을 배치한다. 아동의 성장 단계에 맞춰 놀이·체험·교육을 한 건물 안에 쌓는 구성이다.",
+   "저층부 상업시설은 개방형 입면과 테라스를 공개공지에 접하게 해 가로와 이어지도록 했다. 왕십리역 9번 출구 쪽 보행 결절점에 공개공지를 두고 전면공지와 연결해 **'그늘보행권'**을 확보하며, 고산자로에는 1개 차로를 추가한다. 건축위원회 심의 등을 거쳐 **2027년 착공, 2031년 준공**이 목표다."
+  ],
+  "source": {
+   "outlet": "아유경제",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100427"
+    }
+   ]
+  },
+  "src_date": "2026-12-24",
+  "topic": "도시재생"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "title": "1월 8일부터 건설현장 의무 두 가지 — 전자카드 단말기 과태료, 외국인 안전교육",
+  "body": [
+   "새해 **1월 8일** 건설현장에 적용되는 의무가 한꺼번에 늘어난다. 전자카드 단말기를 설치하지 않으면 과태료를 물고, 외국인근로자를 새로 채용할 때는 기초안전보건교육 이수를 확인해야 한다."
+  ],
+  "facts": [
+   "단말기: 착공 전날까지 설치, 준공일까지 운영 (시행령 개정안)",
+   "과태료: 1차 **100만 원**, 2차 200만 원, 3차 이상 **300만 원** (개정안)",
+   "의무자: 여러 단계 도급이면 **원수급인**",
+   "외국인 교육: 1월 8일 이후 채용자 대상, 온라인 **3시간**·무료",
+   "면제: 건설업 기초안전보건교육 이수 후 건설업 채용 시",
+   "교육 위반: 근로자 1명당 1차 **10만 원**, 2차 20만 원, 3차 이상 50만 원"
+  ],
+  "body_after": [
+   "올해 11월 기준 단말기 설치 의무 공사 2만8,694곳 중 **1,058곳**이 미설치 상태다. 단말기 관련 세부 고시는 12월 28일까지 의견을 받는 단계라 최종안 확인이 필요하다."
+  ],
+  "source": {
+   "outlet": "대한전문건설신문",
+   "links": [
+    {
+     "text": "전자카드",
+     "url": "https://www.koscaj.com/news/articleView.html?idxno=328093"
+    },
+    {
+     "text": "외국인 교육",
+     "url": "https://www.koscaj.com/news/articleView.html?idxno=328083"
+    }
+   ]
+  },
+  "src_date": "2026-12-18",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "해외 · 연말 결산",
+   "title": "연회장·개선문·공항까지 — 2026년 미국 건축을 뒤흔든 논란들",
+   "body": [
+    "아키넥트가 올해 건축계 논란을 결산했다. 목록은 워싱턴의 공공 건축에 집중됐다. 백악관 연회장은 사업비가 **2억 달러에서 4억 달러**로 늘었고, 8월 항소법원이 의회 승인 부재를 이유로 위법으로 판단했으나 9월 연방대법원이 공사 지속을 허용했다.",
+    "케네디센터는 **2억5,700만 달러** 규모 개보수를 둘러싸고 미국건축가협회(AIA) 등이 공공 심의를 요구하는 소송을 냈지만, 12월 연방법원이 휴관을 허용했다. 약 76m 높이의 개선문 계획은 11월과 12월 잇달아 법원에서 제동이 걸렸다. 심의 절차와 설계자 선정의 투명성이 공통 쟁점이다."
+   ],
+   "source": {
+    "outlet": "Archinect",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://archinect.com/news/article/150580522/looking-back-at-architecture-s-most-notable-controversies-of-2026"
+     }
+    ]
+   },
+   "src_date": "2026-12-25",
+   "topic": "제도규제",
+   "image": "https://archinect.gumlet.io/uploads/e1/e1e5fa6298e07a4e9697936682188929.jpg",
+   "image_label": "ARCHINECT"
+  },
+  {
+   "kicker": "해외 · 업무시설",
+   "title": "밀라노 남쪽 옛 공업지대에 들어선 에너지 기업 스남 본사",
+   "body": [
+    "이탈리아 에너지 인프라 기업 **스남(Snam)**의 새 본사가 밀라노 남부 **심비오시스(Symbiosis)** 지구에 자리 잡았다. 설계는 **피우아르크(Piuarch)**, 면적은 **1만6,500㎡**이며 2025년 완공됐다.",
+    "옛 공업지역을 업무·도시 거점으로 바꾸는 대규모 재생사업의 일부다. 설계자는 지속가능성과 기술 혁신이라는 기업의 지향을 건물에 담았다고 설명한다. 조경은 스튜디오 안토니오 페라치가 맡았다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190700/snam-headquarters-piuarch"
+     }
+    ]
+   },
+   "src_date": "2026-12-25",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6b2a/6bde/3184/a500/0113/9de8/large_jpg/Piuarch_Snam_Headquarters_ph._Andrea_Martiradonna_03.jpg?1797942265",
+   "image_label": "ARCHDAILY"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "비엔날레",
+   "title": "건물을 '자재 창고'로 — 2027 베네치아 싱가포르관",
+   "body": [
+    "주제는 **'빌드 투 리저브'**. 사람이 사는 동안에도 부재를 떼어 재배치하고, 한 가구가 쓰지 않는 자재를 이웃이 다시 쓰는 주거를 제안한다. 큐레이터 **판이청** 팀이 공모 **38건** 가운데 선정됐다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190766/singapore-pavilion-to-explore-buildings-as-material-reserves-at-the-2027-venice-architecture-biennale"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6b2b/9271/70ad/ec54/dd7e/f933/large_jpg/singapore-pavilion-to-explore-buildings-as-material-reserves-at-the-2027-venice-architecture-biennale_1.jpg?1798017687",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "교육시설",
+   "title": "조드푸르의 골목과 중정을 닮은 학교",
+   "body": [
+    "인도 **샨무감 어소시에이츠**가 설계한 비디아슈람 글로벌 스쿨. 사막의 햇볕을 피하는 좁은 길과 중정, 테라스가 이어지는 옛 도시에서 실마리를 얻었다. 메헤랑가르 성채와 계단우물 답사가 출발점이 됐다. 면적 **4만 제곱피트(약 3,700㎡)**."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190633/vidhyashram-global-school-shanmugam-associates"
+     }
+    ]
+   },
+   "src_date": "2026-12-25",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6b2b/b362/70ad/ec54/dd7e/fa0f/large_jpg/vidhyashram-global-school-shanmugam-associates_1.jpg?1798026115",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "주택",
+   "title": "벽돌 마을에서 다시 실험한 벽돌집",
+   "body": [
+    "인도네시아 욕야카르타의 전통 벽돌 생산 마을에 지은 **'오마데사 하우스'**. 히크마티아르 아지즈 아키텍츠는 전통 형태를 베끼는 대신, 지역에서 나는 벽돌과 점토 기와를 새로운 방식으로 쓰는 데 집중했다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects"
+     }
+    ]
+   },
+   "src_date": "2026-12-25",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6b29/251e/3184/a500/0113/969d/large_jpg/1_Facade_Ukara_Studio.jpg?1797858606",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "국제공모",
+   "title": "바르셀로나 음악축제 무대를 설계할 건축가를 찾습니다",
+   "body": [
+    "스페인 콘센트리코와 **크루이야 페스티벌**이 2027년 무대 2곳의 디자인을 국제 공모한다. 축제는 **7월 7~10일** 포룸 공원에서 열린다. 무대를 관객과 공연자의 관계를 만드는 임시 건축으로 다시 생각하는 것이 과제다. 접수 일정은 주최 측 확인이 필요하다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190490/concentrico-x-cruilla-2027-international-open-calls-for-stage-design"
+     }
+    ]
+   },
+   "src_date": "2026-12-21",
+   "topic": "설계공모",
+   "image": "https://images.adsttc.com/media/images/6b23/ee42/3da7/2700/0111/1337/large_jpg/Cruilla_Concentrico.jpg?1797516881",
+   "image_label": "ARCHDAILY"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "주택공급",
+   "title": "멈췄던 청년안심주택 재개 — 자양동 151세대, 2025년 이후 첫 승인",
+   "body": [
+    "건대입구역 인근 자양동 9-4번지 일대에 지하 4층~지상 20층, **151세대** 청년안심주택이 들어선다. 서울시는 기본 공공기여율을 **15%에서 10%**로 낮추고 건설자금 이자지원율을 **4%**로 올렸다. 2027년 6월 착공, 2029년 11월 입주자 모집이 목표다."
+   ],
+   "source": {
+    "outlet": "서울아파트신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.seoulapt.co.kr/news/articleView.html?idxno=1691"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트",
+   "image": "https://cdn.seoulapt.co.kr/news/photo/202612/1691_1896_3130.png",
+   "image_label": "서울아파트신문"
+  },
+  {
+   "kicker": "재개발",
+   "title": "신당10구역 1,388세대 — 광희문 옆엔 6,108㎡ 역사공원",
+   "body": [
+    "신당동 236-100번지 일대 재개발안이 서울시 통합심의를 조건부로 통과했다. 지하 5층~지상 **33층**, 공공주택 125세대를 포함한다. 한양도성·광희문과 이어지는 **역사공원**, 지역 산업을 위한 봉제지원센터(가칭)도 함께 짓는다."
+   ],
+   "source": {
+    "outlet": "서울아파트신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.seoulapt.co.kr/news/articleView.html?idxno=1693"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "도시재생",
+   "image": "https://cdn.seoulapt.co.kr/news/photo/202612/1693_1899_4754.png",
+   "image_label": "서울아파트신문"
+  },
+  {
+   "kicker": "관광숙박",
+   "title": "남산 자락 장충동에 호텔·오피스텔 182실",
+   "body": [
+    "서울시가 장충동2가 191 일대 세부개발계획을 수정 가결했다. 지상 11층에 관광숙박 **112실**과 오피스텔 **70실**을 넣는다. 높이는 남산 고도지구 지침에 따라 최대 **45m**, 남산 방향 통경축도 확보한다. 옆 공영주차장·어린이집 부지는 도서관을 갖춘 복합공공시설이 된다."
+   ],
+   "source": {
+    "outlet": "아유경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100428"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "프로젝트",
+   "image": "https://cdn.areyou.co.kr/news/photo/202612/100428_90611_153.jpg",
+   "image_label": "아유경제"
+  },
+  {
+   "kicker": "공공주택",
+   "title": "평면 34종을 14종으로 — 방학역 복합사업의 '설계 다이어트'",
+   "body": [
+    "지상 39층 **420세대** 방학역 도심 공공주택 복합사업이 변경 심의를 조건부 통과했다. 기계실·주차 배치를 고쳐 지하를 **5층에서 4층**으로 줄이고, 단위세대 평면은 **34개에서 14개**로 단순화했다. 공사비와 공기를 함께 줄이려는 설계 변경이다."
+   ],
+   "source": {
+    "outlet": "서울아파트신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.seoulapt.co.kr/news/articleView.html?idxno=1692"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트",
+   "image": "https://cdn.seoulapt.co.kr/news/photo/202612/1692_1897_3712.png",
+   "image_label": "서울아파트신문"
+  },
+  {
+   "kicker": "문화유산 복원",
+   "title": "삼척도호부 관아, 동헌까지 되살렸다",
+   "body": [
+    "1934년 대부분 철거된 조선시대 관아의 동헌 권역 **5개 동**이 복원됐다. 사업비는 **58억 원**. 객사 권역(70억 원)에 이은 두 번째 단계로, 2010~2016년 발굴에서 확인한 건물터를 근거로 삼았다. 시는 국보 죽서루와 묶어 활용할 계획이다."
+   ],
+   "source": {
+    "outlet": "뉴스핌",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.newspim.com/news/view/20261221001083"
+     }
+    ]
+   },
+   "src_date": "2026-12-21",
+   "topic": "재난유산",
+   "image": "https://img.newspim.com/news/2026/12/21/2612211645183140_519_tc.jpg",
+   "image_label": "뉴스핌"
+  },
+  {
+   "kicker": "건설산업",
+   "title": "수주해도 빚으로 버틴다 — 건설업 이익률 올랐지만 차입도 늘어",
+   "body": [
+    "한국건설산업연구원 분석에서 3분기 건설업 영업이익률은 **5.37%**로 1년 전(2.76%)보다 크게 올랐다. 그러나 부채비율은 **99.08%**, 차입금 평균 이자율은 **5.07%**로 높아졌다. 내년 말까지 돌아올 회사채 만기는 **2조6,000억 원** 규모다."
+   ],
+   "source": {
+    "outlet": "대한전문건설신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.koscaj.com/news/articleView.html?idxno=328192"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  },
+  {
+   "kicker": "공공건축",
+   "title": "안성시 총괄계획가 차주영, 한국건축문화대상 장관상",
+   "body": [
+    "도시의 공공건축을 기획부터 유지관리까지 조정해 온 활동으로 **건축문화진흥 부문** 국토교통부장관상을 받았다. 안성시는 2024년 분야별 민간전문가를 공공건축가로 위촉했고, **3년 연속** 경기도 건축행정 건실화 평가 대상을 받았다."
+   ],
+   "source": {
+    "outlet": "건축사뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.a-news.kr/news/articleView.html?idxno=14097"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "수상",
+   "image": "https://cdn.a-news.kr/news/photo/202612/14097_20547_2320.jpg",
+   "image_label": "건축사뉴스"
+  },
+  {
+   "kicker": "설계공모",
+   "title": "LH '신도시 혁신 아이디어' 공모 — 무대는 광명시흥",
+   "body": [
+    "한국토지주택공사가 광명시흥 공공주택지구(약 **1,271만㎡**, 6만7,000호)를 대상으로 공간구조·교통·AI·안전 등 도시계획 전 분야의 아이디어를 모은다. 대상 **2억 원**, 최우수상·우수상 각 1억5,000만 원. 접수 마감은 **2027년 1월 22일** 17시다."
+   ],
+   "source": {
+    "outlet": "플랜바이",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.planby.us/ko/competitions/lh-735611"
+     }
+    ]
+   },
+   "topic": "설계공모"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "주차장법령 민원 687건 정리한 사례집",
+   "body": "국토부가 발간했다. 주차구획을 분리수거장 등으로 바꿀 때 법정 주차대수를 밑돌면 안 된다는 점 등을 담았다.",
+   "source": {
+    "outlet": "서울아파트신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.seoulapt.co.kr/news/articleView.html?idxno=1696"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "제도규제"
+  },
+  {
+   "title": "철도안전 종합대책 — 16개 과제",
+   "body": "내년 7월부터 관제실과 현장이 작업 전 과정을 실시간 공유한다. 콘크리트 침목 교체 등 시설개량 투자는 연 1,000억 원으로 두 배가 된다.",
+   "source": {
+    "outlet": "국토일보",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ikld.kr/news/articleView.html?idxno=346421"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "제도규제"
+  },
+  {
+   "title": "전문건설 수주 3년 연속 감소",
+   "body": "2025년 계약액은 101조6,033억 원으로 6.4% 줄었다. 업체당 평균은 14억6,800만 원이다.",
+   "source": {
+    "outlet": "대한전문건설신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.koscaj.com/news/articleView.html?idxno=328221"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "도시재생에 AI를 — auri 정책 제안",
+   "body": "쇠퇴 진단부터 성과평가까지 AI를 연계하되, 광역 단위에서 먼저 시범 적용하고 법적 근거와 검증 기준을 갖추자는 내용이다.",
+   "source": {
+    "outlet": "건축공간연구원",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.auri.re.kr/board.es?mid=a10401030000&bid=0013&act=view&list_no=7823"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "도시재생"
+  },
+  {
+   "title": "미국 건축청구지수 46.7",
+   "body": "기준선 50을 밑돌며 부진이 이어졌다. 공동주택 부문이 40.8로 가장 낮고, 상업·산업은 49.7로 보합에 가까웠다.",
+   "source": {
+    "outlet": "Architectural Record",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architecturalrecord.com/articles/18598-architecture-billings-index-closes-the-year-locked-in-downward-trend"
+     }
+    ]
+   },
+   "src_date": "2026-12-16",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "런던 1,900가구 단지, 저렴주택 축소안 부결",
+   "body": "타워햄리츠 구의회가 저렴주택을 401가구에서 72가구로 줄이려던 CZWG의 변경안을 거부했다.",
+   "source": {
+    "outlet": "Architects' Journal",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architectsjournal.co.uk/news/czwg-isle-of-dogs-scheme-rejected-following-reduction-in-affordable-homes"
+     }
+    ]
+   },
+   "src_date": "2026-12-21",
+   "topic": "제도규제"
+  },
+  {
+   "title": "60년 묵은 콜로라도 송수관, 다시 전진",
+   "body": "미 하원이 상환 조건을 완화하는 법안을 통과시켰다. 완공되면 40개 지역 5만여 명에게 정수된 물을 보낸다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64615-congress-approves-repayment-terms-allowing-colorados-long-delayed-arkansas-valley-conduit-to-move-forward"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "제도규제"
+  },
+  {
+   "title": "로헬리오 살모나상 최종 후보 17점",
+   "body": "'우리를 잇는 공간'을 주제로 멕시코·엘살바도르·콜롬비아·베네수엘라·브라질의 작품이 올랐다. 결과는 2027년 4월 발표된다.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190614/the-rogelio-salmona-latin-american-architecture-award-announces-17-finalists-fostering-open-and-collective-spaces"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "수상"
+  },
+  {
+   "title": "버려진 도시 하천을 공원으로 — 국제 아이디어 공모",
+   "body": "1~2㎞ 가상 하천 구간을 홍수에 강한 공원으로 바꾸는 과제다. 등록은 1월 4일, 제출은 1월 13일까지.",
+   "source": {
+    "outlet": "Competitions.archi",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://competitions.archi/competition/urban-river-reclamation-park/"
+     }
+    ]
+   },
+   "src_date": "2026-12-08",
+   "topic": "설계공모"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "wangsimni-station-c-39f",
+   "tag": "URBAN",
+   "title": "왕십리역 앞 39층, 아이들 공간을 품다",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "seoul city buildings",
+   "slides": [
+    {
+     "heading": "왕십리역 앞\n39층이 선다",
+     "body": "4~6층은 아이들의 놀이·교육 공간으로"
+    },
+    {
+     "heading": "WHAT",
+     "body": "네 개 노선이 만나는 왕십리역 인근 행당동 295 일대. 서울시가 역세권 활성화사업 계획을 12월 23일 수정 가결했다."
+    },
+    {
+     "heading": "SCALE",
+     "body": "지하 6층~지상 39층, 높이 약 140m. 공동주택 251가구 가운데 48가구가 공공주택이다."
+    },
+    {
+     "heading": "3,105㎡",
+     "body": "공공기여로 지상 4~6층에 복합교육문화시설을 만든다. 키즈카페부터 초등학생 디지털 체험공간까지 이어진다."
+    },
+    {
+     "heading": "STREET",
+     "body": "저층 상가는 테라스로 거리에 열고, 9번 출구 쪽에는 누구나 쉬는 공개공지와 그늘길을 둔다."
+    },
+    {
+     "heading": "WHEN",
+     "body": "건축위원회 심의 등을 거쳐 2027년 착공, 2031년 준공이 목표다."
+    }
+   ]
+  },
+  {
+   "slug": "us-architecture-controversies-2026",
+   "tag": "REVIEW",
+   "title": "2026년 미국 건축을 뒤흔든 논란들",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 1,
+   "photo_query": "washington dc monument",
+   "slides": [
+    {
+     "heading": "워싱턴 건축\n논란의 1년",
+     "body": "아키넥트가 꼽은 2026년의 쟁점"
+    },
+    {
+     "photo_query": "kennedy center washington",
+     "heading": "KENNEDY CENTER",
+     "body": "2억5,700만 달러 개보수를 두고 건축가협회 등이 공공 심의를 요구하며 소송을 냈다. 12월 연방법원은 휴관을 허용했다."
+    },
+    {
+     "photo_query": "white house washington",
+     "heading": "BALLROOM",
+     "body": "백악관 연회장 사업비는 2억 달러에서 4억 달러로 늘었다. 항소법원은 위법으로 봤지만 대법원이 공사 지속을 허용했다."
+    },
+    {
+     "heading": "ARCH",
+     "body": "높이 약 76m, 2억5,000만 달러로 추산되는 개선문 계획. 11월과 12월 법원이 잇달아 제동을 걸었다."
+    },
+    {
+     "photo_query": "dulles airport",
+     "heading": "DULLES",
+     "body": "에로 사리넨이 설계한 덜레스 공항도 재설계 요구를 받았다. 자하 하디드 아키텍츠 등이 제안서를 냈다."
+    }
+   ]
+  },
+  {
+   "slug": "jan-8-site-rules-2027",
+   "tag": "POLICY",
+   "title": "1월 8일, 건설현장이 챙길 두 가지",
+   "ref": {
+    "section": "side"
+   },
+   "bg": 2,
+   "photo_query": "construction workers safety helmet",
+   "slides": [
+    {
+     "heading": "1월 8일\n현장이 바뀐다",
+     "body": "전자카드 단말기와 외국인 안전교육"
+    },
+    {
+     "heading": "단말기",
+     "body": "설치 의무를 어기면 과태료 대상이다. 개정안 기준 1차 100만 원, 3차 이상 300만 원이다."
+    },
+    {
+     "heading": "1,058곳",
+     "body": "올해 11월 기준 의무가 있는데도 단말기를 달지 않은 공사 수. 지난해 517곳의 두 배를 넘었다."
+    },
+    {
+     "heading": "외국인 교육",
+     "body": "1월 8일 이후 채용하는 외국인근로자는 기초안전보건교육을 이수해야 한다. 온라인 3시간, 무료다."
+    },
+    {
+     "heading": "CHECK",
+     "body": "체류자격과 건설업 기초교육 이수증을 함께 확인하자. 건설업 교육 이수자는 건설업 채용 때 면제된다."
+    }
+   ]
+  }
+ ]
+}
