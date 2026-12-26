@@ -1,0 +1,627 @@
+{
+ "vol": "VOL.01  NO.132",
+ "editor": "HUEY",
+ "counts": {
+  "total": 24,
+  "intl": 10,
+  "kr": 14
+ },
+ "outlets": [
+  "한국경제",
+  "하우징헤럴드",
+  "대한전문건설신문",
+  "경향신문",
+  "이투데이",
+  "아유경제",
+  "연합뉴스",
+  "국토일보",
+  "남양주뉴스",
+  "Dezeen",
+  "ArchDaily",
+  "designboom",
+  "ENR",
+  "The Competitions Blog"
+ ],
+ "teasers": [
+  {
+   "title": "땅을 파지 않고 지은 화장실",
+   "desc": "풍납동 왕궁터 추정지, 묻혀 있던 정화조 재사용",
+   "label": "HERITAGE"
+  },
+  {
+   "title": "LH, 17년 만에 다시 둘로",
+   "desc": "내년 초 분리 로드맵 발표 예정",
+   "label": "POLICY"
+  },
+  {
+   "title": "극장이 있던 자리에 도서관",
+   "desc": "싱가포르 앙모키오, 쇼핑몰 4층의 책 타워",
+   "label": "PROJECT"
+  },
+  {
+   "title": "뉴욕 앞 강변에 하늘 터미널",
+   "desc": "도심항공 국제공모, 1월 31일 마감",
+   "label": "COMPETITION"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 도심 공공주택",
+  "lede": "약수·불광·장위·상봉에 7,177가구 — LH, 멈춰 있던 저층주거지 4곳의 건설사를 찾는다",
+  "lede_em": "멈춰 있던 저층주거지 4곳",
+  "image": "https://img.hankyung.com/photo/202612/01.42381516.1.jpg",
+  "image_label": "한국경제",
+  "caption": "여의도에서 바라본 서울 시내 (자료사진) ⓒ 한경DB",
+  "body": [
+   "서울의 오래된 저층주거지 네 곳에서 멈춰 있던 공공 주도 재개발이 다시 움직인다. 한국토지주택공사(LH)는 12월 24일 도심 공공주택 복합사업 **4개 지구**의 복합사업참여자, 곧 LH와 함께 사업을 이끌 민간 건설사를 찾는 공모에 들어갔다. 모두 **7,177가구**, 사업 규모는 **3조2,859억 원**이다.",
+   "가장 큰 곳은 은평구 불광근린공원 인근으로 최고 40층 **2,438가구**(1조430억 원)다. 중구 약수역 인근은 최고 40층 **1,730가구**, 성북구 장위12구역은 최고 34층 **1,519가구**, 중랑구 상봉터미널 인근은 최고 45층 **1,490가구**다. 유형별로는 공공분양 5,395가구, 공공임대 1,064가구, 이익공유형 718가구로 나뉜다.",
+   "네 곳은 지난해 9·7 대책에 담긴 저층주거지 용적률 추가 완화 협의가 길어지며 사업이 늦어졌다. LH는 용적률이 풀리면 사업성이 나아지고 주민 불만도 상당 부분 풀릴 것으로 본다. 참가의향서는 **12월 28일**, 사업신청서는 **2027년 3월 8일** 받는다. 2029년 상반기 철거와 착공, 지구별로 2033~2035년 준공이 목표다.",
+   "관건은 건설사가 실제로 나설지다. 올해 도심복합사업 공모 가운데 **5개 지구**는 무응찰이나 단독 응찰로 유찰돼 다시 공고됐다. 사업자가 LH 보증 없이 공사비를 조달해야 하는 부담이 이유로 꼽힌다. LH는 내년에 설계공모와 시공자 선정을 하나로 묶은 **설계·시공 일괄공모**로 기간을 줄이겠다고 밝혔다."
+  ],
+  "source": [
+   {
+    "outlet": "하우징헤럴드",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.housingherald.co.kr/news/articleView.html?idxno=63865"
+     }
+    ]
+   },
+   {
+    "outlet": "한국경제",
+    "links": [
+     {
+      "text": "공모",
+      "url": "https://www.hankyung.com/article/202612251946i"
+     },
+     {
+      "text": "유찰 현황",
+      "url": "https://www.hankyung.com/article/2026120380791"
+     }
+    ]
+   }
+  ],
+  "src_date": "2026-12-25",
+  "topic": "프로젝트"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "title": "새해 건설현장 안전·임금 일정표 — 1월 임금구분지급제, 4월 안전관리비 의무 확대",
+  "body": [
+   "정부가 '2027년 경제정책방향'에서 내놓은 고용노동 분야 과제 가운데 건설현장에 닿는 일정을 추렸다. **임금 체불 예방**과 **산업재해 예방**이 두 축이다."
+  ],
+  "facts": [
+   "1월: 건설·조선업 도급사업에 **임금구분지급제** 시행",
+   "1월 28일: **중대재해 예방 포상금** 제도 시행",
+   "1월 중: 노사정 '안전한일터위원회' 출범",
+   "4월: 산업안전보건관리비 계상 의무, **건설업 원청**까지 확대 예정",
+   "4월부터: 30인 미만 사업장 노동감독, 전국 지방정부로 순차 확대",
+   "하반기: 고위험 업종 안전·보건관리자 선임 대상 50인 → **20인 이상**"
+  ],
+  "body_after": [
+   "안전·보건관리자 선임 기준이 낮아지면 그동안 대상이 아니던 중소 규모 사업장도 인력 계획을 다시 짜야 한다. 정부 발표 단계의 일정이므로 세부 적용 범위는 법령과 고시로 확인해야 한다."
+  ],
+  "source": {
+   "outlet": "대한전문건설신문",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.koscaj.com/news/articleView.html?idxno=328159"
+    }
+   ]
+  },
+  "src_date": "2026-12-22",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "해외 · 도서관",
+   "title": "쇼핑몰 옛 영화관이 '라이브러리플렉스'로 — 싱가포르 앙모키오 도서관",
+   "body": [
+    "싱가포르 앙모키오의 쇼핑몰 AMK 허브 4층, 영화관이 있던 자리에 **3,000㎡** 도서관이 들어섰다. 설계는 **스콧 브라운리그**. 입구를 지나면 두 개 층 높이의 공간에 나선형 책 타워가 서 있고, 그 안에는 옛 극장을 떠올리게 하는 360도 디지털 상영 공간이 있다.",
+    "설계자는 도서관이 조용하고 균일해야 한다는 통념에서 벗어나려 했다고 말한다. 책장은 높낮이를 달리하며 문과 벽감, 열람석이 된다. 햇빛이 들지 않는 실내라는 약점은 테라코타 타일과 목재, 식물로 보완했다. 유동인구가 많은 곳으로 도서관을 옮기는 싱가포르의 **15년 장기계획**에 따른 사업이다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/"
+     }
+    ]
+   },
+   "src_date": "2026-12-26",
+   "topic": "프로젝트",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/scott-brownrigg-ang-mo-kio-library-plex_dezeen_2364_col_4-1024x768.jpg",
+   "image_label": "DEZEEN"
+  },
+  {
+   "kicker": "해외 · 친환경건축",
+   "title": "빗물로 살고 소변으로 비료를 만드는 오피스, 5년의 성적표",
+   "body": [
+    "미국 포틀랜드의 **PAE 리빙 빌딩**이 문을 연 지 5년이 됐다. 지상 5층, 약 **5,400㎡**로, 가장 까다로운 친환경 인증인 '리빙 빌딩 챌린지'를 완전히 충족한 상업 건물 가운데 세계 최대다. 건물 안팎의 태양광으로 쓰는 전력의 **113%**를 만들고, 필요한 물은 모두 빗물을 모아 처리해 쓴다.",
+    "운영은 쉽지 않았다. 지난달에는 제어 문제로 히트펌프가 멈추지 않아 사무실이 섭씨 27도를 웃돌았다. 마감재를 줄이려고 드러낸 목재 천장과 콘크리트 바닥은 소리가 울리는 문제를 남겼다. 반면 석 달 가뭄 뒤에도 물탱크는 **90%** 가까이 차 있었고, 퇴비화 장치 **20대**는 아직 한 번도 비울 필요가 없었다."
+   ],
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64602-lessons-learned-on-worlds-largest-commercial-living-building-challenge-facility-five-years-in"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트",
+   "image": "https://www.enr.com/ext/resources/2026/12/23/WEB_Composters.jpg",
+   "image_label": "ENR"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "미술관",
+   "title": "풀 언덕 아래로 내려가 하늘을 본다 — 터렐의 100번째 스카이스페이스",
+   "body": [
+    "덴마크 **아로스 오르후스 미술관**의 '애즈 신 빌로'를 사진가 다비트 알트라트가 기록했다. 풀로 덮인 언덕 아래 원형 콘크리트 방에서 천장 구멍으로 하늘을 본다. 제임스 터렐의 **100번째** 스카이스페이스로, 슈미트 해머 라센과 함께한 미술관 확장의 일부로 6월 문을 열었다."
+   ],
+   "source": {
+    "outlet": "designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath/"
+     }
+    ]
+   },
+   "src_date": "2026-12-26",
+   "topic": "프로젝트",
+   "image": "https://www.designboom.com/twitterimages/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-1200.jpg",
+   "image_label": "DESIGNBOOM"
+  },
+  {
+   "kicker": "3D 프린팅",
+   "title": "흙으로 출력한 자급자족 농가 — 이탈리아 '샴발라'",
+   "body": [
+    "3D 프린팅 기업 **와스프(WASP)**와 식물 향료 기업 올파티바가 에밀리아로마냐 언덕에 **8헥타르** 야외 실험장을 열었다. 중심은 3D 프린팅으로 지은 자급자족 농가 '이타카'. 약용식물원과 빗물 수집 설비를 함께 두고, 다른 곳에서도 되풀이할 수 있는 건축 모델을 시험한다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1042422/shamballa-opens-in-italy-as-a-3d-printed-research-site-exploring-self-sufficient-sustainable-living"
+     }
+    ]
+   },
+   "src_date": "2026-12-25",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6a2d/f19b/6341/4201/8a2c/3dc9/large_jpg/the-laboratory-for-sustainable-futures_4.jpg?1781395894",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "공동주택",
+   "title": "사다리꼴 땅에 어긋나게 쌓은 집 11채",
+   "body": [
+    "브라질 벨루오리존치 로르지스 지구의 **카타리나 빌딩**. 지젤리 보르지스 아르키테투라가 서로 다른 주택 **11채**를 상자처럼 엇갈려 쌓았다. 작은 사다리꼴 대지라는 제약이 그대로 건물의 형태가 됐다. 연면적 **2,181㎡**, 2026년 완공."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190679/casamirador-catarina-building-gisele-borges-arquitetura"
+     }
+    ]
+   },
+   "src_date": "2026-12-26",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6b29/7581/3184/a500/0113/9bee/large_jpg/12-LEANDRO.jpg?1797879225",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "국제공모",
+   "title": "맨해튼 건너편 강변에 '도심항공 터미널'을 그려라",
+   "body": [
+    "뉴저지주 저지시티 뉴포트 헬리스톱의 약 **1만5,000㎡** 강변 부지에 전기 수직이착륙기 터미널을 제안하는 국제 아이디어 공모다. 승객 시설과 전망 공간, 비상 대응, 수변 방재를 함께 풀어야 한다. 등록과 제출 모두 **2027년 1월 31일** 마감, 총상금 **1만 달러**. 결과는 2월 중 발표된다."
+   ],
+   "source": {
+    "outlet": "The Competitions Blog",
+    "links": [
+     {
+      "text": "공모",
+      "url": "https://thecompetitionsblog.com/2026/12/urban-air-mobility-terminal-of-new-york-international-design-competition-call-for-entries/"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "설계공모",
+   "image": "https://thecompetitionsblog.com/wp-content/uploads/formidable/11/DU-UAMT-2026_Cover-4.jpg",
+   "image_label": "COMPETITIONS BLOG"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "모아타운",
+   "title": "'아파트 불가' 일원동 단독주택지에 최고 26층 1,031가구",
+   "body": [
+    "서울시가 12월 24일 소규모주택정비 통합심의에서 일원동 619 일대 모아타운 관리계획을 심의했다. 지구단위계획상 아파트를 지을 수 없던 개포지구 단독주택지다. 용도지역을 올리는 대신 임대주택 **301가구**와 기반시설을 공공기여로 확보하고, 지하에는 주민에게 여는 공영주차장 약 **157면**을 둔다."
+   ],
+   "source": {
+    "outlet": "한국경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.hankyung.com/article/2026122522651"
+     }
+    ]
+   },
+   "src_date": "2026-12-25",
+   "topic": "도시재생"
+  },
+  {
+   "kicker": "주택정책",
+   "title": "17년 만에 다시 나뉘는 LH — 내년 초 '분리 로드맵'",
+   "body": [
+    "국토교통부가 LH를 개발공사와 자산공사(가칭)로 나누는 로드맵을 내년 초 내놓을 예정이다. 쟁점은 돈이다. LH 부채는 올해 **197조 원**대에서 2030년 **370조 원**대로 늘 전망이고, 임대주택 출자금이 자산공사로 넘어가면 개발공사의 채권 발행 한도가 줄 수 있다. 2030년까지 공적주택 **50만 가구** 착공 목표에도 영향이 갈 수 있다."
+   ],
+   "source": {
+    "outlet": "한국경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.hankyung.com/article/2026122523611"
+     }
+    ]
+   },
+   "src_date": "2026-12-25",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "역사도시",
+   "title": "경남 첫 '고도' 앞둔 함안, 아라가야 왕도를 되살린다",
+   "body": [
+    "함안군이 2027~2036년 **3,000억 원** 규모의 고도 보존·육성 계획을 세웠다. 왕성·왕릉·성산 3개 지구로 나눠 왕성 추정지를 공원으로 정비하고, 현 군청사 자리에는 복합문화공간을 짓는다. 중앙심의위원회는 12월 18일 고도 지정을 의결했으며, 시행령이 개정되면 국내 **6번째** 고도가 된다."
+   ],
+   "source": {
+    "outlet": "경향신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.khan.co.kr/article/202612221241001"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "재난유산",
+   "image": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.19bec04cf2154c51b36d2e725d8cafd7_P1.jpg",
+   "image_label": "경향신문"
+  },
+  {
+   "kicker": "생활SOC",
+   "title": "굴착이 막힌 왕궁터 옆, 묻힌 정화조로 지은 화장실",
+   "body": [
+    "풍납토성 '왕궁터 추정지'인 송파구 경당역사공원 옆에 공중화장실이 생겼다. 유산 보호를 위해 지하 굴착이 전면 불허되자, 구는 보상을 마친 인접 부지의 건물을 철거하고 **이미 묻혀 있던 정화조**를 그대로 썼다. 사업비는 **6,000만 원**, 12월 21일 개방했다."
+   ],
+   "source": {
+    "outlet": "이투데이",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.etoday.co.kr/news/view/2664497"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "재난유산",
+   "image": "https://img.etoday.co.kr/pto_db/2026/12/20261223111833_2437969_1199_899.JPG",
+   "image_label": "이투데이"
+  },
+  {
+   "kicker": "역세권 활성화",
+   "title": "고속터미널역 인근에 20층 업무·상업복합 — 공공기여는 현금 495억",
+   "body": [
+    "반포동 59-3 일대가 일반상업지역으로 바뀌고 지하 6층~지상 **20층**(높이 약 114m), 연면적 약 **3만2,000㎡** 복합시설이 들어선다. 주변에 생활시설이 충분하다고 보고 공공기여 약 **495억 원**을 전액 현금으로 받아 기반시설이 부족한 지역에 쓴다. 2027년 하반기 착공, 2030년 하반기 준공이 목표다."
+   ],
+   "source": {
+    "outlet": "아유경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100426"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "도시재생",
+   "image": "https://cdn.areyou.co.kr/news/photo/202612/100426_90606_4931.jpg",
+   "image_label": "아유경제"
+  },
+  {
+   "kicker": "주거지 정비",
+   "title": "시장 상인이 남는 재개발 — 미아동 468가구에 공공임대상가",
+   "body": [
+    "삼양사거리역 인근 미아동 698-1 일대에 지하 5층~지상 29층, 4개 동 **468가구**가 들어선다. 솔샘시장의 기능을 지키고 상인이 밀려나지 않도록 저층부에 **공공임대상가**를 두고 공공보행통로와 잇는다. 어린이집과 경로당을 연결한 '이음마당'도 만든다."
+   ],
+   "source": {
+    "outlet": "아유경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.areyou.co.kr/news/articleView.html?idxno=100419"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "도시재생",
+   "image": "https://cdn.areyou.co.kr/news/photo/202612/100419_90592_4230.jpg",
+   "image_label": "아유경제"
+  },
+  {
+   "kicker": "공항시설",
+   "title": "인천공항에 대형 화물기 2대가 들어가는 정비고 가동",
+   "body": [
+    "미국 아틀라스항공의 화물기 정비고가 12월 24일 운영을 시작했다. 사업비 **1,872억 원**으로 지하 1층~지상 4층 격납고와 부속시설 5개 동을 지었다. 좌석 통로가 두 줄인 대형기 **2대**를 한 번에 수용하며, 29일 첫 화물기가 들어온다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261224117400065"
+     }
+    ]
+   },
+   "src_date": "2026-12-27",
+   "topic": "프로젝트",
+   "image": "https://img4.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224117400065_01_i_P4.jpg",
+   "image_label": "연합뉴스"
+  },
+  {
+   "kicker": "설계공모 · 심사 단계",
+   "title": "양정역세권 공원·녹지 28만㎡, 조경 설계안 접수 마감 — 1월 당선작",
+   "body": [
+    "LH가 남양주 양정역세권 도시개발구역의 공원·녹지 **28만4,406㎡**를 설계할 팀을 뽑는 공모다. 비전은 '양정 도시:숨 포레스트', 용역비는 약 **27억2,100만 원**. 공고 일정상 작품 접수는 12월 23일 끝났고, 2027년 1월 심사를 거쳐 당선작을 발표한다. 신규 참가는 받지 않는다."
+   ],
+   "source": {
+    "outlet": "남양주뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://nyjnews.net/sub_read.html?uid=49484&section=&section2="
+     }
+    ]
+   },
+   "src_date": "2026-10-13",
+   "topic": "설계공모"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "부산 범천동 철도차량정비단, 120년 부지 반환 운동",
+   "body": "주민과 시민단체 100여 명이 24일 서면에서 서명운동을 벌였다. 이전·반환 일정을 구체화하고 활용 논의에 시민을 참여시키라는 요구다.",
+   "source": {
+    "outlet": "국토일보",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ikld.kr/news/articleView.html?idxno=346431"
+     }
+    ]
+   },
+   "src_date": "2026-12-26",
+   "topic": "도시재생"
+  },
+  {
+   "title": "서울 정비사업, 두 달간 17조 원 입찰",
+   "body": "내년 1~2월 16곳이 시공사 입찰을 마감한다. 올해 10대 건설사의 1조 원 이상 수주 18건 중 16건은 수의계약이었다.",
+   "source": {
+    "outlet": "한국경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.hankyung.com/article/202612241035i"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "동부건설, 앰코 광주 반도체 공장 4,446억 수주",
+   "body": "연면적 10만2,604㎡, 지상 4층 생산시설을 2028년 6월까지 짓는다. 10월 계약분을 합치면 같은 사업장에서 7,189억 원이다.",
+   "source": {
+    "outlet": "국토일보",
+    "links": [
+     {
+      "text": "기사",
+      "url": "http://www.ikld.kr/news/articleView.html?idxno=346427"
+     }
+    ]
+   },
+   "src_date": "2026-12-24",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "신간 '20세기 도시를 넘어서'",
+   "body": "김세용 고려대 교수가 개발·공급 중심의 도시정책을 '공간 복지'로 옮기자고 제안한다. 걸어서 닿는 공원·도서관·보건소가 핵심이다.",
+   "source": {
+    "outlet": "한국경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.hankyung.com/article/202612252213i"
+     }
+    ]
+   },
+   "src_date": "2026-12-25",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "방글라데시 범람원 주택, 델프트 식물원의 정자로",
+   "body": "건축가 마리나 타바숨이 기증한 조립식 주택을 TU델프트 학생 19명이 해체해 다시 지었다. 되돌릴 수 있는 나사말뚝 6개로 땅에 고정했다.",
+   "source": {
+    "outlet": "designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/"
+     }
+    ]
+   },
+   "src_date": "2026-12-26",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "차고 지붕을 걷어내고 빛을 들인 화실",
+   "body": "영국 에드워드 매캔 아키텍츠가 1980년대 차고의 벽돌벽은 남기고 반투명 폴리카보네이트 지붕창을 올렸다. 면적 36㎡.",
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/"
+     }
+    ]
+   },
+   "src_date": "2026-12-26",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "프랑스, 원전 6기에 약 1,000억 달러",
+   "body": "국영 전력사 EDF 이사회가 12월 10일 투자를 승인했다. 2027년 주요 공사를 시작하며 첫 부지 팡리의 완공 목표는 2038년이다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64605-2026-global-review-france-advances-build-of-14-nuclear-reactors"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "이탈리아 노바라, 36억 달러 반도체 공장 설계 착수",
+   "body": "싱가포르 실리콘박스의 첫 해외 공장이다. 스탄텍과 드레스앤드좀머가 기본설계를 맡았고 2027년 착공이 목표다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64608-2026-global-review-semiconductor-plant-design-begins-in-italy"
+     }
+    ]
+   },
+   "src_date": "2026-12-23",
+   "topic": "프로젝트"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "lh-seoul-four-sites-7177",
+   "tag": "HOUSING",
+   "title": "멈췄던 네 동네, 7,177가구가 움직인다",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "seoul apartment buildings",
+   "slides": [
+    {
+     "heading": "멈췄던 네 동네\n7,177가구",
+     "body": "LH, 서울 저층주거지 4곳의 건설사를 찾는다"
+    },
+    {
+     "heading": "WHERE",
+     "body": "은평 불광, 중구 약수, 성북 장위, 중랑 상봉. 오래된 저층주거지 네 곳을 공공이 이끌어 고밀 개발한다."
+    },
+    {
+     "heading": "SCALE",
+     "body": "가장 큰 곳은 불광근린공원 인근 2,438가구. 층수는 최고 34~45층, 네 곳 사업비를 합치면 3조2,859억 원이다."
+    },
+    {
+     "heading": "WHO LIVES",
+     "body": "공공분양 5,395가구, 공공임대 1,064가구, 이익공유형 718가구로 나뉜다."
+    },
+    {
+     "heading": "RISK",
+     "body": "올해 도심복합사업 5개 지구가 무응찰이나 단독 응찰로 다시 공고됐다. 이번엔 건설사가 나설지가 관건이다."
+    },
+    {
+     "heading": "WHEN",
+     "body": "사업신청서는 2027년 3월 8일까지. 2029년 상반기 철거와 착공, 2033~2035년 준공이 목표다."
+    }
+   ]
+  },
+  {
+   "slug": "haman-aragaya-ancient-capital",
+   "tag": "HERITAGE",
+   "title": "아라가야의 왕도, 함안이 되살린다",
+   "ref": {
+    "section": "korea",
+    "index": 2
+   },
+   "bg": 1,
+   "photo_query": "korean burial mounds",
+   "slides": [
+    {
+     "heading": "아라가야의 왕도\n다시 깨어난다",
+     "body": "경남 첫 '고도' 지정을 앞둔 함안의 10년 계획"
+    },
+    {
+     "heading": "WHAT",
+     "body": "고도는 과거 정치·문화의 중심지였던 도시다. 시행령이 개정되면 함안은 국내 6번째, 경남 첫 고도가 된다."
+    },
+    {
+     "heading": "왕성",
+     "body": "왕성 터로 추정되는 가야리 유적을 공원으로 정비한다. 왕성을 지키던 봉산산성에는 전망대와 탐방로를 놓는다."
+    },
+    {
+     "heading": "왕릉",
+     "body": "세계유산 말이산고분군의 경관을 가다듬고, 군청이 옮겨 간 자리에는 복합문화공간을 짓는다."
+    },
+    {
+     "heading": "3,000억",
+     "body": "2027년부터 2036년까지 구상한 사업 규모다. 고도로 지정되면 주거환경과 거리 정비에도 국비를 지원받는다."
+    }
+   ]
+  },
+  {
+   "slug": "pae-living-building-five-years",
+   "tag": "GREEN",
+   "title": "빗물로 사는 오피스, 5년의 성적표",
+   "ref": {
+    "section": "intl_feature",
+    "index": 1
+   },
+   "bg": 2,
+   "photo_query": "mass timber interior",
+   "slides": [
+    {
+     "heading": "빗물로 사는\n오피스의 5년",
+     "body": "미국 포틀랜드 PAE 리빙 빌딩이 배운 것들",
+     "photo_query": "portland oregon"
+    },
+    {
+     "heading": "113%",
+     "body": "쓰는 전력보다 더 많이 만든다. 건물 안팎의 태양광 패널이 전력의 113%를 생산한다.",
+     "photo_query": "solar panels roof"
+    },
+    {
+     "heading": "WATER",
+     "body": "필요한 물은 모두 모아서 처리해 쓴다. 석 달 가뭄이 지나도 물탱크는 90% 가까이 차 있었다.",
+     "photo_query": "rain drops window"
+    },
+    {
+     "heading": "TROUBLE",
+     "body": "제어 문제로 난방이 멈추지 않아 사무실이 섭씨 27도를 웃돌았다. 복잡한 설비는 운영하는 사람의 몫도 키웠다."
+    },
+    {
+     "heading": "LESSON",
+     "body": "마감재를 줄여 드러낸 목재와 콘크리트는 소리를 울리게 했다. 친환경 재료를 고를 때 음향도 함께 따져야 한다."
+    }
+   ]
+  }
+ ]
+}
