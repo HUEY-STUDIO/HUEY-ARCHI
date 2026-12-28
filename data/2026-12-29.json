@@ -1,0 +1,678 @@
+{
+ "vol": "VOL.01  NO.134",
+ "editor": "HUEY",
+ "counts": {
+  "total": 25,
+  "intl": 7,
+  "kr": 18
+ },
+ "outlets": [
+  "헤럴드경제",
+  "파이낸셜뉴스",
+  "이투데이",
+  "아시아경제",
+  "연합뉴스",
+  "경향신문",
+  "건축사신문",
+  "경인방송",
+  "충청일보",
+  "신아일보",
+  "문화일보",
+  "Architectural Record",
+  "designboom",
+  "ArchDaily",
+  "ENR",
+  "Dezeen"
+ ],
+ "teasers": [
+  {
+   "title": "단지 안 지름길, 이제 못 막는다",
+   "desc": "공공보행통로 '상시 개방' 지침, 오늘 시행",
+   "label": "POLICY"
+  },
+  {
+   "title": "100년 된 설탕공장의 귀환",
+   "desc": "텍사스 8층 '차 하우스' 복원에 1,500만 달러",
+   "label": "HERITAGE"
+  },
+  {
+   "title": "빈 군청을 어떻게 쓸까",
+   "desc": "옥천군 현청사 활용 공모, 1월 29일까지",
+   "label": "COMPETITION"
+  },
+  {
+   "title": "150㎡ 쉼터가 받은 디자인상",
+   "desc": "천호동 '천삶쉼터', 미국 굿디자인어워드",
+   "label": "AWARDS"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 주거",
+  "lede": "아파트와 빌라 사이, '중간주택'을 찾는다 — 국가건축정책위원회 '도심블록형 기본주택' 공론화",
+  "lede_em": "'중간주택'",
+  "image": "https://wimg.heraldcorp.com/news/cms/2026/12/28/news-p.v1.20260730.bfc04070e2ad471b8388e59b2ac6ca59_P1.jpg",
+  "image_label": "헤럴드경제",
+  "caption": "아파트 단지에 둘러싸인 서울의 저층주거지 ⓒ 헤럴드경제",
+  "body": [
+   "국가건축정책위원회가 29일 오전 10시 서울 명동 르메르디앙 호텔에서 **'저층주거지 대안개발을 위한 토론회'**를 연다. 대단지 아파트와 다세대·다가구 주택 사이에 새로운 도심 주택 유형을 두자는 제안을 내놓고, 실제로 지을 방법을 따져 보는 자리다.",
+   "제안의 이름은 **'도심블록형 기본주택'**이다. 저층주거지에서 도로에 접한 블록 하나를 단위로 **중층·중밀** 공동주택을 짓는다. 동네 전체를 헐고 단지를 만드는 정비사업과, 필지마다 따로 짓는 소규모 주택의 중간쯤에 놓인다.",
+   "배경에는 두 주택 유형의 한계가 있다. 아파트는 비싸고 짓는 데 오래 걸린다. 다세대·다가구 주택은 전세사기 우려가 크고 선호도가 낮다. 박인석 국건위 자문단장이 '왜 중간주택인가'를, 건축사인 박인수 위원과 LH 토지주택연구원의 이영은 위원이 '왜 도심블록형 기본주택인가'를 발표한다.",
+   "김진애 위원장이 이끄는 종합토론에는 대한건축사협회, 새건축사협의회, 한국주거학회 등에서 전문가 **8명**이 나선다. 사업과 금융 모델, 고쳐야 할 제도, 공공의 역할이 주제다. 아직은 제안 단계로, 물량이나 대상지는 나오지 않았다. 토론회는 국건위 유튜브로 생중계된다."
+  ],
+  "source": [
+   {
+    "outlet": "헤럴드경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://biz.heraldcorp.com/article/10981756"
+     }
+    ]
+   },
+   {
+    "outlet": "파이낸셜뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.fnnews.com/news/202612281613268943"
+     }
+    ]
+   }
+  ],
+  "src_date": "2026-12-29",
+  "topic": "제도규제"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "https://wimg.heraldcorp.com/news/cms/2026/12/28/news-p.v1.20261218.da9cec92bb1e4f988b9e7d48c79ef6ad_P1.jpeg",
+  "image_label": "헤럴드경제",
+  "title": "공공보행통로는 '상시 개방' — 지구단위계획수립지침, 오늘부터 바뀐다",
+  "body": [
+   "국토교통부가 아파트 단지와 상가 사이 **공공보행통로**, 건물 앞 **전면공지**의 정의와 계획 기준을 지침에 처음 넣었다. 준공 뒤 차단기를 세워 시민 통행을 막는 일이 잇따랐기 때문이다."
+  ],
+  "facts": [
+   "시행: **2026년 12월 29일**",
+   "적용: 이날 이후 새로 입안하거나 **변경 입안**하는 계획",
+   "제외: 이미 입주한 단지에 소급 적용하지 않음",
+   "통로: 주요 출입구에 보행 동선·관리주체 **표지판**",
+   "관리: 보행자전용길 지정, 지역권, 입체적 도로 결정 검토",
+   "전면공지: 울타리·데크·주차 등 원칙적 제한"
+  ],
+  "body_after": [
+   "상권을 살려야 하는 곳은 예외다. 최소 보행공간을 확보하면 데크와 어닝, 야외 테이블을 둘 수 있다. 통로 위치는 기존 보행 동선을 먼저 따르고, 관리 방법까지 **계획 단계**에서 검토해야 한다."
+  ],
+  "source": [
+   {
+    "outlet": "이투데이",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.etoday.co.kr/news/view/2666078"
+     }
+    ]
+   },
+   {
+    "outlet": "아시아경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://view.asiae.co.kr/article/2026122821183096066"
+     }
+    ]
+   },
+   {
+    "outlet": "헤럴드경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://biz.heraldcorp.com/article/10981750"
+     }
+    ]
+   }
+  ],
+  "src_date": "2026-12-29",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "해외 · 산업유산",
+   "title": "20년 넘게 비어 있던 설탕공장을 되살린다 — 텍사스 슈거랜드 '차 하우스'",
+   "body": [
+    "도시 이름부터 설탕에서 온 텍사스 슈거랜드가 임페리얼 슈거의 **차 하우스**를 보존하기로 했다. 1925년에 지은 높이 150피트(약 46m), 8층 정제공장으로 2003년부터 비어 있었다. 시는 구조를 안정시키고 복원하는 데 **1,500만 달러**를 쓰기로 하고 11월 5일 착공식을 열었다.",
+    "재개발은 여러 번 무산됐다. 2008년 금융위기, 2020년 자금난에 이어 10억 달러 규모의 계획도 멈췄고, 결국 시가 2025년 6월 건물을 사들였다. 어바노 아키텍츠가 지붕을 새로 얹고 외벽과 창을 고치며 상징이던 간판도 제자리에 돌려놓는다. 이후 사무실과 상점, 식당이 들어올 수 있게 준비한다."
+   ],
+   "source": {
+    "outlet": "Architectural Record",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architecturalrecord.com/articles/18613-a-texas-city-moves-to-preserve-its-historic-sugar-refinery"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "재난유산",
+   "image": "https://www.architecturalrecord.com/ext/resources/2026/12/21/View-2_Rendering-Char-House-Preservation-Credit-Urbano-Architects.jpg?height=635&t=1798471739&width=1200",
+   "image_label": "ARCHITECTURAL RECORD"
+  },
+  {
+   "kicker": "해외 · 재생 건축",
+   "title": "벽돌 벽을 커튼처럼 들어 올리다 — 농기계 공장을 고친 청두 비단 박물관",
+   "body": [
+    "중국 청두 반차오촌의 버려진 농기계 공장이 **촉금(蜀錦) 문화박물관**으로 바뀌었다. 아치스튜디오가 맡은 **3,046㎡** 규모의 작업이다. 지붕은 이미 사라지고 붉은 벽돌 박공벽만 남아 있던 건물 두 동을 고쳤다. 입구 쪽 벽은 천을 들어 올린 듯한 곡면으로 바꿔 잔디 광장을 향해 열었다.",
+    "옛 벽 위에는 베틀의 북을 본뜬 가벼운 전시실 **'플라잉 셔틀'**을 띄웠다. 각도를 돌려 쌓은 테라코타 벽돌은 빛이 새어 드는 가림벽이 된다. 깨진 벽돌은 바닥 포장과 테라초에 다시 썼고, 안뜰에는 전통 염료 식물을 심었다."
+   ],
+   "source": {
+    "outlet": "designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio/"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "도시재생",
+   "image": "https://www.designboom.com/twitterimages/uploads/2026/12/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio-designboom-1200.jpg",
+   "image_label": "DESIGNBOOM"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "종교 건축",
+   "title": "타원형 구멍으로 정원을 들인 도쿄의 콘크리트 예배당",
+   "body": [
+    "도쿄 시로카네다이의 일본 정원에 야마자키 겐타로가 단층 예배당을 지었다. 휘어진 콘크리트 벽이 그릇처럼 파인 땅을 따라가며 옛 옹벽의 역할까지 맡는다. 지붕에는 **타원형 천창**이 뚫려 있고, 그 아래 얕은 연못에 빛과 나무 그림자가 내려앉는다."
+   ],
+   "source": {
+    "outlet": "designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo/"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트",
+   "image": "https://www.designboom.com/twitterimages/uploads/2026/12/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo-designboom-1200.jpg",
+   "image_label": "DESIGNBOOM"
+  },
+  {
+   "kicker": "에너지 · 업무시설",
+   "title": "5,000명이 일하는 '넷제로' 사옥 — 두바이 수전력청",
+   "body": [
+    "오버마이어가 설계한 두바이 수전력청(DEWA) 본사를 사진가 아흐마드 알나지가 기록했다. 연면적 **19만1,000㎡**로 올해 5월 문을 열었다. 외벽과 지붕, 차양에 단 약 **5MW** 태양광으로 한 해 쓰는 에너지를 충당하는 것이 목표이며, 센서 11만여 개가 건물을 관리한다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190904/obermeyers-solar-powered-dewa-headquarters-in-dubai-through-the-lens-of-ahmad-alnaji"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6b31/aa33/5068/a657/02b8/9e7a/large_jpg/obermeyers-solar-powered-dewa-headquarters-in-dubai-through-the-lens-of-ahmad-alnaji_8.jpg?1798416986",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "노후 인프라",
+   "title": "새 열차는 오는데 다리가 못 버틴다 — 암트랙 감사 보고서",
+   "body": [
+    "암트랙이 2027년 말 투입할 새 열차 '에어로'가 뉴저지 **소투스 교량** 두 곳의 하중 한계를 넘는다는 감사 결과가 나왔다. 120년 된 다리에는 하루 **350편** 넘는 열차가 다니고, 2021년 점검에서 기울어진 기둥과 심한 부식이 확인됐다. 필라델피아 52번가 교량도 비슷한 상태다."
+   ],
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64626-new-jersey-philly-bridges-need-upgrades-to-handle-new-amtrak-trains"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트",
+   "image": "https://www.enr.com/ext/resources/2026/12/28/amtrak.png?height=635&t=1798482199&width=1200",
+   "image_label": "ENR"
+  },
+  {
+   "kicker": "해외 공모",
+   "title": "더운 도시의 작은 정류장 — 아열대 지속가능 디자인 공모 '그린 저니'",
+   "body": [
+    "화난이공대 건축학원 등이 **전 세계 대학생**을 대상으로 여는 두 번째 공모다. 과제는 무덥고 비가 잦은 아열대 도시에 놓을 **10~15㎡** 규모의 열린 대기 쉼터다. 그늘과 자연 냉방, 빗물 처리, 저탄소 재료를 함께 풀어야 한다. 제출 마감은 **2027년 3월 12일**이며 실제 건립을 목표로 한다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "공모 안내",
+      "url": "https://www.archdaily.com/1190996/luke-him-sau-educational-foundation-call-for-entries-green-journey-the-2nd-subtropical-sustainable-design-competition"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "설계공모",
+   "image": "https://images.adsttc.com/media/images/6b32/7263/3184/a500/0113/b38c/large_jpg/SSDC_2nd-Poster.jpg?1798468212",
+   "image_label": "ARCHDAILY"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "신도시 교통",
+   "title": "버스 대신 철도로 — 대장홍대선, 인천계양까지 7.12㎞ 연장 추진",
+   "body": [
+    "국토부 대광위가 인천계양 신도시에 넣으려던 고급 간선급행버스를 **대장홍대선 연장**으로 바꾸는 방안을 28일 내놨다. 계양에서 홍대까지 **29분**이 걸린다. 다만 재원 분담 협의가 남아 확정된 것은 아니다. 이달 말 1,285가구가 입주하는데, 계양·대장의 교통 사업 31개 중 공사 중인 것은 4개뿐이다."
+   ],
+   "source": {
+    "outlet": "경향신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.khan.co.kr/article/202612281601011/"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트",
+   "image": "https://img.khan.co.kr/news/2026/12/28/news-p.v1.20261228.6dafd887f43d4fd6bab97b01642539e2_P1.png",
+   "image_label": "경향신문"
+  },
+  {
+   "kicker": "택지 조성",
+   "title": "쌓았다 다시 파던 흙, 이제 안 쌓는다 — LH '원형지' 1만241가구",
+   "body": [
+    "LH가 땅을 돋우지 않고 곧바로 터파기에 들어가는 방식을 내년부터 수도권 10개 지구 **14개 블록**에 적용한다. 착공이 평균 **4개월** 빨라져 2,000가구가 2028년에서 내년으로 당겨진다. 줄어드는 공사비는 총 **119억 원**으로 추산된다. 다만 분양가 인하로 바로 이어지지는 않을 수 있다고 LH는 설명했다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261228106400003"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트",
+   "image": "https://img6.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228106400003_01_i_P4.jpg",
+   "image_label": "연합뉴스"
+  },
+  {
+   "kicker": "국가유산",
+   "title": "국가유산 옆 건물, 유산청 협의 대신 구청장 '약식영향진단'",
+   "body": [
+    "서울시가 국가지정유산 반경 **100m** 안에서 높이 기준을 넘는 공사를 할 때 국가유산청과 미리 협의하도록 한 조례 규정을 없앤다. 앞으로는 구청장이 전문가 의견을 받아 허가가 필요한지 판단한다. 시는 상위법과 어긋난 부분을 맞추는 것이라고 설명한다. 의견은 **1월 13일**까지 낼 수 있다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261228117600004"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "제도규제",
+   "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228117600004_01_i_P4.jpg",
+   "image_label": "연합뉴스"
+  },
+  {
+   "kicker": "재개발",
+   "title": "공원 아래 체육관을 넣은 재개발 — 중화5구역 38층 1,720세대",
+   "body": [
+    "중화역 인근 **7만1,465㎡** 공공재개발이 서울시 통합심의를 통과했다. 16개 동 가운데 399세대는 공공주택이다. 좁은 땅을 나눠 쓰려고 어린이공원 일부를 **입체공원**으로 만들어 위는 공원, 아래는 체육·돌봄시설로 쓴다. 단지를 가로지르는 폭 15m 공공보행통로도 낸다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261228045500004"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트",
+   "image": "https://img5.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228045500004_02_i_P4.jpg",
+   "image_label": "연합뉴스"
+  },
+  {
+   "kicker": "지구단위계획",
+   "title": "고덕역 상업지, 11년 만에 규제 푼다",
+   "body": [
+    "강동구가 명일동 47번지 일대 **8만9,000㎡**의 지구단위계획을 24일 변경 고시했다. 최대 개발 규모와 공동개발 규제를 없애고 용적률과 높이를 완화했다. 동남로변에는 **관광숙박 특화 구역**을 새로 뒀다. 9호선 환승역이 되는 데 맞춰 역과 건물을 잇는 지하통로도 계획했다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261228037400004"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "제도규제",
+   "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228037400004_01_i_P4.jpg",
+   "image_label": "연합뉴스"
+  },
+  {
+   "kicker": "전시",
+   "title": "김수근의 집을 다시 읽다 — 인천 이음 1977 '세이장'전",
+   "body": [
+    "김수근이 설계한 음악평론가 **박용구**의 집 '세이장'을 사진과 도면으로 만나는 전시가 **1월 24일**까지 열린다. 노출 콘크리트와 벽돌, 전통 창호를 다시 해석한 창살이 볼거리다. 1월 22일에는 보존과 기록을 다루는 심포지엄이 있고, 내년 하반기 '창암장'과 '우촌장' 전시로 이어진다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21594"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트",
+   "image": "https://cdn.ancnews.kr/news/photo/202612/21594_24571_3315.jpg",
+   "image_label": "건축사신문"
+  },
+  {
+   "kicker": "설계공모 · 예고",
+   "title": "인천에서 가장 오래된 쪽방촌, 1월 설계공모 — 괭이부리마을",
+   "body": [
+    "세 차례 유찰로 멈췄던 만석동 괭이부리마을 정비사업이 용역업체를 구했다. 제물포구는 **1월 설계공모**를 내고 4월쯤 당선작을 뽑을 계획이다. 5,389㎡에 **258억 원**을 들여 공공임대 48가구와 공원, 주차장을 만든다. 공장에서 만들어 조립하는 모듈러 공법을 적용하며 2030년 입주가 목표다."
+   ],
+   "source": [
+    {
+     "outlet": "경인방송",
+     "links": [
+      {
+       "text": "기사",
+       "url": "https://news.ifm.kr/news/articleView.html?idxno=488518"
+      }
+     ]
+    },
+    {
+     "outlet": "경인방송",
+     "links": [
+      {
+       "text": "현장",
+       "url": "https://news.ifm.kr/news/articleView.html?idxno=488546"
+      }
+     ]
+    }
+   ],
+   "src_date": "2026-12-28",
+   "topic": "설계공모",
+   "image": "https://cdn.news.ifm.kr/news/photo/202612/488546_161791_4534.jpg",
+   "image_label": "경인방송"
+  },
+  {
+   "kicker": "아이디어 공모",
+   "title": "떠날 군청을 무엇으로 쓸까 — 옥천군, 현청사 활용안 공모",
+   "body": [
+    "내년 7월 신청사로 옮기는 옥천군이 지금 청사의 쓰임을 전 국민에게 묻는다. 대지 **2만2,645㎡**, 연면적 8,122㎡로 리모델링, 신축, 매각 등 방식에 제한이 없다. 공익 기능은 꼭 담아야 한다. 접수는 **1월 29일**까지, 상금은 모두 470만 원이다. 설계권을 주는 공모는 아니며 이후 연구용역의 기초자료로 쓴다."
+   ],
+   "source": {
+    "outlet": "충청일보",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457995"
+     }
+    ]
+   },
+   "src_date": "2026-12-22",
+   "topic": "설계공모"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "서부선 민자사업 최종 유찰, 재정사업으로",
+   "body": "새절역~서울대입구역 경전철 재공고에 참여한 사업자가 없었다. 서울시는 총사업비 2조3,252억 원을 제시했다. 예비타당성 조사를 다시 신청한다.",
+   "source": {
+    "outlet": "경향신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.khan.co.kr/article/202612281828001/"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "올해 건설사고 사망 132명, 34% 감소",
+   "body": "국토안전관리원이 27일까지 집계한 수치로 지난해는 199명이었다. 올해 5억 원 미만 초소규모 현장 1만5,000곳을 새로 점검했다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261228097500052"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "양구·횡성·전주, 투자선도지구 지정",
+   "body": "양구역 스포츠타운, 횡성 미래모빌리티 단지, 전주 마이스 단지가 대상이다. 전주에는 4,573억 원을 들여 컨벤션센터와 시립미술관을 짓는다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261228046700003"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "제도규제"
+  },
+  {
+   "title": "세종지방법원·공소청 예산 68억 원 확보",
+   "body": "법원은 공모 당선작 '그늘숲 법원'으로 2028년 상반기 착공해 2031년 3월 문을 연다. 공소청은 내년에 설계공모를 한다.",
+   "source": {
+    "outlet": "신아일보",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099672"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "송도세브란스병원, 개원 목표였던 이달에야 착공",
+   "body": "공사비 협의가 길어져 지상부 공사가 이제 시작됐다. 800병상 규모다. 2028년 말까지 열지 못하면 인천경제청이 연세사이언스파크 땅을 회수한다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261228044900065"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "연천 '전곡 컬쳐 스테이션' 착공",
+   "body": "어린이 놀이공간과 159석 영화관, 청년 숙소 20호를 한 건물에 담는다. 연면적 7,744㎡, 사업비 382억 원이며 2028년 10월 완공한다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261228114400060"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "도시재생"
+  },
+  {
+   "title": "거제 고현항 재개발, 마지막 단계에서 제동",
+   "body": "해수부가 사업시행자 지정을 취소했다. 문화공원과 지하주차장을 짓는 773억 원 규모 4단계가 남았다. 내년 상반기 새 사업자를 찾는다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261228076900052"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "도시재생"
+  },
+  {
+   "title": "천호동 '천삶쉼터', 미국 굿디자인어워드 선정",
+   "body": "약 150㎡ 자투리공원을 공공건축가 설계공모로 고쳤다. 단차를 줄이고 캐노피와 긴 의자를 놓아 버스정류장과 이었다. 환경 부문 수상이다.",
+   "source": {
+    "outlet": "문화일보",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.munhwa.com/article/11641810"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "수상"
+  },
+  {
+   "title": "불타 사라진 별장의 기억으로 지은 은빛 오두막",
+   "body": "퀘벡 라미네르브의 84㎡ 집이다. 파비용은 1970년대 가족 별장의 추억을 색과 가구로 옮기고, 겉은 물결 모양 금속판으로 감쌌다.",
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage/"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "missing-middle-block-housing",
+   "tag": "HOUSING",
+   "title": "아파트와 빌라 사이, '중간주택'",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "seoul apartment buildings",
+   "slides": [
+    {
+     "heading": "아파트와 빌라\n그 사이의 집",
+     "body": "국가건축정책위원회가 '중간주택'을 꺼냈다"
+    },
+    {
+     "heading": "WHAT",
+     "body": "이름은 '도심블록형 기본주택'. 저층주거지에서 도로에 접한 블록 하나를 단위로 중층·중밀 공동주택을 짓는다."
+    },
+    {
+     "heading": "WHY",
+     "body": "아파트는 비싸고 오래 걸린다. 빌라는 전세사기 우려가 크고 선호도가 낮다. 그래서 둘 사이의 선택지를 찾는다."
+    },
+    {
+     "heading": "HOW",
+     "body": "동네를 통째로 헐지 않고, 필지마다 따로 짓지도 않는다. 단지와 필지의 중간인 '블록'에서 답을 찾는다."
+    },
+    {
+     "heading": "TALK",
+     "body": "12월 29일 오전 10시, 명동에서 토론회가 열린다. 전문가 8명이 금융과 제도, 공공의 역할을 논의한다."
+    },
+    {
+     "heading": "NOT YET",
+     "body": "아직은 제안 단계다. 몇 채를 어디에 지을지는 정해지지 않았다."
+    }
+   ]
+  },
+  {
+   "slug": "public-walkway-always-open",
+   "tag": "POLICY",
+   "title": "단지 안 지름길, 이제 못 막는다",
+   "ref": {
+    "section": "side"
+   },
+   "bg": 1,
+   "photo_query": "pedestrian path apartment",
+   "slides": [
+    {
+     "heading": "단지 안 지름길\n이제 못 막는다",
+     "body": "공공보행통로 '상시 개방', 12월 29일부터"
+    },
+    {
+     "heading": "WHY",
+     "body": "누구나 지나다니기로 약속한 길에 차단기가 섰다. 지침에 관리 기준이 없어 준공 뒤 다툼이 잦았다."
+    },
+    {
+     "heading": "SIGN",
+     "body": "주요 출입구에는 보행 동선과 관리주체를 적은 표지판을 단다. 지나가도 되는 길인지 누구나 알 수 있다."
+    },
+    {
+     "heading": "건물 앞 공간",
+     "body": "울타리와 데크, 주차는 원칙적으로 제한한다. 상권을 살려야 하는 곳은 보행공간을 남기면 야외 테이블을 놓을 수 있다.",
+     "photo_query": "sidewalk cafe tables street"
+    },
+    {
+     "heading": "LIMIT",
+     "body": "새로 세우거나 바꾸는 지구단위계획부터 적용한다. 이미 입주한 단지에는 소급하지 않는다."
+    }
+   ]
+  },
+  {
+   "slug": "sugar-land-char-house",
+   "tag": "HERITAGE",
+   "title": "100년 된 설탕공장의 귀환",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 2,
+   "commons_photos": [
+    "File:Imperial Sugar Factory3.jpg",
+    "File:ImperialSugarFactoryTX.JPG"
+   ],
+   "photo_query": "abandoned brick factory",
+   "slides": [
+    {
+     "heading": "100년 된\n설탕공장의 귀환",
+     "body": "텍사스 슈거랜드가 '차 하우스'를 되살린다"
+    },
+    {
+     "heading": "1925",
+     "body": "높이 약 46m, 8층짜리 설탕 정제공장이다. 벽돌 외벽과 큰 간판은 도시의 얼굴이었다."
+    },
+    {
+     "heading": "2003",
+     "body": "공장이 멈춘 뒤 20년 넘게 비어 있었다. 금융위기와 자금난으로 재개발 계획은 번번이 무산됐다."
+    },
+    {
+     "heading": "1,500만 달러",
+     "body": "시가 2025년 건물을 직접 사들였다. 지붕을 새로 얹고 외벽과 창을 고친 뒤 간판을 제자리에 건다."
+    },
+    {
+     "heading": "NEXT",
+     "body": "복원이 끝나면 사무실과 상점, 식당을 들일 수 있다. 설탕이 만든 도시가 설탕공장을 다시 쓴다."
+    }
+   ]
+  }
+ ]
+}
