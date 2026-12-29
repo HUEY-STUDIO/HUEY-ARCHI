@@ -1,0 +1,681 @@
+{
+ "vol": "VOL.01  NO.135",
+ "editor": "HUEY",
+ "counts": {
+  "total": 25,
+  "intl": 8,
+  "kr": 17
+ },
+ "outlets": [
+  "연합뉴스",
+  "이투데이",
+  "대한경제",
+  "아시아경제",
+  "ArchDaily",
+  "Dezeen",
+  "ENR",
+  "건축사신문",
+  "건축허브",
+  "토목신문",
+  "뉴스프리존",
+  "이코노믹리뷰",
+  "Architectural Record"
+ ],
+ "teasers": [
+  {
+   "title": "역세권 용적률, 500%가 원칙",
+   "desc": "서울시 민간 도심복합개발 주거중심형 기준",
+   "label": "POLICY"
+  },
+  {
+   "title": "망설이는 한양도성",
+   "desc": "서울시, 규제 개선 없으면 세계유산 등재 철회 검토",
+   "label": "HERITAGE"
+  },
+  {
+   "title": "시장 옆 주차장을 설계할 사람",
+   "desc": "원주시 제안공모, 참가등록 1월 4일까지",
+   "label": "COMPETITION"
+  },
+  {
+   "title": "구룡마을의 새 어귀",
+   "desc": "291가구 주상복합, 에이앤유·근정 당선",
+   "label": "AWARDS"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 안전",
+  "lede": "서소문고가, 무너지기 12시간 전 이미 붕괴 상태였다 — 국토부 조사 결과와 '고위험 해체공사' 대책",
+  "lede_em": "이미 붕괴 상태였다",
+  "image": "https://cphoto.asiae.co.kr/listimglink/1/2026052709294077626_1779841781.jpg",
+  "image_label": "아시아경제",
+  "caption": "사고 이튿날인 5월 27일 서소문고가 철거 현장 ⓒ 아시아경제",
+  "body": [
+   "지난 5월 26일 철거 중이던 서울 서소문 고가차도가 무너져 **3명이 숨지고 3명이 다친** 사고의 조사 결과가 29일 나왔다. 국토교통부 건설사고조사위원회는 교량 상판을 받치는 보(거더) 속 강선이 심하게 부식된 상태에서, 해체 작업으로 보끼리 분리되자 제 무게를 견디지 못했다고 결론 내렸다.",
+   "1966년 개통한 다리다. 끊어진 바깥쪽 거더의 강선은 단면적이 **84~96.9%** 줄어 있었다. 설계는 상판 일부를 먼저 잘라 들어낸 뒤 가로보를 자르게 했지만, 현장에서는 둘을 한꺼번에 잘랐다. 시공사와 감리단은 이를 '경미한 변경'으로 보고 설계자와 협의하지 않았고 서울시에 정식으로 보고하지도 않았다.",
+   "신호는 있었다. 사고 당일 새벽 2시 30분께 거더 사이에 약 10㎜ 단차가 생겼고, 작업이 1분쯤 이어지며 **35㎜**까지 벌어졌다. 조사위는 이때 이미 붕괴 위험에 놓였다고 봤다. 단차가 더 커지지 않자 위험을 알아채지 못했고, 오후 2시께 9명이 점검을 위해 거더 아래로 들어간 뒤 다리가 무너졌다.",
+   "조사위원장은 설계대로 철거했어도 무너졌을 것으로 추정했다. 서울시는 당초 설계가 구조적으로 안전한 것으로 검토됐다며 외부 기관에 검증을 맡겼고, 결과를 다음 달 내놓는다. 국토부는 대형 시설물과 철도 위 교량 등의 철거를 **'고위험 해체공사'**로 묶어 독립된 전문가의 구조 확인과 착공 전 국토안전관리원 검토를 의무화할 방침이다. 준공 30년이 넘은 시설물은 **4만4,101곳**, 그중 교량이 1만691곳이다."
+  ],
+  "source": [
+   {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261229098751003"
+     }
+    ]
+   },
+   {
+    "outlet": "이투데이",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.etoday.co.kr/news/view/2666344"
+     }
+    ]
+   },
+   {
+    "outlet": "대한경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291348323130166"
+     }
+    ]
+   },
+   {
+    "outlet": "아시아경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://view.asiae.co.kr/article/2026122913475125379"
+     }
+    ]
+   }
+  ],
+  "src_date": "2026-12-29",
+  "topic": "재난유산"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "https://img2.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229163400004_01_i_P4.jpg",
+  "image_label": "연합뉴스",
+  "title": "역세권 민간 도심복합개발, 용적률은 '500% 이내'가 원칙 — 서울시 주거중심형 운영기준",
+  "body": [
+   "서울시가 역세권 노후지역에 주택 중심의 복합개발을 유도하는 **'민간 도심복합개발(주거중심형)'** 운영기준을 마련했다. 용도지역을 올려 주되, 교통 혼잡과 과밀을 막을 조건을 함께 걸었다."
+  ],
+  "facts": [
+   "승강장 경계 **350m 이내**: 준주거지역까지 상향 검토",
+   "**350~500m**: 제3종일반주거지역까지",
+   "용적률: **500% 이내** 원칙",
+   "초과 조건: 간선도로 2면 접도, 개방형 녹지 등",
+   "접도: 대상지 둘레의 **8분의 1 이상**이 간선도로에 접할 것",
+   "도로 폭: 2만~3만㎡는 15m, 그 이상은 20m"
+  ],
+  "body_after": [
+   "용도지역 상향으로 늘어난 용적률의 **절반은 공공임대주택**으로 내야 한다. 공공시설을 제공해 받은 완화분은 여기서 뺀다. 도로와 공원 같은 기반시설을 먼저 확보하는 것도 조건이다. 시는 이달 중 기준을 공고하고 내년 상반기에 후보지 공모계획을 세운다."
+  ],
+  "source": {
+   "outlet": "연합뉴스",
+   "links": [
+    {
+     "text": "기사",
+     "url": "https://www.yna.co.kr/view/AKR20261229163400004"
+    }
+   ]
+  },
+  "src_date": "2026-12-30",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "해외 · 도심 재편",
+   "title": "백화점 한 채를 건물 네 채와 골목으로 — 브레멘 '슈타트슈튀크'",
+   "body": [
+    "독일 브레멘 도심의 옛 **호르텐 백화점** 부지를 다시 짜는 공모에서 슈미트 해머 라센이 조경·도시설계의 토포텍 1, 엔지니어링의 베르너 조벡과 함께 1등을 차지했다. 당선안 이름은 **'슈타트슈튀크'**, 도시의 한 조각이라는 뜻이다. 거대한 백화점 한 덩어리를 독립된 건물 네 채로 나눈다.",
+    "두 채는 집, 한 채는 창작과 일을 위한 '베르크하우스', 나머지 한 채는 배움과 문화 활동을 담는 '모두의 집'이다. 큰 광장 하나를 두는 대신 거리와 작은 광장, 골목, 안뜰을 이어 주변 길과 연결한다. **2027년 초** 백화점을 철거하고 2028년부터 새로 짓는다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1191052/schmidt-hammer-lassen-to-transform-former-department-store-site-into-new-urban-quarter-in-bremen"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "도시재생",
+   "image": "https://images.adsttc.com/media/images/6b33/6c3a/70ad/ec54/dd7f/079d/large_jpg/schmidt-hammer-lassen-to-transform-former-department-store-site-into-new-urban-quarter-in-bremen_4.jpg?1798532232",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "해외 · 문화시설",
+   "title": "쓰는 것보다 더 많은 전기를 만드는 예술가 마을 — 메인주 엘리스-보러가드 재단",
+   "body": [
+    "미국 메인주의 바닷가 도시 록랜드에 예술가 레지던시를 위한 작은 캠퍼스가 들어섰다. 베어드 아키텍츠가 마당을 둘러싸고 건물 **두 동**을 놓았다. 한 동에는 작업실이 딸린 아파트 **네 채**와 공용 거실이, 다른 한 동에는 공연과 전시를 여는 다목적 공간이 있다.",
+    "지붕 위로 솟은 피라미드 모양 천창 네 개가 이 집의 얼굴이다. 북쪽 면은 유리로 고른 빛을 들이고, 남쪽 면에는 태양광 패널을 달았다. 벽과 천장, 지붕은 **구조용 집성판(CLT)**이고 지붕에는 토종 식물을 심었다. 모든 설비를 전기로 돌리면서도 전력이 남을 것으로 설계자는 예상한다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/29/baird-architects-ellis-beauregard-foundation-maine/"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "프로젝트",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/baird-architects-ellis-bureagard-foundation-maine_dezeen_2364_col_20-1024x730.jpg",
+   "image_label": "DEZEEN"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "전시 건축",
+   "title": "전시장 안에 지은 3년짜리 박물관 — 시드니 '태스크 이터널'",
+   "body": [
+    "오픈 아키텍처가 호주 파워하우스 파라마타의 가장 큰 전시장 안에 여러 층짜리 **'박물관 속 박물관'**을 세웠다. 높이 18m 공간에 연면적 약 **3,000㎡**를 채웠고, 수명은 3년으로 잡았다. 하늘을 날고 지구 밖으로 나가려는 인류의 욕망을 공간으로 풀어낸 전시다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190900/task-eternal-a-museum-within-a-museum-open-architecture"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6b30/8d5d/3184/a500/0113/ad6c/large_jpg/Act_4_Entrance_to_James_Turrell_s_Shangri_La__Over_The_Hump_..jpg?1798344046",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "엔지니어링",
+   "title": "1만 톤 다리를 옆으로 밀고, 바다에 섬을 짓다 — ENR이 꼽은 2026년 공학 10선",
+   "body": [
+    "피츠버그에서는 새 다리를 옆에 지어 놓고 약 1만 톤 철골을 **10시간이 안 돼** 102피트(약 31m) 옮겨 끼웠다. 벨기에 앞바다에서는 케이슨 23개로 인공섬의 둘레를 완성했다. 몬트리올 올림픽 경기장의 **3,700톤** 지붕은 엿새에 걸쳐 180피트(약 55m)를 들어 올렸다."
+   ],
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64601-just-how-10-extraordinary-engineering-feats-of-2026"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "프로젝트",
+   "image": "https://www.enr.com/ext/resources/2026/12/23/Engineering-Feats-2026.jpg?height=635&t=1798034483&width=1200",
+   "image_label": "ENR"
+  },
+  {
+   "kicker": "주택 · 개조",
+   "title": "돌집 두 채 사이에 끼운 참나무 상자 — 파리 남쪽의 농가",
+   "body": [
+    "뒤사팽 앤드 아소시에가 1930년에 지은 농장 축사를 집으로 고쳤다. 직각으로 놓인 두 돌 건물의 위층을 **참나무로 감싼 증축부**가 잇는다. 한쪽은 이웃과 함께 쓰는 농가 마당을, 반대쪽은 밀밭을 바라본다. 거실은 낮은 두 층 사이 바닥을 걷어 내 높은 공간으로 만들었다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/29/france-farmhouse-renovation-dusapin-associes-architectes/"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "프로젝트",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/france-farmhouse-renovation-dusapin-associates-architectes-sq_dezeen_2364_col_0-1024x1024.jpg",
+   "image_label": "DEZEEN"
+  },
+  {
+   "kicker": "해외 공모",
+   "title": "당신의 도시에는 무엇이 없습니까 — 아프리카 아이디어 공모 '미싱 플레이스'",
+   "body": [
+    "하스케 프라이즈와 레츠 토크 디자인이 여는 아이디어 공모다. **아프리카의 실제 도시나 마을**에서 빠져 있는 작은 일상 공간을 찾아 **50㎡ 이하** 건축으로 답하면 된다. 책 읽는 방, 그늘진 대기 공간, 공동 부엌, 공중화장실 등 무엇이든 좋다. 마감일은 주최 측 안내에서 확인해야 한다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "공모 안내",
+      "url": "https://www.archdaily.com/1191004/call-for-entries-the-missing-place-competition"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "설계공모",
+   "image": "https://images.adsttc.com/media/images/6b32/74c8/3184/a500/0113/b426/large_jpg/missing-place-header.jpg?1798468813",
+   "image_label": "ARCHDAILY"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "세계유산",
+   "title": "\"규제 안 풀리면 한양도성 등재 철회 검토\" — 서울시, 주민 97% 반대 조사 공개",
+   "body": [
+    "내년 7월 등재 여부가 결정되는 '한양의 수도성곽'을 두고 서울시가 제도 개선을 요구했다. 올해 3월 시행령 개정으로 **세계유산영향평가**가 구체화되면서 정비사업이 늦어진다는 우려가 커졌다. 의견을 낸 1만4,174명 중 **96.9%**가 반대했다. 시는 정비사업장 15곳, 약 1만4천 세대가 영향권이라고 설명한다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261228140351004"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "재난유산",
+   "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122909660001300_P4.jpg",
+   "image_label": "연합뉴스"
+  },
+  {
+   "kicker": "설계공모 · 당선",
+   "title": "구룡마을 어귀에 291가구 주상복합 — 에이앤유·근정 컨소시엄 당선",
+   "body": [
+    "SH가 개포 구룡마을 **F2블록** 설계공모 당선작을 골랐다. 7개 팀이 겨뤘다. 최고 35층, 291가구로 예정 공사비는 **828억 원**이다. 왕복 8차선 양재대로에 막힌 마을을 보행육교에서 공원까지 이어지는 입체 보행로로 연결하고, 판자촌의 기억을 담을 구룡마을기록관도 계획했다."
+   ],
+   "source": {
+    "outlet": "대한경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281052361860963"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "수상",
+   "image": "https://image.dnews.co.kr/photo/photo/2026/12/28/202612281052361860963-2-716254.jpg",
+   "image_label": "대한경제"
+  },
+  {
+   "kicker": "원도심",
+   "title": "1천억 써도 인구 21% 줄었다 — 춘천, 원도심 '리본시티'로 방향 전환",
+   "body": [
+    "춘천시가 시설 정비 위주였던 원도심 정책을 주거·교육·문화·관광을 묶는 전략으로 바꾼다. 소양동에 **140가구** 청년 공공임대주택을 추진하고 빈집과 빈 점포는 청년 주거와 창작공간으로 쓴다. 춘천역에서 캠프페이지까지 약 **500m** 공중보행로를 놓는 방안도 구상 중이다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261229146600062"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "도시재생",
+   "image": "https://img1.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229146600062_03_i_P4.jpg",
+   "image_label": "연합뉴스"
+  },
+  {
+   "kicker": "공공건축",
+   "title": "제로에너지부터 녹색인증까지 한 권에 — 조달청, 공공건축 친환경 설계가이드",
+   "body": [
+    "조달청이 **공공청사·의료·교육연구·전시시설** 네 유형의 친환경 설계가이드를 냈다. 제로에너지건축물 인증, 신재생에너지 의무 설치, 녹색건축 인증 등 흩어진 기준을 정리하고 계획·중간·실시설계 단계마다 확인할 내용을 담았다. 실제 설계 검토 사례도 비교했다. 조달청 누리집에서 볼 수 있다."
+   ],
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21600"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "제도규제"
+  },
+  {
+   "kicker": "노후 상가",
+   "title": "E등급 상가 두 곳, 25층·23층으로 다시 짓는다 — 좌원상가와 영진시장",
+   "body": [
+    "1966년에 지은 서대문 **좌원상가**와 1970년에 지은 영등포 **영진시장**이 재개발 사업시행계획 인가를 받았다. 둘 다 안전 최하위인 E등급으로 사용이 금지된 건물이다. 좌원상가는 25층 공동주택 180가구, 영진시장은 23층 104가구로 바뀐다. 시행자 LH는 **2028년 착공**이 목표다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261229089800003"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "도시재생",
+   "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229089800003_01_i_P4.jpg",
+   "image_label": "연합뉴스"
+  },
+  {
+   "kicker": "보행 인프라",
+   "title": "주저앉은 도림보도육교 자리 옆에 새 다리 — 뼈대 안쪽을 걷는 108m",
+   "body": [
+    "2023년 1월 가운데가 내려앉은 도림보도육교를 대신할 다리가 28일 착공했다. 길이 **108m**, 폭 4.5m로 도림동과 신도림역을 잇는다. 삼각형 뼈대로 하중을 나누는 **하로 트러스** 구조를 써서 보행로를 뼈대 안쪽에 넣었다. 2028년 4월 준공해 5월 개통한다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261229054000004"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "프로젝트",
+   "image": "https://img7.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229054000004_01_i_P4.jpg",
+   "image_label": "연합뉴스"
+  },
+  {
+   "kicker": "설계공모",
+   "title": "기존 80면에 120대를 더 잇대어 짓는다 — 원주 시장활성화구역 공영주차장",
+   "body": [
+    "중앙시장과 자유시장의 주차난을 풀기 위한 **제안공모**다. 원주시 중앙동 일원 1,197.9㎡ 땅에 연면적 **3,135㎡**, 지상 3층 이하로 짓는다. 예정공사비는 94억3,200만 원이다. 반듯하지 않은 땅에서 기존 주차장과 층을 맞추는 것이 과제다. 참가등록은 **1월 4일**, 작품접수는 1월 18일까지다."
+   ],
+   "source": [
+    {
+     "outlet": "건축허브",
+     "links": [
+      {
+       "text": "공고 목록",
+       "url": "https://www.hub.go.kr/portal/dps/dsr/idx-dsr-selectDesignPbpPbancList.do"
+      }
+     ]
+    },
+    {
+     "outlet": "토목신문",
+     "links": [
+      {
+       "text": "기사",
+       "url": "https://www.cenews.co.kr/news/articleView.html?idxno=30083"
+      }
+     ]
+    }
+   ],
+   "src_date": "2026-12-28",
+   "topic": "설계공모"
+  },
+  {
+   "kicker": "학생 공모",
+   "title": "AI가 그린 그대로는 탈락 — 국민대·밀라노 ADI 'DBEW 어워드 2027'",
+   "body": [
+    "국민대와 이탈리아 **ADI 디자인 뮤지엄**이 전 세계 디자인 전공 학생과 졸업 2년 이내 졸업생에게 작품을 받는다. 공간·건축을 포함해 5개 분야이며 'AI·미래 디자인'이 새로 생겼다. 결과물뿐 아니라 과정과 지도 교육자의 역할도 평가한다. 총상금은 2만5천 달러 이상, 마감은 **2월 14일**이다."
+   ],
+   "source": [
+    {
+     "outlet": "이투데이",
+     "links": [
+      {
+       "text": "기사",
+       "url": "https://www.etoday.co.kr/news/view/2666398"
+      }
+     ]
+    },
+    {
+     "outlet": "뉴스프리존",
+     "links": [
+      {
+       "text": "기사",
+       "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726351"
+      }
+     ]
+    }
+   ],
+   "src_date": "2026-12-29",
+   "topic": "설계공모"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "성남시, 일조 높이 제한 완화 조례 공포",
+   "body": "높이 10m 초과~17m 이하 부분은 북쪽 대지경계선에서 5m만 띄우면 된다. 이행강제금 비율은 60%로 낮추고, 건축위 심의는 연면적 1만㎡ 이상으로 줄였다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261229042100061"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "제도규제"
+  },
+  {
+   "title": "정비사업장 16곳 점검했더니 15곳 위반",
+   "body": "국토부가 244건을 적발했다. 총회 의결 없는 계약 등 38건은 수사를 의뢰한다. 11곳에서는 공사비 검증이 제대로 이뤄지지 않았다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261229062100003"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "제도규제"
+  },
+  {
+   "title": "건축서비스산업 매출 56조4천억 원",
+   "body": "2025년 기준 사업체 3만3,742곳 가운데 81.8%가 4인 이하다. 1인 사업체도 7,495곳에 이른다. 업무 비중은 계획·설계가 53.9%로 가장 크다.",
+   "source": {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21597"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "돔구장 후보지, 이달 말 결정",
+   "body": "4만 석 이상 대형은 광명·부산·아산, 중형은 수원·인천·대구가 겨룬다. 뽑힌 곳은 사업비 30%를 국비로 받는다. 광명은 5만 석, 1조700억 원 안을 냈다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261229108400061"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "미아16구역 도심복합사업 무산",
+   "body": "876가구를 지으려던 공공개발이 1년 안에 주민 동의 요건을 채우지 못했다. 일부 주민은 민간 재개발을 요구해 왔다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261229174400003"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "도시재생"
+  },
+  {
+   "title": "무등산 자락에 세계지질공원 플랫폼",
+   "body": "연면적 6,169㎡에 전시·체험관과 옥상정원을 갖춘다. 348억 원을 들여 2027년 상반기 착공하고 2029년 12월 문을 연다.",
+   "source": {
+    "outlet": "이코노믹리뷰",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=762388"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "울산 샤힌 프로젝트, 임금체불로 작업 중단",
+   "body": "DL이앤씨 현장 조합원 1천여 명이 30~31일 일손을 멈춘다. 노동자 664명이 약 50억5천만 원을 받지 못했다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261229114800057"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "냅킨 위의 건축, 올해의 스케치 2점",
+   "body": "아키텍처럴 레코드의 칵테일 냅킨 스케치 공모에 275점 넘게 모였다. 시카고의 건축가 라이언 체스터 등 두 사람이 뽑혔다.",
+   "source": {
+    "outlet": "Architectural Record",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.architecturalrecord.com/articles/18603-announcing-the-2026-cocktail-napkin-sketch-contest-winners"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "수상"
+  },
+  {
+   "title": "플로리다, 데이터센터 허가는 지역이 결정",
+   "body": "1월 5일 취임하는 바이런 도널즈 차기 주지사가 밝힌 방침이다. 대형 시설이 에너지와 물 비용을 전부 내게 하는 제한은 유지한다.",
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64627-new-florida-governor-expresses-conditional-support-for-data-center-development"
+     }
+    ]
+   },
+   "src_date": "2026-12-29",
+   "topic": "제도규제"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "seosomun-overpass-collapse-report",
+   "tag": "SAFETY",
+   "title": "서소문고가, 무너지기 12시간 전",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "concrete overpass demolition",
+   "slides": [
+    {
+     "heading": "무너지기\n12시간 전",
+     "body": "서소문고가 붕괴 사고, 조사 결과가 나왔다"
+    },
+    {
+     "heading": "5월 26일",
+     "body": "철거하던 고가차도가 무너져 3명이 숨지고 3명이 다쳤다. 1966년에 개통한 다리였다."
+    },
+    {
+     "heading": "96.9%",
+     "body": "끊어진 보 속 강선은 단면적이 84~96.9% 줄어 있었다. 콘크리트 안에 있어 겉에서는 알기 어렵다."
+    },
+    {
+     "heading": "순서가 바뀌었다",
+     "body": "설계는 상판을 먼저 자르고 가로보를 나중에 자르게 했다. 현장은 둘을 함께 잘랐고, 설계자와 협의하지 않았다."
+    },
+    {
+     "heading": "35㎜",
+     "body": "새벽 2시 30분께 보 사이에 단차가 생겼다. 조사위는 35㎜로 벌어졌을 때 이미 붕괴 위험에 놓였다고 봤다."
+    },
+    {
+     "heading": "NEXT",
+     "body": "국토부는 '고위험 해체공사'를 따로 분류한다. 독립된 전문가의 구조 확인과 착공 전 검토를 의무화할 방침이다."
+    }
+   ]
+  },
+  {
+   "slug": "hanyangdoseong-heritage-dispute",
+   "tag": "HERITAGE",
+   "title": "한양도성, 세계유산을 망설이다",
+   "ref": {
+    "section": "korea",
+    "index": 0
+   },
+   "bg": 1,
+   "photo_query": "seoul fortress wall",
+   "slides": [
+    {
+     "heading": "한양도성\n세계유산을 망설이다",
+     "body": "서울시 \"규제 개선 없으면 등재 철회 검토\""
+    },
+    {
+     "heading": "WHAT",
+     "body": "한양도성과 북한산성, 탕춘대성을 묶은 '한양의 수도성곽'이다. 등재 여부는 내년 7월 결정될 전망이다."
+    },
+    {
+     "heading": "WHY",
+     "body": "올해 3월 시행령이 바뀌며 세계유산영향평가의 대상과 절차가 구체화됐다. 주변 개발이 유산의 가치를 해치는지 미리 따지는 제도다."
+    },
+    {
+     "heading": "96.9%",
+     "body": "서울시가 받은 의견 1만4,174건 중 96.9%가 등재에 반대했다. 정비사업이 늦어지고 재산권이 침해된다는 걱정이다."
+    },
+    {
+     "heading": "15곳",
+     "body": "시는 정비사업장 15곳, 약 1만4천 세대가 영향권에 든다고 본다. 성벽이 사라진 구간까지 규제가 닿을 수 있다는 설명이다."
+    },
+    {
+     "heading": "NEXT",
+     "body": "서울시는 규제를 등재 신청 당시 수준으로 되돌려 달라고 요구한다. 지키는 일과 사는 일 사이의 답이 필요하다.",
+     "photo_query": "seoul rooftops houses hillside"
+    }
+   ]
+  },
+  {
+   "slug": "bremen-stadtstueck",
+   "tag": "URBAN",
+   "title": "백화점 한 채를 골목으로",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 2,
+   "photo_query": "bremen germany old town",
+   "slides": [
+    {
+     "heading": "백화점 한 채를\n골목으로",
+     "body": "독일 브레멘 도심의 새 조각 '슈타트슈튀크'"
+    },
+    {
+     "heading": "WHERE",
+     "body": "브레멘 도심 한자텐호프의 옛 호르텐 백화점 자리다. 쇼핑 방식이 바뀌면서 도심도 쓰임을 다시 찾고 있다."
+    },
+    {
+     "heading": "4채",
+     "body": "커다란 건물 하나를 네 채로 나눈다. 집 두 채, 창작과 일을 위한 집 한 채, 모두에게 열린 집 한 채다."
+    },
+    {
+     "heading": "골목과 안뜰",
+     "body": "큰 광장 하나 대신 거리와 작은 광장, 골목과 안뜰을 잇는다. 주변 길을 그대로 이어받아 걸어서 지나갈 수 있다."
+    },
+    {
+     "heading": "2027",
+     "body": "내년 초 백화점을 철거하고 2028년부터 새로 짓는다. 설계는 슈미트 해머 라센과 토포텍 1, 베르너 조벡이 맡았다."
+    }
+   ]
+  }
+ ]
+}
