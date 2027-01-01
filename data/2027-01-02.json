@@ -1,0 +1,675 @@
+{
+ "vol": "VOL.01  NO.138",
+ "editor": "HUEY",
+ "counts": {
+  "total": 25,
+  "intl": 9,
+  "kr": 16
+ },
+ "outlets": [
+  "한국경제",
+  "경인일보",
+  "건축사신문",
+  "연합뉴스",
+  "대한경제",
+  "토목신문",
+  "건축세계",
+  "마실와이드",
+  "디자인플러스",
+  "링커리어",
+  "designboom",
+  "ENR",
+  "Dezeen",
+  "ArchDaily",
+  "Competitions.archi"
+ ],
+ "teasers": [
+  {
+   "title": "의암호에 35m 나무 전망대",
+   "desc": "국산 목재로 짓는 춘천 '윤슬전망대'",
+   "label": "TIMBER"
+  },
+  {
+   "title": "건설의 난제를 풀어라",
+   "desc": "고등학생·대학생 대상, 3월 한 달 접수",
+   "label": "COMPETITION"
+  },
+  {
+   "title": "전농8구역, 18년 만의 인가",
+   "desc": "최고 35층 1,728가구, 임대 324가구",
+   "label": "HOUSING"
+  },
+  {
+   "title": "벌거벗은 건축",
+   "desc": "일본 온천 200곳을 기록한 건축가",
+   "label": "CULTURE"
+  }
+ ],
+ "top": {
+  "kicker": "TOP STORY · 신도시",
+  "lede": "3기 신도시에 첫 이삿짐이 들어왔다 — 인천 계양 1,285가구, 입지 발표 8년 만에 입주",
+  "lede_em": "첫 이삿짐",
+  "image": "https://img.hankyung.com/photo/202612/AA.46897281.1.jpg",
+  "image_label": "한국경제",
+  "caption": "747가구 규모의 계양신도시 A2블록 '루시안트' ⓒ LH",
+  "body": [
+   "수도권 3기 신도시 가운데 처음으로 인천 **계양신도시**가 12월 31일 입주를 시작했다. A2블록 '루시안트' **747가구**와 A3블록 '리프포레' **538가구**, 모두 1,285가구가 두 달에 걸쳐 들어온다. A2블록은 전용 59~84㎡ 공공분양이다. A3블록은 전용 59㎡ 신혼희망타운 359가구와 행복주택 179가구로 이뤄졌다.",
+   "계양은 2018년 12월 입지가 발표됐고 2019년 10월 공공주택지구로 지정됐다. 2021년 6월에는 3기 신도시 중 가장 먼저 지구계획 승인을 받았다. 발표에서 첫 입주까지 **8년**이 걸린 셈이다. 다음 공공주택인 A9블록 등 세 블록 1,601가구는 2029년부터 입주한다. 첫 단지와의 간격이 **2년 2개월**이다.",
+   "이웃이 늘기 전까지 첫 주민들은 덜 갖춰진 도시에서 살아야 한다. 가장 가까운 인천지하철 1호선 박촌역까지 약 **1.5㎞**, 걸어서 20분 안팎이다. 간선급행버스를 놓으려던 계획은 철도 연장으로 바뀌는 과정에서 늦어졌다. 인천시는 계양역을 잇는 7701번 버스를 새로 넣었다. 신도시 안에 짓는 초등학교는 **2029년**에야 문을 연다.",
+   "남은 숙제는 속도만이 아니다. 지난해 9~10월 청약한 A6블록에서는 사전청약 당첨자 412명 가운데 **158명(38.3%)**이 본청약을 포기했다. 일정이 잡힌 일곱 블록 3,996가구는 전체 계획 **1만7,000가구**의 4분의 1에 못 미친다. 나머지 주택과 자족용지에 들어올 기업을 LH가 얼마나 빨리 채우느냐가 뒤따를 다른 3기 신도시의 가늠자가 된다."
+  ],
+  "source": [
+   {
+    "outlet": "한국경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.hankyung.com/article/2026123138601"
+     }
+    ]
+   },
+   {
+    "outlet": "경인일보",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.kyeongin.com/article/1774660"
+     }
+    ]
+   }
+  ],
+  "src_date": "2026-12-31",
+  "topic": "프로젝트"
+ },
+ "side": {
+  "label": "실무 직결 · 제도/규제",
+  "image": "",
+  "image_label": "건축사신문",
+  "title": "공공주택 일부는 모듈러로 짓는다 — 2027년 건축정책, 5월까지 로드맵",
+  "body": [
+   "정부가 해마다 승인하는 공공주택 물량의 **일정 비율을 모듈러로** 짓게 하는 로드맵을 5월까지 만든다. 지난달 22일 국무회의에서 내놓은 올해 정책 방향을 건축사신문이 설계 실무의 눈으로 추렸다."
+  ],
+  "facts": [
+   "모듈러: 공공주택 의무 비율 등 로드맵 **5월까지**",
+   "역세권: 종상향·건축 재배치로 용적률 상향, 지구계획 변경",
+   "공적주택: **2030년까지 119만 호**",
+   "국민생활편의 복합센터: **2027년까지 90곳** 건립 지원",
+   "체육시설: 20년 넘은 곳 일괄 재정비",
+   "농촌 거점시설: **1월부터** 식품·세탁·약국 등 입점 허용"
+  ],
+  "body_after": [
+   "모듈러 비율이 정해지면 공공주택 설계는 평면과 구조, 운반 조건을 처음부터 공장 제작에 맞춰야 한다. 복합센터와 노후 체육시설 정비는 지역 사무소의 일감과 이어진다. 홍지선 국토교통부 장관도 1일 신년사에서 **'주택공급 전격전'**을 내걸고 모듈러 공법을 미래 성장동력으로 꼽았다. 의무 비율은 아직 정해지지 않았다."
+  ],
+  "source": [
+   {
+    "outlet": "건축사신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.ancnews.kr/news/articleView.html?idxno=21596"
+     }
+    ]
+   },
+   {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20270101023300003"
+     }
+    ]
+   }
+  ],
+  "src_date": "2026-12-28",
+  "topic": "제도규제"
+ },
+ "intl_feature": [
+  {
+   "kicker": "해외 · 목욕탕 건축",
+   "title": "물속에서는 모두가 평등하다 — 일본 온천 200곳을 기록한 건축가의 '벌거벗은 건축'",
+   "body": [
+    "건축가 유발 조하르는 **15년** 동안 일본의 온천과 공중목욕탕 200곳 이상을 찾아다녔다. 그 기록을 묶은 책은 2026년 세계건축축제에서 올해의 책 부문상을 받았다. 이번에는 마쓰야마의 **도고온천**을 다룬 단편영화를 1월 8일 공개한다. 1894년 문을 연 3층 목조 본관은 붉은 탑의 북으로 아침 6시와 정오, 저녁 6시를 알려 왔다. 조하르는 신앙과 왕실, 권력에 쓰던 건축 언어로 목욕이라는 일상을 기렸다는 점에 끌렸다고 말한다.",
+    "옷과 함께 지위도 벗는다는 뜻의 일본말이 **'하다카노 쓰키아이'**다. 그런 자리는 빠르게 사라지고 있다. 그가 어림한 동네 목욕탕 '센토'는 1964년 약 2만3,000곳에서 지금 **2,600곳** 안팎으로 줄었다. 집집마다 욕실이 생기고 가업을 이을 사람도 드물다. 한쪽에서는 대형 '슈퍼 센토'가 손님을 모은다. 조하르는 목욕 문화가 개인 욕실과 거대 시설이라는 양극단으로 닳아 없어지고 있다고 짚었다."
+   ],
+   "source": {
+    "outlet": "designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/architecture/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview/"
+     }
+    ]
+   },
+   "src_date": "2026-12-30",
+   "topic": "프로젝트",
+   "image": "https://www.designboom.com/twitterimages/uploads/2026/12/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview-designboom-1200.jpg",
+   "image_label": "DESIGNBOOM"
+  },
+  {
+   "kicker": "해외 · 건설산업",
+   "title": "데이터센터만 94% 늘었다 — AI가 바꿔 놓은 미국 건설업의 한 해",
+   "body": [
+    "미국의 지난해 1~10월 건설 지출은 **1조8,400억 달러**로 한 해 전보다 2.8% 줄었다. 그런데 10월 데이터센터 공사비만 떼어 보면 **94%** 늘었다. 데이터센터와 관련 전력 시설을 뺀 비주거 건설은 같은 기간 3.7% 감소했다. 일감도 갈렸다. 8월 기준으로 데이터센터 계약이 있는 업체는 9.9개월치, 없는 업체는 8.3개월치를 쌓아 두고 있었다.",
+    "사람 구하기는 더 어려워졌다. 11월 건설업 실업률은 **3.2%**로 27년 통계에서 11월 기준 가장 낮다. 블랙록과 메타, 구글, 오픈AI는 인력 양성에 모두 **2억6,650만 달러**를 내기로 했다. 속도의 차이도 문제다. 엔비디아의 새 칩은 6~9개월마다 나오는데, 전기 설비를 모듈로 만드는 한 업체는 조립 라인을 12~18개월 앞서 판다. 건물에 무엇이 들어갈지 모르는 채 공장부터 예약하는 일이 벌어진다."
+   ],
+   "source": {
+    "outlet": "ENR",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.enr.com/articles/64625-how-the-ai-boom-reinvented-the-construction-business"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트",
+   "image": "https://www.enr.com/ext/resources/2026/12/25/How-AI-Changed-Building-in-2026.jpg?height=635&t=1798552835&width=1200",
+   "image_label": "ENR"
+  }
+ ],
+ "intl_grid": [
+  {
+   "kicker": "주택 개조",
+   "title": "마차 집에서 늙어 가기 — 코츠월드의 접이식 나무 덧문",
+   "body": [
+    "영국 스튜디오 스탬프가 **2급 보호건물**인 옛 마차 보관소를 은퇴한 집주인이 오래 살 집으로 다시 고쳤다. 1996년 주택으로 바뀐 건물이다. 면적을 늘리는 대신 식당 바닥을 부엌 높이에 맞춰 위층을 하나로 텄다. 작은 다리를 놓아 거실에서 **계단 없이** 정원으로 나간다."
+   ],
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/cotswold-coach-house-renovation-stamp-sq_dezeen_2364_col_0-1024x1024.jpg",
+   "image_label": "DEZEEN"
+  },
+  {
+   "kicker": "전시",
+   "title": "\"도시의 행운은 한 번도 완벽한 적이 없다는 것\" — 알바루 시자의 도시",
+   "body": [
+    "몬트리올의 캐나다건축센터(CCA)가 알바루 시자의 도시 작업전을 **2월 28일**까지 연장했다. 시자가 기증한 원본 도면과 스케치북, 모형을 사진과 함께 건다. 전시는 땅의 역사와 지형, 일상을 읽어 **알맞은 크기의 개입**을 찾아가는 그의 방식을 따라간다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1182366/cca-presents-new-exhibition-exploring-alvaro-sizas-approach-to-city-making"
+     }
+    ]
+   },
+   "src_date": "2027-01-01",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6a75/9802/ab59/ca01/8994/3a5d/large_jpg/cca-presents-new-exhibition-exploring-alvaro-sizas-approach-to-city-making_9.jpg?1786091539",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "재료 · 생태",
+   "title": "굴 껍데기 콘크리트로 쌓은 산호의 집",
+   "body": [
+    "중국 웨이저우섬 앞바다의 산호 피복률은 1984년 약 42%에서 2015년 **10%**로 떨어졌다. 디자이너 리청쥔의 'XREEF'는 굴 껍데기를 섞은 72㎏짜리 블록이다. 철물 없이 제 무게로 맞물려 잠수부 두 명이면 놓을 수 있다. 옮겨 심은 산호 **38조각 중 31조각**이 여섯 달 뒤에도 남았다."
+   ],
+   "source": {
+    "outlet": "designboom",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.designboom.com/design/self-locking-oyster-shell-bioconcrete-modules-artificial-coral-reef-system-china-waters-chengjun-li/"
+     }
+    ]
+   },
+   "src_date": "2027-01-01",
+   "topic": "프로젝트",
+   "image": "https://www.designboom.com/twitterimages/uploads/2027/01/xreef-modular-artificial-coral-reef-system-china-weizhou-island-designboom-1200.jpg",
+   "image_label": "DESIGNBOOM"
+  },
+  {
+   "kicker": "해외 공모",
+   "title": "당선하면 진짜로 짓는다 — 리가 도심의 자연 기반 설치물",
+   "body": [
+    "라트비아 리가의 새 성 게르트루드 교회 근처에 세울 설치물을 공모한다. 생물다양성과 더위 완화, 이웃의 만남을 함께 풀어야 한다. 1등 상금은 **7,500유로**, 시공 예산은 **3만 유로**다. 참가비는 없고 4명까지 팀을 꾸릴 수 있다. 등록은 **3월 16일**, 제출은 4월 16일까지다."
+   ],
+   "source": {
+    "outlet": "Competitions.archi",
+    "links": [
+     {
+      "text": "공모 안내",
+      "url": "https://competitions.archi/competition/riga-design-installation/"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "설계공모",
+   "image": "https://competitions.archi/wp-content/uploads/2026/12/RDI_Website_square_01-1024x1024.png",
+   "image_label": "COMPETITIONS.ARCHI"
+  }
+ ],
+ "korea": [
+  {
+   "kicker": "목조 공공건축",
+   "title": "의암호에 35m 나무 탑이 선다 — 춘천 '윤슬전망대'",
+   "body": [
+    "춘천시가 산림청의 국산목재 목조건축 실연사업에 뽑혀 국비 **65억 원**을 확보했다. 2030년까지 모두 130억 원을 들여 상중도 물가에 높이 **35m** 목조전망대와 휴게시설을 짓는다. 시는 호수지방정원과 이어 도시의 새 얼굴로 키울 생각이다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261231115400062"
+     }
+    ]
+   },
+   "src_date": "2027-01-01",
+   "topic": "프로젝트",
+   "image": "https://img3.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231115400062_01_i_P4.jpg",
+   "image_label": "연합뉴스"
+  },
+  {
+   "kicker": "학생 공모",
+   "title": "\"건설의 난제를 풀어라\" — 건설산업 80주년 아이디어 공모전",
+   "body": [
+    "대한건설단체총연합회가 고등학생과 대학생의 아이디어를 모은다. AI 같은 새 기술로 건설 현장과 기업의 문제를 푸는 제안이 대상이다. 접수는 **3월 1일부터 31일** 오후 6시까지다. 최우수상은 대학부 **1,000만 원**, 고교부 500만 원이다."
+   ],
+   "source": {
+    "outlet": "링커리어",
+    "links": [
+     {
+      "text": "공모 안내",
+      "url": "https://linkareer.com/activity/374681"
+     }
+    ]
+   },
+   "src_date": "",
+   "topic": "설계공모",
+   "image": "https://api.linkareer.com/attachments/1032633",
+   "image_label": "링커리어"
+  },
+  {
+   "kicker": "공간디자인 공모",
+   "title": "롯데리아와 롯데마트의 다음 매장을 그려라 — 한일 청년 디자인 공모",
+   "body": [
+    "롯데가 한국과 일본의 대학(원)생, 졸업 3년 이내 청년에게 여는 공모다. 공간(건축·인테리어) 부문은 리조트 특화공간, 롯데리아 대형 매장, 롯데마트 미래형 매장을 다룬다. 접수는 **1월 18일~2월 3일**, 총상금은 **5,700만 원**이다. 혼자 또는 둘이 참가한다."
+   ],
+   "source": [
+    {
+     "outlet": "디자인플러스",
+     "links": [
+      {
+       "text": "기사",
+       "url": "https://design.co.kr/article/185886/"
+      }
+     ]
+    },
+    {
+     "outlet": "LOTTE Design Challenge",
+     "links": [
+      {
+       "text": "공모 누리집",
+       "url": "https://www.lottedesignchallenge.com/"
+      }
+     ]
+    }
+   ],
+   "src_date": "2026-12-22",
+   "topic": "설계공모",
+   "image": "https://lottedesignchallenge.com/assets/images/og_image.jpg",
+   "image_label": "LOTTE"
+  },
+  {
+   "kicker": "재개발",
+   "title": "구역 지정 18년 만에 사업시행인가 — 전농8구역 1,728가구",
+   "body": [
+    "서울 동대문구 전농8구역이 지난달 29일 사업시행계획인가를 받았다. 지하 5층~지상 최고 **35층**, **1,728가구**이고 그중 324가구가 임대주택이다. 주차장 위에는 공원을 얹고 체육시설을 따로 짓는다. 2008년 지정 뒤 조합을 세우는 데만 13년이 걸렸다."
+   ],
+   "source": {
+    "outlet": "한국경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.hankyung.com/article/2027010151711"
+     }
+    ]
+   },
+   "src_date": "2027-01-01",
+   "topic": "도시재생"
+  },
+  {
+   "kicker": "작은 건물",
+   "title": "성수동 140㎡ 땅에 세운 붉은 벽 — 비버리 빌딩",
+   "body": [
+    "조앤파트너스가 서울 성수동의 **140.5㎡** 땅에 연면적 333㎡ 건물을 지었다. 붉은 벽돌 공장으로 알려졌다가 이제 팝업 매장이 빼곡한 동네다. 사람과 차가 함께 쓰는 **4m 골목**에 면하고 한쪽이 트여 있어, 정면과 옆면이 모두 행인을 맞는다."
+   ],
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190942/bibury-building-cho-and-partners"
+     }
+    ]
+   },
+   "src_date": "2027-01-01",
+   "topic": "프로젝트",
+   "image": "https://images.adsttc.com/media/images/6b32/3579/3184/a500/0113/aff4/large_jpg/02_Bibury_Front_Day_ChoAndPartners_DahaePark.jpg?1798452669",
+   "image_label": "ARCHDAILY"
+  },
+  {
+   "kicker": "원도심 축제",
+   "title": "전시장을 나와 거리로 — 2027 대구 건축비엔날레",
+   "body": [
+    "대구시가 10~11월 **북성로·서성로** 일대를 통째로 전시장으로 쓴다. 시가 사들인 무영당과 꽃자리다방 등 근대건축물이 중심이 된다. 사업비는 2025년 2억 원에서 **8억 원**으로 늘었다. 닫혀 있던 근대건축물을 여는 오픈하우스와 건축자산 시민 공모전도 미리 연다."
+   ],
+   "source": {
+    "outlet": "건축세계",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archiworldjournal.com/news/articleView.html?idxno=10624"
+     }
+    ]
+   },
+   "src_date": "2026-12-21",
+   "topic": "도시재생"
+  },
+  {
+   "kicker": "청년주택",
+   "title": "팔리지 않은 연립주택 땅에 청년 집 124호 — 진주 가좌동",
+   "body": [
+    "진주시와 LH가 국토부의 청년특화주택 공모에 뽑혔다. 신진주역세권의 미분양 **연립주택 용지**에 미혼 청년을 위한 공공임대 **124호**를 짓는다. 생활·교류 공간인 청년특화시설도 함께 둔다. 총사업비는 582억 원, 사업 기간은 2032년까지다."
+   ],
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261231103900052"
+     }
+    ]
+   },
+   "src_date": "2027-01-01",
+   "topic": "프로젝트",
+   "image": "https://img8.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231103900052_01_i_P4.jpg",
+   "image_label": "연합뉴스"
+  },
+  {
+   "kicker": "재건축 수주전",
+   "title": "분당 목련마을에 빌모트를 부르다 — IPARK현산의 설계 카드",
+   "body": [
+    "IPARK현대산업개발이 분당 목련마을 재건축 수주를 노리고 프랑스 설계사 **빌모트**와 손잡았다. 영장산과 탑골공원, 야탑천의 녹지를 단지 안으로 끌어들이는 안을 검토한다. 이를 실제 설계안으로 옮기는 일은 **ANU**가 맡는다. 입찰은 2월 5일 마감한다."
+   ],
+   "source": {
+    "outlet": "대한경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301026238680299"
+     }
+    ]
+   },
+   "src_date": "2026-12-30",
+   "topic": "프로젝트",
+   "image": "https://image.dnews.co.kr/photo/photo/2026/12/30/202612301026238680299-2-716850.jpg",
+   "image_label": "대한경제"
+  }
+ ],
+ "briefs": [
+  {
+   "title": "인천가족공원 새 봉안당, 해마건축 당선",
+   "body": "약 6만 기를 모실 일곱 번째 봉안당 '여명당'이다. 건물 아래를 비워 진입 공간을 열고 자연광과 물을 추모 길에 들였다.",
+   "source": {
+    "outlet": "마실와이드",
+    "links": [
+     {
+      "text": "인터뷰",
+      "url": "https://masilwide.com/gometerview_261228/"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "수상"
+  },
+  {
+   "title": "양성화된 집도 전세보증 받는다",
+   "body": "특정건축물정리법으로 합법이 된 주택의 세입자도 HUG 보증에 가입할 수 있다. 신청 기한은 계약 만료 6개월 전까지로 늦춰졌다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261231094300003"
+     }
+    ]
+   },
+   "src_date": "2026-12-31",
+   "topic": "제도규제"
+  },
+  {
+   "title": "지방 미분양 5만2,335가구",
+   "body": "11월 말 기준으로 1년 8개월 만에 가장 많다. 부산은 한 달 새 26.7% 늘었다. 1~11월 전국 인허가는 19.8% 줄었다.",
+   "source": {
+    "outlet": "한국경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.hankyung.com/article/2026123138551"
+     }
+    ]
+   },
+   "src_date": "2026-12-31",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "삼성물산, 광주 신가동 재개발 수주",
+   "body": "51개 동 4,718가구, 공사비 약 2조42억 원이다. 중앙의 탑 두 동을 스카이브리지로 잇는 안을 냈다.",
+   "source": {
+    "outlet": "대한경제",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301440217550378"
+     }
+    ]
+   },
+   "src_date": "2026-12-30",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "원주 봉산동, 도시재생 뉴딜 마무리",
+   "body": "주택가에 주차장 39면과 소공원을 만들어 지난달 30일 열었다. 이 공사를 끝으로 봉산동 사업이 모두 끝났다.",
+   "source": {
+    "outlet": "연합뉴스",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.yna.co.kr/view/AKR20261231038300062"
+     }
+    ]
+   },
+   "src_date": "2026-12-31",
+   "topic": "도시재생"
+  },
+  {
+   "title": "서울지하철 고가 5.81㎞ 손본다",
+   "body": "2·3·4호선의 낡은 고가구조물 9개 구간이다. 모두 안전등급 C등급으로, 진단 결과에 맞춰 보수·보강 공법을 고른다.",
+   "source": {
+    "outlet": "토목신문",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.cenews.co.kr/news/articleView.html?idxno=30108"
+     }
+    ]
+   },
+   "src_date": "2026-12-31",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "산골 댄스홀, 마을 사랑방이 되다",
+   "body": "이탈리아 볼로냐 아펜니노의 작은 마을 캄폴로다. INOUT아르키테투라가 비어 있던 850㎡ 무도장을 주민과 여행자의 거점으로 고쳤다.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190509/nuovo-caolo-inoutarchitettura"
+     }
+    ]
+   },
+   "src_date": "2027-01-01",
+   "topic": "도시재생"
+  },
+  {
+   "title": "다목적 코트를 피클볼장으로",
+   "body": "방콕의 스튜디오노매드가 상업단지 안 250㎡ 코트를 바꿨다. 원래 있던 기둥과 지붕을 그대로 살려 쓸 수 있는지 묻는 데서 출발했다.",
+   "source": {
+    "outlet": "ArchDaily",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.archdaily.com/1190910/circle-club-studionomad"
+     }
+    ]
+   },
+   "src_date": "2027-01-01",
+   "topic": "프로젝트"
+  },
+  {
+   "title": "디진이 꼽은 2026년 영국 건축 10선",
+   "body": "스코틀랜드의 피라미드 지붕 보트하우스, 런던의 공중화장실 벽돌 파빌리온, 옛 양조장으로 넓힌 야드 시어터 등이 들었다.",
+   "source": {
+    "outlet": "Dezeen",
+    "links": [
+     {
+      "text": "기사",
+      "url": "https://www.dezeen.com/2026/12/28/top-uk-architecture-projects-2026-review/"
+     }
+    ]
+   },
+   "src_date": "2026-12-28",
+   "topic": "프로젝트"
+  }
+ ],
+ "cardnews": [
+  {
+   "slug": "gyeyang-first-move-in",
+   "tag": "NEW TOWN",
+   "title": "3기 신도시, 첫 입주",
+   "ref": {
+    "section": "top"
+   },
+   "bg": 0,
+   "photo_query": "korea apartment complex",
+   "commons_photos": [
+    "File:Gyeyang-gu Panoramic.jpg"
+   ],
+   "slides": [
+    {
+     "heading": "3기 신도시에\n첫 이삿짐",
+     "body": "인천 계양 1,285가구, 12월 31일 입주 시작"
+    },
+    {
+     "heading": "8년",
+     "body": "입지가 발표된 때는 2018년 12월이다. 3기 신도시 중 가장 먼저 지구계획 승인을 받았고, 입주도 가장 먼저 시작했다."
+    },
+    {
+     "heading": "747 + 538",
+     "body": "공공분양 747가구와 신혼희망타운·행복주택 538가구가 두 달에 걸쳐 들어온다.",
+     "photo_query": "cardboard boxes empty room"
+    },
+    {
+     "heading": "1.5㎞",
+     "body": "가장 가까운 지하철역인 박촌역까지의 거리다. 걸어서 20분 안팎이 걸려 첫 주민은 버스에 기대야 한다.",
+     "photo_query": "bus stop night city"
+    },
+    {
+     "heading": "2029",
+     "body": "신도시 안에 짓는 초등학교가 문을 여는 해다. 다음 공공주택 단지의 입주도 이때 시작한다.",
+     "photo_query": "classroom desks empty"
+    },
+    {
+     "heading": "1만7,000",
+     "body": "계양에 계획된 전체 가구 수다. 일정이 잡힌 일곱 블록을 다 합쳐도 4분의 1에 못 미친다.",
+     "photo_query": "apartment construction crane korea"
+    }
+   ]
+  },
+  {
+   "slug": "chuncheon-timber-observatory",
+   "tag": "TIMBER",
+   "title": "의암호에 35m 나무 탑",
+   "ref": {
+    "section": "korea",
+    "index": 0
+   },
+   "bg": 1,
+   "photo_query": "chuncheon",
+   "slides": [
+    {
+     "heading": "의암호에\n35m 나무 탑",
+     "body": "춘천 상중도에 들어설 '윤슬전망대'"
+    },
+    {
+     "heading": "국산 목재",
+     "body": "산림청의 국산목재 목조건축 실연사업에 뽑혔다. 공공건축에 우리 나무를 더 쓰게 하려는 사업이다.",
+     "photo_query": "timber structure beams"
+    },
+    {
+     "heading": "130억",
+     "body": "국비 65억 원을 포함한 사업비다. 2030년까지 전망대와 휴게시설을 물가에 짓는다.",
+     "photo_query": "wooden observation tower"
+    },
+    {
+     "heading": "정원과 함께",
+     "body": "춘천시는 호수지방정원과 전망대를 묶으려 한다. 호수와 나무 건축, 정원을 한 번에 걷는 자리를 만들 계획이다.",
+     "photo_query": "lake garden korea"
+    }
+   ]
+  },
+  {
+   "slug": "naked-architecture-dogo-onsen",
+   "tag": "CULTURE",
+   "title": "벌거벗은 건축",
+   "ref": {
+    "section": "intl_feature",
+    "index": 0
+   },
+   "bg": 2,
+   "photo_query": "traditional japanese bathhouse",
+   "commons_photos": [
+    "File:Dōgo Onsen Honkan by night (6454031643).jpg",
+    "File:Dogo Onsen Honkan 道後溫泉本館 - panoramio.jpg",
+    "File:Dogo Onsen Honkan (Main building), 道後温泉 本館 - panoramio (1).jpg"
+   ],
+   "slides": [
+    {
+     "heading": "벌거벗은\n건축",
+     "body": "15년 동안 일본 온천 200곳을 찾아간 건축가"
+    },
+    {
+     "heading": "1894",
+     "body": "도고온천 본관이 문을 연 해다. 붉은 탑의 북이 하루 세 번 울려 마쓰야마에 시간을 알렸다."
+    },
+    {
+     "heading": "신전 같은 목욕탕",
+     "body": "유발 조하르는 신앙과 권력에 쓰던 건축 언어가 목욕이라는 평범한 일을 기리는 데 쓰였다고 말한다."
+    },
+    {
+     "heading": "알몸의 사귐",
+     "body": "일본말로 '하다카노 쓰키아이'다. 옷과 함께 지위를 벗고 나면 낯선 이와도 말문이 트인다.",
+     "photo_query": "hot spring steam japan"
+    },
+    {
+     "heading": "23,000 → 2,600",
+     "body": "1964년과 지금의 동네 목욕탕 수를 견준 그의 추정이다. 집 욕실과 대형 시설이 그 자리를 대신하고 있다.",
+     "photo_query": "japan old neighborhood street"
+    }
+   ]
+  }
+ ]
+}
